@@ -1,0 +1,143 @@
+{
+  "sources": [
+    {
+      "id": "quran",
+      "type": "quran",
+      "title": {
+        "so": "Qur'aanka Kariimka",
+        "ar": "القرآن الكريم",
+        "en": "The Holy Qur'an"
+      },
+      "url": "https://quran.com"
+    },
+    {
+      "id": "bukhari",
+      "type": "hadith",
+      "title": {
+        "so": "Saxiix al-Bukhaari",
+        "ar": "صحيح البخاري",
+        "en": "Sahih al-Bukhari"
+      },
+      "author": "Muhammad ibn Isma'il al-Bukhari",
+      "url": "https://sunnah.com/bukhari"
+    },
+    {
+      "id": "muslim",
+      "type": "hadith",
+      "title": {
+        "so": "Saxiix Muslim",
+        "ar": "صحيح مسلم",
+        "en": "Sahih Muslim"
+      },
+      "author": "Muslim ibn al-Hajjaj",
+      "url": "https://sunnah.com/muslim"
+    },
+    {
+      "id": "abudawud",
+      "type": "hadith",
+      "title": {
+        "so": "Sunan Abii Daawuud",
+        "ar": "سنن أبي داود",
+        "en": "Sunan Abi Dawud"
+      },
+      "author": "Abu Dawud al-Sijistani",
+      "url": "https://sunnah.com/abudawud"
+    },
+    {
+      "id": "tirmidhi",
+      "type": "hadith",
+      "title": {
+        "so": "Jaamic at-Tirmidhi",
+        "ar": "جامع الترمذي",
+        "en": "Jami' al-Tirmidhi"
+      },
+      "author": "Abu 'Isa al-Tirmidhi",
+      "url": "https://sunnah.com/tirmidhi"
+    },
+    {
+      "id": "nasai",
+      "type": "hadith",
+      "title": {
+        "so": "Sunan an-Nasaa'i",
+        "ar": "سنن النسائي",
+        "en": "Sunan al-Nasa'i"
+      },
+      "author": "Ahmad ibn Shu'ayb al-Nasa'i",
+      "url": "https://sunnah.com/nasai"
+    },
+    {
+      "id": "ibnmajah",
+      "type": "hadith",
+      "title": {
+        "so": "Sunan Ibnu Maajah",
+        "ar": "سنن ابن ماجه",
+        "en": "Sunan Ibn Majah"
+      },
+      "author": "Ibn Majah al-Qazwini",
+      "url": "https://sunnah.com/ibnmajah"
+    },
+    {
+      "id": "bulugh",
+      "type": "hadith",
+      "title": {
+        "so": "Buluugh al-Maraam",
+        "ar": "بلوغ المرام",
+        "en": "Bulugh al-Maram"
+      },
+      "author": "Ibn Hajar al-'Asqalani",
+      "url": "https://sunnah.com/bulugh"
+    },
+    {
+      "id": "bidayat",
+      "type": "fiqh",
+      "title": {
+        "so": "Bidaayat al-Mujtahid",
+        "ar": "بداية المجتهد ونهاية المقتصد",
+        "en": "Bidayat al-Mujtahid"
+      },
+      "author": "Ibn Rushd",
+      "url": "https://ar.wikisource.org"
+    },
+    {
+      "id": "daralifta",
+      "type": "fiqh",
+      "title": {
+        "so": "Daarul-Iftaa' ee Masar (fataawo)",
+        "ar": "دار الإفتاء المصرية (فتاوى)",
+        "en": "Dar al-Ifta al-Misriyyah (fatwas)"
+      },
+      "url": "https://www.dar-alifta.org"
+    },
+    {
+      "id": "islamqa",
+      "type": "fiqh",
+      "title": {
+        "so": "IslamQA (jawaabo)",
+        "ar": "الإسلام سؤال وجواب",
+        "en": "IslamQA (answers)"
+      },
+      "url": "https://islamqa.info"
+    },
+    {
+      "id": "dorar",
+      "type": "fiqh",
+      "title": {
+        "so": "Al-Mawsuuca al-Fiqhiyya (ad-Durar as-Saniyya)",
+        "ar": "الموسوعة الفقهية (الدرر السنية)",
+        "en": "Fiqh Encyclopedia (al-Durar al-Saniyyah)"
+      },
+      "url": "https://dorar.net/feqhia"
+    },
+    {
+      "id": "binbaz",
+      "type": "fiqh",
+      "title": {
+        "so": "Fataawaha Ibnu Baaz",
+        "ar": "فتاوى ابن باز",
+        "en": "Fatwas of Ibn Baz"
+      },
+      "author": "Abd al-Aziz ibn Baz",
+      "url": "https://binbaz.org.sa"
+    }
+  ]
+}

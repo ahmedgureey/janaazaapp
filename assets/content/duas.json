@@ -1,0 +1,341 @@
+{
+  "duas": [
+    {
+      "content_version": 1,
+      "last_updated": "2026-11-26",
+      "gender": "both",
+      "id": "dua.istirja",
+      "context": "at_death",
+      "title": {
+        "so": "Ducada musiibada",
+        "ar": "دعاء المصيبة",
+        "en": "Supplication at a loss"
+      },
+      "arabic_text": "إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ اللَّهُمَّ أْجُرْنِي فِي مُصِيبَتِي وَأَخْلِفْ لِي خَيْرًا مِنْهَا",
+      "translation": {
+        "so": "Annagu Alle ayaan leenahay, xaggiisa ayaanna u noqonaynaa. Alloow igu ajar sii musiibadayda, iguna beddel wax ka khayr badan.",
+        "ar": "إنا لله وإنا إليه راجعون، اللهم أجرني في مصيبتي وأخلف لي خيرًا منها.",
+        "en": "We belong to Allah and to Him we return. O Allah, reward me in my affliction and replace it for me with something better."
+      },
+      "classification": "mustahabb",
+      "sources": [
+        {
+          "source_id": "muslim",
+          "reference": "918a",
+          "url": "https://sunnah.com/muslim:918a",
+          "authenticity": "sahih",
+          "checked_online": true
+        },
+        {
+          "source_id": "quran",
+          "reference": "2:156",
+          "url": "https://quran.com/2/156",
+          "authenticity": "quran",
+          "checked_online": true
+        }
+      ],
+      "verification": {
+        "status": "pending_verification",
+        "reviewers": [],
+        "notes": "Somali and English are translations of meaning by the app team — need review."
+      }
+    },
+    {
+      "content_version": 1,
+      "last_updated": "2026-11-26",
+      "gender": "both",
+      "id": "dua.abu_salamah",
+      "context": "at_death",
+      "title": {
+        "so": "Ducada marka indhaha la isku qabto",
+        "ar": "الدعاء عند إغماض الميت",
+        "en": "Supplication when closing the eyes"
+      },
+      "arabic_text": "اللَّهُمَّ اغْفِرْ لأَبِي سَلَمَةَ وَارْفَعْ دَرَجَتَهُ فِي الْمَهْدِيِّينَ وَاخْلُفْهُ فِي عَقِبِهِ فِي الْغَابِرِينَ وَاغْفِرْ لَنَا وَلَهُ يَا رَبَّ الْعَالَمِينَ وَافْسَحْ لَهُ فِي قَبْرِهِ . وَنَوِّرْ لَهُ فِيهِ",
+      "translation": {
+        "so": "Alloow u denbi dhaaf Abuu Salama, darajadiisana kor ugu qaad kuwa hanuunsan, ubadkiisa uga dambee kuwa haray, annaga iyo isagaba noo denbi dhaaf, Rabbiga caalamiintoow, qabrigiisana u ballaari una nuuree.",
+        "ar": "اللهم اغفر لأبي سلمة وارفع درجته في المهديين، واخلفه في عقبه في الغابرين، واغفر لنا وله يا رب العالمين، وافسح له في قبره ونوّر له فيه.",
+        "en": "O Allah, forgive Abu Salamah, raise his rank among the rightly guided, be his successor for those he left behind, forgive us and him, O Lord of the worlds, widen his grave and give him light in it."
+      },
+      "classification": "sunnah",
+      "sources": [
+        {
+          "source_id": "muslim",
+          "reference": "920a",
+          "url": "https://sunnah.com/muslim:920a",
+          "authenticity": "sahih",
+          "checked_online": true
+        }
+      ],
+      "note": {
+        "so": "Nebigu (scw) wuxuu ugu duceeyay Abuu Salama magaciisa. In magaca meydka lagu beddelo culimo ha laga hubiyo.",
+        "ar": "دعا النبي ﷺ لأبي سلمة باسمه، ويُراجَع أهل العلم في إبدال الاسم باسم الميت.",
+        "en": "The Prophet ﷺ prayed for Abu Salamah by name. Ask a scholar about substituting the deceased's name."
+      },
+      "verification": {
+        "status": "pending_verification",
+        "reviewers": []
+      }
+    },
+    {
+      "content_version": 1,
+      "last_updated": "2026-11-26",
+      "gender": "both",
+      "id": "dua.janazah_awf",
+      "context": "janazah_prayer",
+      "title": {
+        "so": "Ducada salaadda janaasada (1)",
+        "ar": "دعاء صلاة الجنازة (١)",
+        "en": "Funeral prayer supplication (1)"
+      },
+      "arabic_text": "اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ وَعَافِهِ وَاعْفُ عَنْهُ وَأَكْرِمْ نُزُلَهُ وَوَسِّعْ مُدْخَلَهُ وَاغْسِلْهُ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ وَنَقِّهِ مِنَ الْخَطَايَا كَمَا نَقَّيْتَ الثَّوْبَ الأَبْيَضَ مِنَ الدَّنَسِ وَأَبْدِلْهُ دَارًا خَيْرًا مِنْ دَارِهِ وَأَهْلاً خَيْرًا مِنْ أَهْلِهِ وَزَوْجًا خَيْرًا مِنْ زَوْجِهِ وَأَدْخِلْهُ الْجَنَّةَ وَأَعِذْهُ مِنْ عَذَابِ الْقَبْرِ أَوْ مِنْ عَذَابِ النَّارِ",
+      "translation": {
+        "so": "Alloow u denbi dhaaf, u naxariiso, caafimaad sii, cafi; sharaf u yeel martiqaadkiisa, ballaari meesha uu galayo; ku maydh biyo, baraf iyo roob-dhagax; denbiyada uga nadiifi sida maro cad wasakhda looga nadiifiyo; ugu beddel guri ka khayr badan gurigiisii, qoys ka khayr badan qoyskiisii iyo xaas ka khayr badan xaaskiisii; Jannada geli, kana magangeli cadaabka qabriga ama cadaabka naarta.",
+        "ar": "اللهم اغفر له وارحمه وعافه واعف عنه، وأكرم نزله ووسّع مدخله، واغسله بالماء والثلج والبرد، ونقّه من الخطايا كما نقّيت الثوب الأبيض من الدنس، وأبدله دارًا خيرًا من داره وأهلًا خيرًا من أهله وزوجًا خيرًا من زوجه، وأدخله الجنة وأعذه من عذاب القبر أو من عذاب النار.",
+        "en": "O Allah, forgive him, have mercy on him, keep him safe and pardon him; honour his reception and widen his entry; wash him with water, snow and hail; cleanse him of sins as a white garment is cleansed of dirt; give him a home better than his home, a family better than his family and a spouse better than his spouse; admit him to Paradise and protect him from the punishment of the grave — or from the punishment of the Fire."
+      },
+      "classification": "sunnah",
+      "sources": [
+        {
+          "source_id": "muslim",
+          "reference": "963a",
+          "url": "https://sunnah.com/muslim:963a",
+          "authenticity": "sahih",
+          "checked_online": true
+        }
+      ],
+      "note": {
+        "so": "Erayada xadiisku waa lab (lahu). Haweeneyda: culimo ha laga hubiyo in loo beddelo dhedig (lahaa).",
+        "ar": "ألفاظ الحديث بصيغة المذكر (له). وللمرأة: يُراجَع أهل العلم في تأنيث الضمائر (لها).",
+        "en": "The hadith wording is masculine (lahu). For a woman, ask a scholar about using the feminine forms (laha)."
+      },
+      "verification": {
+        "status": "pending_verification",
+        "reviewers": []
+      }
+    },
+    {
+      "content_version": 1,
+      "last_updated": "2026-11-26",
+      "gender": "both",
+      "id": "dua.janazah_general",
+      "context": "janazah_prayer",
+      "title": {
+        "so": "Ducada salaadda janaasada (2)",
+        "ar": "دعاء صلاة الجنازة (٢)",
+        "en": "Funeral prayer supplication (2)"
+      },
+      "arabic_text": "اللَّهُمَّ اغْفِرْ لِحَيِّنَا وَمَيِّتِنَا وَشَاهِدِنَا وَغَائِبِنَا وَصَغِيرِنَا وَكَبِيرِنَا وَذَكَرِنَا وَأُنْثَانَا اللَّهُمَّ مَنْ أَحْيَيْتَهُ مِنَّا فَأَحْيِهِ عَلَى الإِسْلاَمِ وَمَنْ تَوَفَّيْتَهُ مِنَّا فَتَوَفَّهُ عَلَى الإِيمَانِ اللَّهُمَّ لاَ تَحْرِمْنَا أَجْرَهُ وَلاَ تُضِلَّنَا بَعْدَهُ",
+      "translation": {
+        "so": "Alloow u denbi dhaaf kuweenna nool iyo kuweenna dhintay, kuweenna jooga iyo kuweenna maqan, yaraheenna iyo waaweyneenna, raggeenna iyo dumarkeenna. Alloow qofkii aad nooleyso Islaam ku nooleey, qofkii aad oofsatana iimaan ku oofso. Alloow ha naga reebin ajarkiisa, hana na lumin isaga kadib.",
+        "ar": "اللهم اغفر لحيّنا وميّتنا وشاهدنا وغائبنا وصغيرنا وكبيرنا وذكرنا وأنثانا، اللهم من أحييته منا فأحيه على الإسلام ومن توفيته منا فتوفه على الإيمان، اللهم لا تحرمنا أجره ولا تضلنا بعده.",
+        "en": "O Allah, forgive our living and our dead, those present and those absent, our young and our old, our males and our females. O Allah, whoever of us You keep alive, keep alive upon Islam, and whoever of us You take, take upon faith. O Allah, do not deprive us of his reward and do not let us go astray after him."
+      },
+      "classification": "sunnah",
+      "sources": [
+        {
+          "source_id": "ibnmajah",
+          "reference": "1498",
+          "url": "https://sunnah.com/ibnmajah:1498",
+          "authenticity": "hasan",
+          "grader": "Darussalam",
+          "checked_online": true
+        },
+        {
+          "source_id": "abudawud",
+          "reference": "3201",
+          "url": "https://sunnah.com/abudawud:3201",
+          "authenticity": "sahih",
+          "grader": "al-Albani",
+          "checked_online": true
+        },
+        {
+          "source_id": "tirmidhi",
+          "reference": "1024",
+          "url": "https://sunnah.com/tirmidhi:1024",
+          "authenticity": "sahih",
+          "grader": "Darussalam",
+          "checked_online": true
+        }
+      ],
+      "note": {
+        "so": "Qoraalkan waa erayada Ibnu Maajah. Abuu Daawuud wuxuu leeyahay \"iimaan\" nolosha iyo \"Islaam\" geerida; at-Tirmidhi ma laha jumladda u dambeysa.",
+        "ar": "هذا لفظ ابن ماجه. وعند أبي داود: «فأحيه على الإيمان… فتوفه على الإسلام»، وليس عند الترمذي الجملة الأخيرة.",
+        "en": "This is the wording of Ibn Majah. Abu Dawud has \"faith\" for life and \"Islam\" for death; al-Tirmidhi lacks the final sentence."
+      },
+      "verification": {
+        "status": "pending_verification",
+        "reviewers": []
+      }
+    },
+    {
+      "content_version": 1,
+      "last_updated": "2026-11-26",
+      "gender": "both",
+      "id": "dua.child",
+      "context": "janazah_prayer",
+      "title": {
+        "so": "Ducada ilmaha yar",
+        "ar": "الدعاء للطفل",
+        "en": "Supplication for a child"
+      },
+      "arabic_text": "اللَّهُمَّ اجْعَلْهُ لَنَا فَرَطًا وَسَلَفًا وَأَجْرًا",
+      "translation": {
+        "so": "Alloow ka dhig mid noo hor maray (oo noo diyaariya khayr), mid na horreeyay, iyo ajar.",
+        "ar": "اللهم اجعله لنا فرطًا وسلفًا وأجرًا.",
+        "en": "O Allah, make him for us one who goes ahead, a forerunner, and a reward."
+      },
+      "classification": "mustahabb",
+      "sources": [
+        {
+          "source_id": "bukhari",
+          "reference": "Kitab al-Jana'iz, bab 65 (mu'allaq)",
+          "url": "https://sunnah.com/bukhari/23",
+          "authenticity": "athar",
+          "grader": "statement of al-Hasan al-Basri",
+          "checked_online": true
+        }
+      ],
+      "note": {
+        "so": "Tani waa qowlka al-Xasan al-Basri, ma aha xadiis Nebiga laga soo weriyay.",
+        "ar": "هذا من قول الحسن البصري، وليس حديثًا مرفوعًا.",
+        "en": "This is a saying of al-Hasan al-Basri, not a hadith of the Prophet."
+      },
+      "verification": {
+        "status": "draft",
+        "reviewers": [],
+        "notes": "Athar; English/Somali rendering of \"farat\" needs review."
+      }
+    },
+    {
+      "content_version": 1,
+      "last_updated": "2026-11-26",
+      "gender": "both",
+      "id": "dua.burial_placing",
+      "context": "burial",
+      "title": {
+        "so": "Marka meydka qabriga la dhigayo",
+        "ar": "عند وضع الميت في القبر",
+        "en": "When placing the deceased in the grave"
+      },
+      "arabic_text": "بِسْمِ اللَّهِ وَعَلَى سُنَّةِ رَسُولِ اللَّهِ صلى الله عليه وسلم",
+      "translation": {
+        "so": "Magaca Alle iyo sunnada Rasuulka Alle (scw) ayaan ku dhigaynaa.",
+        "ar": "بسم الله وعلى سنة رسول الله ﷺ.",
+        "en": "In the name of Allah and according to the Sunnah of the Messenger of Allah ﷺ."
+      },
+      "classification": "sunnah",
+      "sources": [
+        {
+          "source_id": "abudawud",
+          "reference": "3213",
+          "url": "https://sunnah.com/abudawud:3213",
+          "authenticity": "sahih",
+          "grader": "al-Albani",
+          "checked_online": true
+        },
+        {
+          "source_id": "tirmidhi",
+          "reference": "1046",
+          "url": "https://sunnah.com/tirmidhi:1046",
+          "authenticity": "sahih",
+          "grader": "Darussalam",
+          "checked_online": true
+        },
+        {
+          "source_id": "ibnmajah",
+          "reference": "1550",
+          "url": "https://sunnah.com/ibnmajah:1550",
+          "authenticity": "sahih",
+          "grader": "Darussalam",
+          "checked_online": true
+        }
+      ],
+      "verification": {
+        "status": "pending_verification",
+        "reviewers": []
+      }
+    },
+    {
+      "content_version": 1,
+      "last_updated": "2026-11-26",
+      "gender": "both",
+      "id": "dua.visiting_graves",
+      "context": "visiting_graves",
+      "title": {
+        "so": "Salaanta qabuuraha",
+        "ar": "السلام على أهل القبور",
+        "en": "Greeting the people of the graves"
+      },
+      "arabic_text": "السَّلاَمُ عَلَيْكُمْ أَهْلَ الدِّيَارِ مِنَ الْمُؤْمِنِينَ وَالْمُسْلِمِينَ وَإِنَّا إِنْ شَاءَ اللَّهُ لَلَاحِقُونَ أَسْأَلُ اللَّهَ لَنَا وَلَكُمْ الْعَافِيَةَ",
+      "translation": {
+        "so": "Nabadgelyo korkiinna ha ahaato, dadka guryahan deggan ee mu'miniinta iyo muslimiinta ah. Annaguna, haddii Alle idmo, waan idin soo raaci doonnaa. Alle ayaan u weydiinayaa annaga iyo idinkaba caafimaad.",
+        "ar": "السلام عليكم أهل الديار من المؤمنين والمسلمين، وإنا إن شاء الله للاحقون، أسأل الله لنا ولكم العافية.",
+        "en": "Peace be upon you, O dwellers of these abodes among the believers and the Muslims. We will, if Allah wills, join you. I ask Allah for well-being for us and for you."
+      },
+      "classification": "sunnah",
+      "sources": [
+        {
+          "source_id": "muslim",
+          "reference": "975",
+          "url": "https://sunnah.com/muslim:975",
+          "authenticity": "sahih",
+          "checked_online": true
+        }
+      ],
+      "note": {
+        "so": "Erayga \"bikum\" kuma jiro riwaayadda Muslim 975.",
+        "ar": "لفظ «بكم» ليس في رواية مسلم ٩٧٥.",
+        "en": "The word \"bikum\" is not in the narration of Muslim 975."
+      },
+      "verification": {
+        "status": "pending_verification",
+        "reviewers": []
+      }
+    },
+    {
+      "content_version": 1,
+      "last_updated": "2026-11-26",
+      "gender": "both",
+      "id": "dua.condolence",
+      "context": "condolence",
+      "title": {
+        "so": "Tacsida",
+        "ar": "التعزية",
+        "en": "Condolence"
+      },
+      "arabic_text": "إِنَّ لِلَّهِ مَا أَخَذَ وَلَهُ مَا أَعْطَى وَكُلٌّ عِنْدَهُ بِأَجَلٍ مُسَمًّى، فَلْتَصْبِرْ وَلْتَحْتَسِبْ",
+      "translation": {
+        "so": "Alle ayaa leh wuxuu qaatay, isaga ayaana leh wuxuu bixiyay, wax walbana xaggiisa waqti cayiman ayay ku leeyihiin. Ha samirto oo ajar ha ka filato.",
+        "ar": "إن لله ما أخذ وله ما أعطى، وكلٌّ عنده بأجل مسمّى، فلتصبر ولتحتسب.",
+        "en": "To Allah belongs what He took and to Him belongs what He gave, and everything has an appointed term with Him; so let her be patient and seek reward."
+      },
+      "classification": "mustahabb",
+      "sources": [
+        {
+          "source_id": "bukhari",
+          "reference": "1284",
+          "url": "https://sunnah.com/bukhari:1284",
+          "authenticity": "sahih",
+          "checked_online": true
+        },
+        {
+          "source_id": "muslim",
+          "reference": "923a",
+          "url": "https://sunnah.com/muslim:923a",
+          "authenticity": "sahih",
+          "checked_online": true
+        }
+      ],
+      "note": {
+        "so": "Nebigu (scw) wuxuu fariintan u diray gabadhiisa; \"ha samirto\" waxay ku socotaa iyada.",
+        "ar": "أرسل النبي ﷺ بهذا إلى ابنته، فقوله «فلتصبر» خطاب لها.",
+        "en": "The Prophet ﷺ sent this message to his daughter; \"let her be patient\" refers to her."
+      },
+      "verification": {
+        "status": "pending_verification",
+        "reviewers": []
+      }
+    }
+  ]
+}

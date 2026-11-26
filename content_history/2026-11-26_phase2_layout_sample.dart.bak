@@ -1,0 +1,85 @@
+import '../domain/models.dart';
+
+/// DEBUG-ONLY layout sample. Contains **no religious content** — only neutral
+/// placeholder text that states the real, scholar-approved text will replace
+/// it. Never shown in release builds (see [ContentRepository]).
+abstract final class SampleContent {
+  static const _arabicPlaceholder = 'نص عربي تجريبي — بانتظار المراجعة والاعتماد';
+
+  static LocalizedText _title(int n) => LocalizedText(
+        so: 'Tallaabada tusaalaha ah $n',
+        ar: 'خطوة تجريبية $n',
+        en: 'Sample step $n',
+      );
+
+  static const _body = LocalizedText(
+    so: 'Halkan waxaa soo geli doona qoraalka tallaabadan ee ay culimadu '
+        'ansixiyeen. Qoraalkan waa tusaale naqshadeed oo kaliya.',
+    ar: 'هنا سيظهر نص هذه الخطوة بعد اعتماده من أهل العلم. هذا النص للتصميم فقط.',
+    en: 'The scholar-approved text for this step will appear here. '
+        'This text is a design sample only.',
+  );
+
+  static const _note = LocalizedText(
+    so: 'Qoraal dheeraad ah (fiiro gaar ah) ayaa halkan iman kara.',
+    ar: 'قد تظهر هنا ملاحظة إضافية.',
+    en: 'An additional note may appear here.',
+  );
+
+  static List<GuidanceStep> get steps => [
+        for (final c in GuidanceCategory.values)
+          for (var i = 1; i <= 4; i++)
+            GuidanceStep(
+              id: '${c.name}.b.${i.toString().padLeft(3, '0')}',
+              category: c,
+              stepNumber: i,
+              gender: Gender.both,
+              title: _title(i),
+              body: _body,
+              arabicText: i == 2 ? _arabicPlaceholder : null,
+              notes: i == 3 ? _note : null,
+              sourceRefs: const [
+                SourceRef(sourceId: 'sample', locator: '—'),
+              ],
+              status: VerificationStatus.draft,
+            ),
+      ];
+
+  static const duas = <Dua>[
+    Dua(
+      id: 'sample.dua.1',
+      context: DuaContext.janazahPrayer,
+      arabicText: _arabicPlaceholder,
+      translation: LocalizedText(
+        so: 'Macnaha ducada ee la ansixiyay ayaa halkan iman doona.',
+        ar: 'سيظهر معنى الدعاء المعتمد هنا.',
+        en: 'The approved meaning of the dua will appear here.',
+      ),
+      sourceRefs: [SourceRef(sourceId: 'sample', locator: '—')],
+      status: VerificationStatus.draft,
+    ),
+    Dua(
+      id: 'sample.dua.2',
+      context: DuaContext.burial,
+      arabicText: _arabicPlaceholder,
+      translation: LocalizedText(
+        so: 'Macnaha ducada ee la ansixiyay ayaa halkan iman doona.',
+        ar: 'سيظهر معنى الدعاء المعتمد هنا.',
+        en: 'The approved meaning of the dua will appear here.',
+      ),
+      sourceRefs: [SourceRef(sourceId: 'sample', locator: '—')],
+      status: VerificationStatus.draft,
+    ),
+  ];
+
+  static const sources = <Source>[
+    Source(
+      id: 'sample',
+      title: LocalizedText(
+        so: 'Tixraac tusaale ah',
+        ar: 'مرجع تجريبي',
+        en: 'Sample reference',
+      ),
+    ),
+  ];
+}

@@ -1,0 +1,302 @@
+// ignore: unused_import
+import 'package:intl/intl.dart' as intl;
+
+import 'app_localizations.dart';
+
+// ignore_for_file: type=lint
+
+/// The translations for Arabic (`ar`).
+class AppLocalizationsAr extends AppLocalizations {
+  AppLocalizationsAr([String locale = 'ar']) : super(locale);
+
+  @override
+  String get appName => 'Hagidda Janaasada';
+
+  @override
+  String get appTagline => 'دليل تجهيز الجنازة خطوة بخطوة';
+
+  @override
+  String get navGuide => 'الدليل';
+
+  @override
+  String get navDuas => 'الأدعية';
+
+  @override
+  String get navSettings => 'الإعدادات';
+
+  @override
+  String get homeGreeting => 'السلام عليكم';
+
+  @override
+  String get homeIntro => 'اختر القسم الذي تحتاجه.';
+
+  @override
+  String get homeSections => 'الأقسام';
+
+  @override
+  String get categoryGhuslTitle => 'غسل الميت';
+
+  @override
+  String get categoryGhuslSubtitle => 'كيفية تغسيل الميت';
+
+  @override
+  String get categoryKafanTitle => 'تكفين الميت';
+
+  @override
+  String get categoryKafanSubtitle => 'كيفية تكفين الميت';
+
+  @override
+  String get categoryJanazahTitle => 'صلاة الجنازة';
+
+  @override
+  String get categoryJanazahSubtitle => 'كيفية الصلاة على الميت';
+
+  @override
+  String get categoryBurialTitle => 'دفن الميت';
+
+  @override
+  String get categoryBurialSubtitle => 'كيفية دفن الميت';
+
+  @override
+  String stepsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count خطوة',
+      few: '$count خطوات',
+      two: 'خطوتان',
+      one: 'خطوة واحدة',
+      zero: 'لا خطوات',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get genderSheetTitle => 'هل المتوفى رجل أم امرأة؟';
+
+  @override
+  String get genderSheetHint => 'تختلف بعض الخطوات بحسب ذلك.';
+
+  @override
+  String get genderMale => 'رجل';
+
+  @override
+  String get genderFemale => 'امرأة';
+
+  @override
+  String get genderChange => 'تغيير';
+
+  @override
+  String stepOf(int current, int total) {
+    return 'الخطوة $current من $total';
+  }
+
+  @override
+  String get start => 'ابدأ';
+
+  @override
+  String get next => 'التالي';
+
+  @override
+  String get previous => 'السابق';
+
+  @override
+  String get finish => 'إنهاء';
+
+  @override
+  String get close => 'إغلاق';
+
+  @override
+  String get source => 'المرجع';
+
+  @override
+  String get references => 'المراجع والمصادر';
+
+  @override
+  String get referencesEmpty => 'ستُضاف المراجع بعد اعتماد المحتوى.';
+
+  @override
+  String get contentPendingTitle => 'المحتوى قيد المراجعة';
+
+  @override
+  String get contentPendingBody =>
+      'ستُضاف إرشادات هذا القسم بعد اعتمادها من أهل العلم.';
+
+  @override
+  String get draftBadge => 'مسودة · غير معتمد';
+
+  @override
+  String get illustration => 'رسم توضيحي';
+
+  @override
+  String get duasTitle => 'الأدعية';
+
+  @override
+  String get duasIntro => 'أدعية الجنازة والدفن.';
+
+  @override
+  String get duaContextAtDeath => 'عند الوفاة';
+
+  @override
+  String get duaContextJanazahPrayer => 'صلاة الجنازة';
+
+  @override
+  String get duaContextBurial => 'عند الدفن';
+
+  @override
+  String get duaContextAfterBurial => 'بعد الدفن';
+
+  @override
+  String get duaContextCondolence => 'تعزية أهل الميت';
+
+  @override
+  String get duaMeaning => 'المعنى';
+
+  @override
+  String get settingsTitle => 'الإعدادات';
+
+  @override
+  String get settingsLanguage => 'اللغة';
+
+  @override
+  String get settingsAppearance => 'المظهر';
+
+  @override
+  String get settingsTheme => 'السمة';
+
+  @override
+  String get themeSystem => 'النظام';
+
+  @override
+  String get themeLight => 'فاتح';
+
+  @override
+  String get themeDark => 'داكن';
+
+  @override
+  String get settingsTextSize => 'حجم الخط';
+
+  @override
+  String get textSizePreview => 'سيظهر النص بهذا الحجم.';
+
+  @override
+  String get settingsInformation => 'معلومات';
+
+  @override
+  String get about => 'حول التطبيق';
+
+  @override
+  String get aboutBody =>
+      'تطبيق Hagidda Janaasada دليل مجاني يساعد الأسر والمتطوعين على تجهيز الجنازة خطوة بخطوة.';
+
+  @override
+  String get disclaimerTitle => 'تنبيه';
+
+  @override
+  String get disclaimerBody =>
+      'هذا التطبيق دليل عام. في الحالات الخاصة، استشر عالمًا أو إمامًا تثق به.';
+
+  @override
+  String get privacyNote => 'لا نجمع أي بيانات. لا يتطلب إنترنت أو تسجيلًا.';
+
+  @override
+  String appVersion(String version) {
+    return 'الإصدار $version';
+  }
+
+  @override
+  String get categoryPreparationTitle => 'عند الاحتضار والوفاة';
+
+  @override
+  String get categoryPreparationSubtitle => 'ما يُفعل أولًا';
+
+  @override
+  String get statusDraft => 'مسودة';
+
+  @override
+  String get statusPending => 'بانتظار التحقق';
+
+  @override
+  String get statusVerified => 'تم التحقق · غير معتمد';
+
+  @override
+  String get statusApproved => 'معتمد';
+
+  @override
+  String get statusRejected => 'مرفوض';
+
+  @override
+  String get reviewBanner =>
+      'نسخة المراجعة: لم يعتمد أهل العلم هذا المحتوى بعد، فلا يُؤخذ حكمًا شرعيًا معتمدًا.';
+
+  @override
+  String get classFardKifayah => 'فرض كفاية';
+
+  @override
+  String get classWajib => 'واجب';
+
+  @override
+  String get classSunnah => 'سنة';
+
+  @override
+  String get classMustahabb => 'مستحب';
+
+  @override
+  String get classMubah => 'مباح';
+
+  @override
+  String get classMakruh => 'مكروه';
+
+  @override
+  String get classHaram => 'حرام';
+
+  @override
+  String get authQuran => 'قرآن';
+
+  @override
+  String get authSahih => 'صحيح';
+
+  @override
+  String get authHasan => 'حسن';
+
+  @override
+  String get authDaif => 'ضعيف';
+
+  @override
+  String get authAthar => 'أثر';
+
+  @override
+  String get originalText => 'النص الأصلي';
+
+  @override
+  String get differencesTitle => 'خلاف الفقهاء';
+
+  @override
+  String get schoolHanafi => 'الحنفية';
+
+  @override
+  String get schoolMaliki => 'المالكية';
+
+  @override
+  String get schoolShafii => 'الشافعية';
+
+  @override
+  String get schoolHanbali => 'الحنابلة';
+
+  @override
+  String get schoolMajority => 'الجمهور';
+
+  @override
+  String get schoolOther => 'قول آخر';
+
+  @override
+  String get duaContextVisitingGraves => 'زيارة القبور';
+
+  @override
+  String get notCheckedOnline => 'لم يُتحقق منه';
+
+  @override
+  String contentVersion(String version) {
+    return 'إصدار المحتوى $version';
+  }
+}

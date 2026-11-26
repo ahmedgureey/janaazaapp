@@ -1,0 +1,180 @@
+import 'package:flutter/material.dart';
+
+import '../../application/app_settings.dart';
+import '../../core/constants.dart';
+import '../../core/l10n/l10n.dart';
+import '../../core/theme/app_spacing.dart';
+import '../components/app_card.dart';
+import '../components/app_logo.dart';
+import '../components/app_top_bar.dart';
+import '../components/content_widgets.dart';
+import '../components/language_selector.dart';
+import '../components/page_body.dart';
+import 'references_screen.dart';
+
+/// Settings: Language · Appearance · Information. No account options.
+class SettingsScreen extends StatelessWidget {
+  const SettingsScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final l = context.l10n;
+    final settings = AppScope.of(context);
+    final t = Theme.of(context).textTheme;
+
+    return PageBody(
+      child: ListView(
+        padding: const EdgeInsets.fromLTRB(
+          AppSpacing.gutter, AppSpacing.xl, AppSpacing.gutter, AppSpacing.xxl,
+        ),
+        children: [
+          PageHeader(title: l.settingsTitle),
+          const SizedBox(height: AppSpacing.xxl),
+
+          SectionHeader(l.settingsLanguage),
+          AppCard(
+            padding: const EdgeInsets.symmetric(vertical: AppSpacing.xs),
+            child: LanguageSelector(
+              selected: settings.language,
+              onChanged: settings.setLanguage,
+            ),
+          ),
+          const SizedBox(height: AppSpacing.xl),
+
+          SectionHeader(l.settingsAppearance),
+          AppCard(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(l.settingsTheme, style: t.titleSmall),
+                const SizedBox(height: AppSpacing.md),
+                SizedBox(
+                  width: double.infinity,
+                  child: SegmentedButton<ThemeMode>(
+                    showSelectedIcon: false,
+                    segments: [
+                      ButtonSegment(value: ThemeMode.system, label: _segmentLabel(l.themeSystem)),
+                      ButtonSegment(value: ThemeMode.light, label: _segmentLabel(l.themeLight)),
+                      ButtonSegment(value: ThemeMode.dark, label: _segmentLabel(l.themeDark)),
+                    ],
+                    selected: {settings.themeMode},
+                    onSelectionChanged: (s) => settings.setThemeMode(s.first),
+                  ),
+                ),
+                const SizedBox(height: AppSpacing.xl),
+                const Divider(),
+                const SizedBox(height: AppSpacing.lg),
+                Text(l.settingsTextSize, style: t.titleSmall),
+                Row(
+                  children: [
+                    Text('A', style: t.bodySmall),
+                    Expanded(
+                      child: Slider(
+                        value: settings.textScale,
+                        min: AppConstants.minTextScale,
+                        max: AppConstants.maxTextScale,
+                        divisions: 5,
+                        label: '${(settings.textScale * 100).round()}%',
+                        onChanged: settings.setTextScale,
+                      ),
+                    ),
+                    Text('A', style: t.titleLarge),
+                  ],
+                ),
+                Text(l.textSizePreview, style: t.bodyMedium),
+              ],
+            ),
+          ),
+          const SizedBox(height: AppSpacing.xl),
+
+          SectionHeader(l.settingsInformation),
+          AppCard(
+            padding: EdgeInsets.zero,
+            child: Column(
+              children: [
+                ListTile(
+                  leading: const Icon(Icons.menu_book_outlined),
+                  title: Text(l.references),
+                  trailing: const Icon(Icons.chevron_right_rounded),
+                  onTap: () => Navigator.of(context).push(
+                    MaterialPageRoute<void>(builder: (_) => const ReferencesScreen()),
+                  ),
+                ),
+                const Divider(indent: 56),
+                ListTile(
+                  leading: const Icon(Icons.info_outline_rounded),
+                  title: Text(l.about),
+                  trailing: const Icon(Icons.chevron_right_rounded),
+                  onTap: () => _showAbout(context),
+                ),
+              ],
+            ),
+          ),
+          const SizedBox(height: AppSpacing.xl),
+          Center(
+            child: Text(
+              '${l.appVersion(AppConstants.appVersion)} · '
+              '${l.contentVersion(settings.content.manifest.contentVersion)}',
+              style: t.bodySmall,
+              textAlign: TextAlign.center,
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
+  Widget _segmentLabel(String text) =>
+      Text(text, maxLines: 1, overflow: TextOverflow.ellipsis);
+
+  void _showAbout(BuildContext context) {
+    final l = context.l10n;
+    final t = Theme.of(context).textTheme;
+    showModalBottomSheet<void>(
+      context: context,
+      isScrollControlled: true,
+      useSafeArea: true,
+      builder: (_) => SingleChildScrollView(
+        padding: const EdgeInsets.fromLTRB(
+          AppSpacing.gutter, 0, AppSpacing.gutter, AppSpacing.xl,
+        ),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Row(
+              children: [
+                const AppLogo(size: 48),
+                const SizedBox(width: AppSpacing.lg),
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(l.appName, style: t.titleLarge),
+                      Text(l.appVersion(AppConstants.appVersion), style: t.bodySmall),
+                    ],
+                  ),
+                ),
+              ],
+            ),
+            const SizedBox(height: AppSpacing.xl),
+            Text(l.aboutBody, style: t.bodyLarge),
+            const SizedBox(height: AppSpacing.xl),
+            NoteBox(
+              icon: Icons.info_outline_rounded,
+              text: '${l.disclaimerTitle}: ${l.disclaimerBody}',
+            ),
+            const SizedBox(height: AppSpacing.lg),
+            Row(
+              children: [
+                Icon(Icons.lock_outline_rounded,
+                    size: 18, color: Theme.of(context).colorScheme.onSurfaceVariant),
+                const SizedBox(width: AppSpacing.sm),
+                Expanded(child: Text(l.privacyNote, style: t.bodySmall)),
+              ],
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}

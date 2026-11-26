@@ -1,0 +1,140 @@
+import 'package:flutter/material.dart';
+
+import '../../application/app_settings.dart';
+import '../../core/l10n/l10n.dart';
+import '../../core/theme/app_spacing.dart';
+import '../../domain/models.dart';
+import '../labels.dart';
+import '../screens/references_screen.dart';
+import 'app_card.dart';
+import 'content_widgets.dart';
+
+/// Status + classification tags shown above a step or dua.
+class ContentTags extends StatelessWidget {
+  const ContentTags({super.key, required this.status, this.classification});
+
+  final VerificationStatus status;
+  final Classification? classification;
+
+  @override
+  Widget build(BuildContext context) {
+    final l = context.l10n;
+    final approved = status == VerificationStatus.approved;
+    if (approved && classification == null) return const SizedBox.shrink();
+    return Wrap(
+      spacing: AppSpacing.sm,
+      runSpacing: AppSpacing.sm,
+      children: [
+        if (!approved) InfoTag(label: status.label(l), warning: true),
+        if (classification != null) InfoTag(label: classification!.label(l)),
+      ],
+    );
+  }
+}
+
+/// Tappable list of references, each with its authenticity grade.
+class SourceList extends StatelessWidget {
+  const SourceList({super.key, required this.refs});
+
+  final List<SourceRef> refs;
+
+  @override
+  Widget build(BuildContext context) {
+    if (refs.isEmpty) return const SizedBox.shrink();
+    final l = context.l10n;
+    final settings = AppScope.of(context);
+    final lang = settings.language.code;
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        SectionHeader(l.references),
+        Wrap(
+          spacing: AppSpacing.sm,
+          runSpacing: AppSpacing.sm,
+          children: [
+            for (final ref in refs)
+              SourceChip(
+                label: sourceRefLabel(l, settings.content.sourceById(ref.sourceId), ref, lang),
+                onTap: () => Navigator.of(context).push(
+                  MaterialPageRoute<void>(
+                    builder: (_) => ReferencesScreen(highlightId: ref.sourceId),
+                  ),
+                ),
+              ),
+          ],
+        ),
+      ],
+    );
+  }
+}
+
+/// Collapsible panel listing differences between the schools of fiqh.
+/// Collapsed by default so the main instruction stays uncluttered.
+class DifferencesPanel extends StatelessWidget {
+  const DifferencesPanel({super.key, required this.differences});
+
+  final Differences differences;
+
+  @override
+  Widget build(BuildContext context) {
+    final l = context.l10n;
+    final lang = AppScope.of(context).language.code;
+    final t = Theme.of(context).textTheme;
+    return AppCard(
+      padding: EdgeInsets.zero,
+      child: Theme(
+        data: Theme.of(context).copyWith(dividerColor: Colors.transparent),
+        child: ExpansionTile(
+          leading: const Icon(Icons.account_balance_outlined),
+          title: Text(l.differencesTitle, style: t.titleSmall),
+          childrenPadding: const EdgeInsets.fromLTRB(
+            AppSpacing.lg, 0, AppSpacing.lg, AppSpacing.lg,
+          ),
+          expandedCrossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text(differences.summary.resolve(lang), style: t.bodyMedium),
+            for (final o in differences.opinions) ...[
+              const SizedBox(height: AppSpacing.md),
+              Text(o.school.label(l), style: t.labelMedium),
+              const SizedBox(height: AppSpacing.xxs),
+              Text(o.opinion.resolve(lang), style: t.bodyMedium),
+            ],
+            if (differences.sourceRefs.isNotEmpty) ...[
+              const SizedBox(height: AppSpacing.lg),
+              SourceList(refs: differences.sourceRefs),
+            ],
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+/// Labelled block for original Arabic wording.
+class OriginalTextBlock extends StatelessWidget {
+  const OriginalTextBlock({super.key, required this.text, this.fontSize = 24});
+
+  final String text;
+  final double fontSize;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    return Container(
+      width: double.infinity,
+      padding: AppSpacing.card,
+      decoration: BoxDecoration(
+        color: scheme.surfaceContainerLow,
+        borderRadius: AppRadii.mdAll,
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text(context.l10n.originalText, style: Theme.of(context).textTheme.labelSmall),
+          const SizedBox(height: AppSpacing.sm),
+          ArabicText(text, fontSize: fontSize),
+        ],
+      ),
+    );
+  }
+}

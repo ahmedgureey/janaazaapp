@@ -1,0 +1,133 @@
+# Hagidda Janaasada — Implementation Roadmap
+
+> Phase 1 deliverable. Status: **Draft for approval**.
+> Each phase ends with a review checkpoint; no phase starts without owner approval.
+
+---
+
+## Phase 1 — Audit & architecture ✅
+- Audited the project: it is an unmodified Flutter counter template; no content, assets, l10n or screens.
+- Produced `REQUIREMENTS.md`, `SCREEN_FLOW.md`, `DATA_MODEL.md`, `IMPLEMENTATION_ROADMAP.md`.
+- No source code, configuration or packages changed.
+
+**Exit:** owner answers the decisions in §7 below.
+
+---
+
+## Phase 2 — Foundation & UI design system ✅ (completed 2026-11-26, awaiting approval)
+Goal: a running, localized, RTL-capable app with the new visual identity.
+
+**Done**
+- [x] Dependencies added (minimal): `flutter_localizations` (SDK), `intl`, `shared_preferences`. **No state-management package** — plain `ChangeNotifier` + `InheritedNotifier` (`AppScope`).
+- [x] Folder structure `core/ domain/ data/ application/ presentation/`.
+- [x] gen-l10n: `lib/l10n/app_so.arb` (template), `app_ar.arb`, `app_en.arb`. **Somali is the default language.** Somali fallback delegates for Material/Cupertino/Widgets (issue I-5 confirmed: `so` is not shipped by `flutter_localizations`).
+- [x] Design system: `AppColors` (light/dark), `AppSpacing`/`AppRadii`/`AppSizes`/`AppDurations`, `AppTypography` (incl. Arabic style, line-height 2.0), `AppTheme` (all component themes).
+- [x] Reusable components: `AppButton`, `AppCard`, `AppTopBar`, `PageHeader`, `AppNavigationBar`, `StepProgressIndicator`, `LanguageSelector`, `CategoryTile`, `GenderOptionCard`, `ArabicText`, `SourceChip`, `DraftBadge`, `NoteBox`, `EmptyState`, `IllustrationFrame`, `IconBadge`, `SectionHeader`, `PageBody`, `AppLogo` (vector).
+- [x] Screens: Splash (fade/scale), Home (Guide tab), Male/Female bottom sheet, Category overview, Step viewer, Duas tab (inline, no detail screen), Settings tab (language, theme, text size, references, about/disclaimer sheet), References.
+- [x] Native launch background colour (Android light/night, iOS storyboard); display name "Hagidda Janaasada" on Android and iOS; pubspec description.
+- [x] Release content gate: only `approved` content shown; debug builds (or `--dart-define=SHOW_DRAFT_CONTENT=true` reviewer builds) show a clearly marked, **non-religious** layout sample.
+- [x] Template counter test replaced with 23 tests (3 languages × 4 screen sizes overflow checks, large text, RTL, navigation, gender logic, content gate).
+- [x] `flutter analyze`: no issues. `flutter test`: 23/23 pass. Visual check of every screen in Somali, Arabic (RTL) and English, light and dark, via a web build.
+
+**Deferred / not done in Phase 2**
+- [ ] `git init` — still awaiting owner approval.
+- [ ] Application ID still `com.example.hagahajanazada` — awaiting decision.
+- [ ] Bundled Arabic font (Amiri / Noto Naskh Arabic) — needs a font file download approval; system Arabic fonts used meanwhile.
+- [ ] Removal of `web/` and `windows/` — awaiting decision (web was useful for visual review).
+- [ ] Android/iOS native builds not verified on this machine (no Android SDK; iOS needs macOS).
+- [ ] App launcher icons still the Flutter default (Phase 7).
+- [ ] "Continue where you left off" (moved to Phase 3 with progress persistence).
+- [ ] Reference design and existing brand colours were not provided; a calm green/sand palette was chosen and can be swapped in `app_colors.dart`.
+
+**Exit:** app launches, language switch works live, Arabic mirrors correctly. ✅ (verified on web build + widget tests)
+
+## Phase 3 — Islamic content management & verification ✅ (completed 2026-11-26, awaiting approval)
+Goal: structured, sourced, trilingual content with a verification workflow, connected to the screens.
+
+**Done**
+- [x] Audit: no religious content existed before; the Phase 2 placeholder sample was archived in `content_history/`.
+- [x] Research and checking:
+  - 50+ hadith references read on sunnah.com, each with its number, grade and exact Arabic;
+  - Qur'an text fetched from the Quran.com API;
+  - school positions taken from Bidayat al-Mujtahid, Dar al-Ifta, IslamQA and Ibn Baz.
+- [x] Content pack `2026.11.26-1` (schema v2), covering 5 categories:
+  - 36 step records and 8 duas;
+  - 13 sources and 97 distinct references;
+  - male/female variants only where the sources differ.
+- [x] Data model with every required field: IDs, translations, original text, classification, source, URL, grade, differences, illustration ID, status, reviewers, versions and dates.
+- [x] `ContentRepository.loadBundled()` reads the JSON offline. The male/female question is now derived from the content.
+- [x] `ContentValidator`: duplicate IDs, translations, ordering, sources and grades, and the reviewer rules for verified/approved.
+- [x] Screens show:
+  - status and classification tags;
+  - the original Arabic text block;
+  - graded references;
+  - a collapsible "Differences of scholarly opinion" panel;
+  - the review banner;
+  - a references screen listing every citation with its link;
+  - the content version in Settings.
+- [x] Docs: `ISLAMIC_CONTENT_AUDIT.md`, `ISLAMIC_SOURCES.md`, `CONTENT_VERIFICATION_REPORT.md`, `SCHOLAR_REVIEW_CHECKLIST.md`; `DATA_MODEL.md` updated.
+- [x] `flutter analyze`: no issues. `flutter test`: 39/39 pass (15 content-validation tests, 24 widget tests).
+
+**Not done / carried forward**
+- [ ] **No item is verified or approved.** Store builds show "Content under review" until scholars approve (see `SCHOLAR_REVIEW_CHECKLIST.md`).
+- [ ] 8 items remain `draft` (see `CONTENT_VERIFICATION_REPORT.md` §2).
+- [ ] Missing topics that need scholar input: tayammum, damaged bodies, infants, prayer in absentia, night or sea burial, transport abroad, mourning.
+- [ ] The 6 dorar.net references need to be read in full.
+- [ ] Progress persistence ("Continue where you left off") — moved to Phase 6.
+- [ ] Spreadsheet → JSON tool for content authors (optional).
+
+**Exit:** content is structured, sourced and connected; nothing unapproved reaches store users. ✅
+
+## Phase 4 — Scholar approval & illustrations
+Goal: approved content. **Scholar-led; I only import and structure what reviewers decide.**
+
+1. Scholar review using `SCHOLAR_REVIEW_CHECKLIST.md` → `approved` status with reviewer and date.
+2. Somali translation review by a native speaker.
+3. Illustrations for each `illustration_id`: produce/collect, compress (WebP/SVG), add alt text.
+4. Proof-read Arabic tashkeel rendering on real Android & iOS devices; bundle an Arabic font.
+
+**Exit:** every category has 100 % approved content in all three languages.
+
+## Phase 5 — Optional online content updates *(only if approved)*
+1. Choose a static host (no backend server, no database, no auth).
+2. `ContentUpdateService`: manual "Check for updates" in Settings (no background polling), download manifest → verify SHA-256 → verify `schemaVersion`/`minAppVersion` → store in app documents dir → atomic swap → fallback to bundled pack on any error.
+3. Add `http` (+ `crypto`, `path_provider`), `INTERNET` permission.
+4. Consider signing the manifest so a compromised host cannot inject altered religious content.
+
+**Exit:** update can be published and received; corrupted/tampered pack is rejected.
+
+## Phase 6 — UI/UX polish & accessibility
+- Visual design pass (respectful, calm), motion kept minimal.
+- Screen-reader labels in 3 languages, 200 % text scale, contrast check.
+- Usability test with 3–5 target users (Somali speakers, a mosque volunteer).
+
+## Phase 7 — Release
+- App icons, native splash, store screenshots in 3 languages, privacy policy ("no data collected").
+- Android signing / App Bundle; iOS signing / TestFlight.
+- Final content-version freeze and release-build content gate check.
+
+---
+
+## Risks
+
+| Risk | Impact | Mitigation |
+|---|---|---|
+| Unverified or incorrect religious content shipped | **Critical** — harms users' worship and trust | Approval status + release gate + named reviewer; I never author rulings. |
+| Somali not supported by `flutter_localizations` | Crash or mixed-language widgets | Fallback delegate (Phase 2), tested. |
+| Arabic diacritics render poorly on some devices | Misreading of duas | Bundled Arabic font; device testing (Phase 4). |
+| Translation inconsistency across 3 languages | Confusing guidance | Single record holds all 3 translations; validator flags gaps. |
+| Tampered online content | Altered religious text | Checksums, optional signature, bundled fallback, updates opt-in. |
+| Scope creep (accounts, analytics, Q&A) | Delay, privacy issues | Explicitly out of scope in `REQUIREMENTS.md`. |
+| No version control | Lost work | `git init` first step of Phase 2. |
+| App-store rejection (com.example ID, missing privacy policy) | Release delay | Fixed in Phase 2 / 7. |
+
+## 7. Decisions needed before Phase 2
+1. Official app name spelling + application/bundle ID (e.g. `so.<org>.hagiddajanaasada`).
+2. Madhhab basis (proposed: Shafi'i) and how differences are displayed.
+3. Reviewing scholar(s) and approval record format.
+4. Online updates at v1.0: yes / later? Host?
+5. State management: `provider` (recommended, simplest) / Riverpod / none.
+6. Initialize git now? Remove `web/` and `windows/`?
+7. Include transliteration for duas?
+8. Include optional `preparation` category?
+9. Default first-launch language.

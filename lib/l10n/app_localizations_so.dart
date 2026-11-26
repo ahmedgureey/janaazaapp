@@ -1,0 +1,297 @@
+// ignore: unused_import
+import 'package:intl/intl.dart' as intl;
+
+import 'app_localizations.dart';
+
+// ignore_for_file: type=lint
+
+/// The translations for Somali (`so`).
+class AppLocalizationsSo extends AppLocalizations {
+  AppLocalizationsSo([String locale = 'so']) : super(locale);
+
+  @override
+  String get appName => 'Hagidda Janaasada';
+
+  @override
+  String get appTagline => 'Hagaha diyaarinta janaasada';
+
+  @override
+  String get navGuide => 'Hage';
+
+  @override
+  String get navDuas => 'Ducooyin';
+
+  @override
+  String get navSettings => 'Dejin';
+
+  @override
+  String get homeGreeting => 'Assalaamu calaykum';
+
+  @override
+  String get homeIntro => 'Dooro qaybta aad u baahan tahay.';
+
+  @override
+  String get homeSections => 'Qaybaha';
+
+  @override
+  String get categoryGhuslTitle => 'Maydhidda meydka';
+
+  @override
+  String get categoryGhuslSubtitle => 'Sida meydka loo maydho';
+
+  @override
+  String get categoryKafanTitle => 'Kafan-gelinta';
+
+  @override
+  String get categoryKafanSubtitle => 'Sida meydka loo kafanto';
+
+  @override
+  String get categoryJanazahTitle => 'Salaadda janaasada';
+
+  @override
+  String get categoryJanazahSubtitle => 'Sida loogu tukado meydka';
+
+  @override
+  String get categoryBurialTitle => 'Aasidda';
+
+  @override
+  String get categoryBurialSubtitle => 'Sida meydka loo aaso';
+
+  @override
+  String stepsCount(int count) {
+    return '$count tallaabo';
+  }
+
+  @override
+  String get genderSheetTitle => 'Meydku waa nin mise haweeney?';
+
+  @override
+  String get genderSheetHint =>
+      'Tallaabooyinka qaarkood way kala duwan yihiin.';
+
+  @override
+  String get genderMale => 'Nin';
+
+  @override
+  String get genderFemale => 'Haweeney';
+
+  @override
+  String get genderChange => 'Beddel';
+
+  @override
+  String stepOf(int current, int total) {
+    return 'Tallaabo $current / $total';
+  }
+
+  @override
+  String get start => 'Bilow';
+
+  @override
+  String get next => 'Xiga';
+
+  @override
+  String get previous => 'Hore';
+
+  @override
+  String get finish => 'Dhammee';
+
+  @override
+  String get close => 'Xir';
+
+  @override
+  String get source => 'Tixraac';
+
+  @override
+  String get references => 'Tixraacyada';
+
+  @override
+  String get referencesEmpty =>
+      'Tixraacyada waa la soo gelin doonaa marka nuxurka la ansixiyo.';
+
+  @override
+  String get contentPendingTitle => 'Nuxurka waa la hubinayaa';
+
+  @override
+  String get contentPendingBody =>
+      'Tilmaamaha qaybtan waa la soo gelin doonaa marka culimadu ansixiyaan.';
+
+  @override
+  String get draftBadge => 'Qabyo · lama ansixin';
+
+  @override
+  String get illustration => 'Sawir';
+
+  @override
+  String get duasTitle => 'Ducooyinka';
+
+  @override
+  String get duasIntro => 'Ducooyinka janaasada iyo aaska.';
+
+  @override
+  String get duaContextAtDeath => 'Marka qofku dhinto';
+
+  @override
+  String get duaContextJanazahPrayer => 'Salaadda janaasada';
+
+  @override
+  String get duaContextBurial => 'Aaska';
+
+  @override
+  String get duaContextAfterBurial => 'Aaska kadib';
+
+  @override
+  String get duaContextCondolence => 'Tacsida qoyska';
+
+  @override
+  String get duaMeaning => 'Macnaha';
+
+  @override
+  String get settingsTitle => 'Dejinta';
+
+  @override
+  String get settingsLanguage => 'Luqadda';
+
+  @override
+  String get settingsAppearance => 'Muuqaalka';
+
+  @override
+  String get settingsTheme => 'Midabka';
+
+  @override
+  String get themeSystem => 'Taleefanka';
+
+  @override
+  String get themeLight => 'Iftiin';
+
+  @override
+  String get themeDark => 'Mugdi';
+
+  @override
+  String get settingsTextSize => 'Cabbirka qoraalka';
+
+  @override
+  String get textSizePreview => 'Qoraalku sidan ayuu u muuqan doonaa.';
+
+  @override
+  String get settingsInformation => 'Macluumaad';
+
+  @override
+  String get about => 'Ku saabsan';
+
+  @override
+  String get aboutBody =>
+      'Hagidda Janaasada waa hage bilaash ah oo qoysaska iyo mutadawiciinta ku caawiya diyaarinta janaasada, tallaabo-tallaabo.';
+
+  @override
+  String get disclaimerTitle => 'Ogeysiis';
+
+  @override
+  String get disclaimerBody =>
+      'App-kani waa hage guud. Xaaladaha gaarka ah, la tasho sheekh ama imaam aad ku kalsoon tahay.';
+
+  @override
+  String get privacyNote =>
+      'Xog lagama ururiyo. Uma baahnid internet ama is-diiwaangelin.';
+
+  @override
+  String appVersion(String version) {
+    return 'Nooca $version';
+  }
+
+  @override
+  String get categoryPreparationTitle => 'Marka qofku dhinto';
+
+  @override
+  String get categoryPreparationSubtitle =>
+      'Waxa la sameeyo marka ugu horreysa';
+
+  @override
+  String get statusDraft => 'Qabyo';
+
+  @override
+  String get statusPending => 'Sugaya hubin';
+
+  @override
+  String get statusVerified => 'La hubiyay · lama ansixin';
+
+  @override
+  String get statusApproved => 'La ansixiyay';
+
+  @override
+  String get statusRejected => 'La diiday';
+
+  @override
+  String get reviewBanner =>
+      'Nooca dib-u-eegista: nuxurkan culimo wali ma ansixin. Ha u qaadan xukun diini ah oo rasmi ah.';
+
+  @override
+  String get classFardKifayah => 'Fard kifaayo';
+
+  @override
+  String get classWajib => 'Waajib';
+
+  @override
+  String get classSunnah => 'Sunno';
+
+  @override
+  String get classMustahabb => 'Mustaxab';
+
+  @override
+  String get classMubah => 'Bannaan';
+
+  @override
+  String get classMakruh => 'Makruuh';
+
+  @override
+  String get classHaram => 'Xaaraan';
+
+  @override
+  String get authQuran => 'Qur\'aan';
+
+  @override
+  String get authSahih => 'Saxiix';
+
+  @override
+  String get authHasan => 'Xasan';
+
+  @override
+  String get authDaif => 'Daciif';
+
+  @override
+  String get authAthar => 'Athar';
+
+  @override
+  String get originalText => 'Qoraalka asalka ah';
+
+  @override
+  String get differencesTitle => 'Kala duwanaanshaha culimada';
+
+  @override
+  String get schoolHanafi => 'Xanafi';
+
+  @override
+  String get schoolMaliki => 'Maaliki';
+
+  @override
+  String get schoolShafii => 'Shaafici';
+
+  @override
+  String get schoolHanbali => 'Xanbali';
+
+  @override
+  String get schoolMajority => 'Inta badan culimada';
+
+  @override
+  String get schoolOther => 'Aragti kale';
+
+  @override
+  String get duaContextVisitingGraves => 'Booqashada qabuuraha';
+
+  @override
+  String get notCheckedOnline => 'Lama hubin';
+
+  @override
+  String contentVersion(String version) {
+    return 'Nooca nuxurka $version';
+  }
+}

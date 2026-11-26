@@ -1,0 +1,2455 @@
+{
+  "steps": [
+    {
+      "illustration_id": "preparation_talqin",
+      "content_version": 1,
+      "last_updated": "2026-11-26",
+      "id": "preparation.talqin",
+      "category": "preparation",
+      "step_number": 1,
+      "gender": "both",
+      "title": {
+        "so": "Ku xusuusi kalimada shahaadada",
+        "ar": "تلقين المحتضر الشهادة",
+        "en": "Prompt the dying person with the shahadah"
+      },
+      "description": {
+        "so": "Marka qofku geeriyoodo, si deggan ugu xusuusi \"Laa ilaaha illallaah\" si uu u yiraahdo. Ha ku cadaadin, hana ku celcelin si uu u dhibsado.",
+        "ar": "يُلقَّن المحتضر كلمة التوحيد «لا إله إلا الله» برفق ليقولها، من غير إلحاح يُضجره.",
+        "en": "Gently prompt the dying person to say \"La ilaha illallah\", without pressing or repeating it in a way that distresses them."
+      },
+      "original_text": "لَقِّنُوا مَوْتَاكُمْ لاَ إِلَهَ إِلاَّ اللَّهُ",
+      "classification": "mustahabb",
+      "sources": [
+        {
+          "source_id": "muslim",
+          "reference": "916a",
+          "url": "https://sunnah.com/muslim:916a",
+          "authenticity": "sahih",
+          "checked_online": true
+        }
+      ],
+      "verification": {
+        "status": "pending_verification",
+        "reviewers": [],
+        "notes": "Classification (mustahabb) and the advice not to press the dying person need scholar confirmation."
+      }
+    },
+    {
+      "illustration_id": "preparation_close_eyes",
+      "content_version": 1,
+      "last_updated": "2026-11-26",
+      "id": "preparation.close_eyes",
+      "category": "preparation",
+      "step_number": 2,
+      "gender": "both",
+      "title": {
+        "so": "Isku qabo indhaha, ugu duceey",
+        "ar": "إغماض عينيه والدعاء له",
+        "en": "Close the eyes and pray for the deceased"
+      },
+      "description": {
+        "so": "Marka uu dhinto, indhaha isku qabo. Joogayaashu waxay ku hadlaan oo kaliya wax khayr ah, waayo malaa'igtu \"aamiin\" ayay ku dhahaan waxa la yiraahdo. Ugu duceey denbi dhaaf iyo naxariis.",
+        "ar": "إذا مات أُغمضت عيناه، ولا يقول الحاضرون إلا خيرًا فإن الملائكة يؤمّنون على ما يقولون، ويُدعى له بالمغفرة والرحمة.",
+        "en": "When death occurs, close the eyes. Those present should say only good words, since the angels say \"amin\" to what is said, and pray for the deceased's forgiveness and mercy."
+      },
+      "original_text": "إِنَّ الرُّوحَ إِذَا قُبِضَ تَبِعَهُ الْبَصَرُ",
+      "classification": "sunnah",
+      "sources": [
+        {
+          "source_id": "muslim",
+          "reference": "920a",
+          "url": "https://sunnah.com/muslim:920a",
+          "authenticity": "sahih",
+          "checked_online": true
+        }
+      ],
+      "verification": {
+        "status": "pending_verification",
+        "reviewers": []
+      }
+    },
+    {
+      "illustration_id": "preparation_cover_body",
+      "content_version": 1,
+      "last_updated": "2026-11-26",
+      "id": "preparation.cover_body",
+      "category": "preparation",
+      "step_number": 3,
+      "gender": "both",
+      "title": {
+        "so": "Meydka ku dabool maro",
+        "ar": "تغطية الميت بثوب",
+        "en": "Cover the body with a cloth"
+      },
+      "description": {
+        "so": "Jidhka meydka oo dhan ku dabool maro nadiif ah ilaa laga maydhayo.",
+        "ar": "يُغطّى بدن الميت كله بثوب إلى أن يُغسَّل.",
+        "en": "Cover the whole body with a clean cloth until it is washed."
+      },
+      "classification": "mustahabb",
+      "sources": [
+        {
+          "source_id": "bukhari",
+          "reference": "5814",
+          "url": "https://sunnah.com/bukhari:5814",
+          "authenticity": "sahih",
+          "checked_online": true
+        },
+        {
+          "source_id": "muslim",
+          "reference": "942a",
+          "url": "https://sunnah.com/muslim:942a",
+          "authenticity": "sahih",
+          "checked_online": true
+        }
+      ],
+      "verification": {
+        "status": "pending_verification",
+        "reviewers": [],
+        "notes": "Hadith reports that the Prophet's body was covered with a hibarah cloth; the general recommendation is derived — confirm wording."
+      }
+    },
+    {
+      "illustration_id": "preparation_istirja",
+      "content_version": 1,
+      "last_updated": "2026-11-26",
+      "id": "preparation.istirja",
+      "category": "preparation",
+      "step_number": 4,
+      "gender": "both",
+      "title": {
+        "so": "Samir oo dheh \"Innaa lillaahi…\"",
+        "ar": "الصبر والاسترجاع",
+        "en": "Be patient and say \"Inna lillahi…\""
+      },
+      "description": {
+        "so": "Musiibada waxaa lagu qaabilaa samir iyo in la yiraahdo \"Innaa lillaahi wa innaa ilayhi raajicuun\" iyo ducada la xiriirta (eeg Ducooyinka).",
+        "ar": "تُستقبل المصيبة بالصبر وقول «إنا لله وإنا إليه راجعون» والدعاء الوارد (انظر الأدعية).",
+        "en": "Meet the loss with patience and say \"Inna lillahi wa inna ilayhi raji'un\" with the related supplication (see Duas)."
+      },
+      "original_text": "الَّذِينَ إِذَا أَصَابَتْهُم مُّصِيبَةٌ قَالُوا إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ",
+      "classification": "mustahabb",
+      "sources": [
+        {
+          "source_id": "quran",
+          "reference": "2:156",
+          "url": "https://quran.com/2/156",
+          "authenticity": "quran",
+          "checked_online": true
+        },
+        {
+          "source_id": "muslim",
+          "reference": "918a",
+          "url": "https://sunnah.com/muslim:918a",
+          "authenticity": "sahih",
+          "checked_online": true
+        }
+      ],
+      "verification": {
+        "status": "pending_verification",
+        "reviewers": []
+      }
+    },
+    {
+      "illustration_id": "preparation_hasten",
+      "content_version": 1,
+      "last_updated": "2026-11-26",
+      "id": "preparation.hasten",
+      "category": "preparation",
+      "step_number": 5,
+      "gender": "both",
+      "title": {
+        "so": "Dedeji diyaarinta janaasada",
+        "ar": "الإسراع بتجهيز الجنازة",
+        "en": "Hasten the funeral"
+      },
+      "description": {
+        "so": "Waxaa la dedejiyaa diyaarinta iyo qaadista janaasada, iyadoo aan lagu degdegin si dhib leh.",
+        "ar": "يُسرَع بتجهيز الجنازة وحملها، من غير عجلة تضرّ.",
+        "en": "Hasten the preparation and carrying of the funeral, without harmful haste."
+      },
+      "original_text": "أَسْرِعُوا بِالْجِنَازَةِ، فَإِنْ تَكُ صَالِحَةً فَخَيْرٌ تُقَدِّمُونَهَا {إِلَيْهِ}، وَإِنْ يَكُ سِوَى ذَلِكَ فَشَرٌّ تَضَعُونَهُ عَنْ رِقَابِكُمْ",
+      "classification": "sunnah",
+      "sources": [
+        {
+          "source_id": "bukhari",
+          "reference": "1315",
+          "url": "https://sunnah.com/bukhari:1315",
+          "authenticity": "sahih",
+          "checked_online": true
+        },
+        {
+          "source_id": "muslim",
+          "reference": "944a",
+          "url": "https://sunnah.com/muslim:944a",
+          "authenticity": "sahih",
+          "checked_online": true
+        }
+      ],
+      "verification": {
+        "status": "pending_verification",
+        "reviewers": [],
+        "notes": "The hadith concerns hastening the bier; extending it to the whole preparation follows the scholars — confirm. \"without harmful haste\" is an editorial addition to confirm."
+      }
+    },
+    {
+      "illustration_id": "preparation_debts",
+      "content_version": 1,
+      "last_updated": "2026-11-26",
+      "id": "preparation.debts",
+      "category": "preparation",
+      "step_number": 6,
+      "gender": "both",
+      "title": {
+        "so": "Bixi deymaha meydka",
+        "ar": "قضاء دين الميت",
+        "en": "Settle the deceased's debts"
+      },
+      "description": {
+        "so": "Deymaha meydka waa in laga bixiyaa hantidiisa sida ugu dhakhsaha badan, ka hor qaybinta dhaxalka.",
+        "ar": "تُقضى ديون الميت من تركته في أسرع وقت، قبل قسمة الميراث.",
+        "en": "The deceased's debts should be paid from the estate as soon as possible, before the inheritance is divided."
+      },
+      "original_text": "نَفْسُ الْمُؤْمِنِ مُعَلَّقَةٌ بِدَيْنِهِ حَتَّى يُقْضَى عَنْهُ",
+      "classification": "wajib",
+      "sources": [
+        {
+          "source_id": "tirmidhi",
+          "reference": "1079",
+          "url": "https://sunnah.com/tirmidhi:1079",
+          "authenticity": "hasan",
+          "grader": "Darussalam",
+          "checked_online": true
+        },
+        {
+          "source_id": "ibnmajah",
+          "reference": "2413",
+          "url": "https://sunnah.com/ibnmajah:2413",
+          "authenticity": "hasan",
+          "grader": "Darussalam",
+          "checked_online": true
+        }
+      ],
+      "verification": {
+        "status": "pending_verification",
+        "reviewers": [],
+        "notes": "\"before the inheritance is divided\" is based on the order in Qur'an 4:11–12 (not yet cited/checked). Add the verse reference after review."
+      }
+    },
+    {
+      "illustration_id": "ghusl_ruling",
+      "content_version": 1,
+      "last_updated": "2026-11-26",
+      "id": "ghusl.ruling",
+      "category": "ghusl",
+      "step_number": 1,
+      "gender": "both",
+      "title": {
+        "so": "Xukunka maydhidda meydka",
+        "ar": "حكم غسل الميت",
+        "en": "The ruling on washing the deceased"
+      },
+      "description": {
+        "so": "Maydhidda meydka muslimka ah waa waajib bulsheed (fard kifaayo) sida ay qabaan inta badan culimada: haddii qaar sameeyaan, kuwa kale dembi kama saarna. Shahiidka dagaalka ku dhinta lama maydho.",
+        "ar": "غسل الميت المسلم فرض كفاية عند جمهور العلماء، إذا قام به بعضهم سقط الإثم عن الباقين. والشهيد في المعركة لا يُغسَّل.",
+        "en": "Washing a deceased Muslim is a communal obligation (fard kifayah) according to the majority of scholars: if some fulfil it, the rest are free of sin. A martyr killed in battle is not washed."
+      },
+      "classification": "fard_kifayah",
+      "sources": [
+        {
+          "source_id": "bukhari",
+          "reference": "1253",
+          "url": "https://sunnah.com/bukhari:1253",
+          "authenticity": "sahih",
+          "checked_online": true
+        },
+        {
+          "source_id": "bukhari",
+          "reference": "1343",
+          "url": "https://sunnah.com/bukhari:1343",
+          "authenticity": "sahih",
+          "checked_online": true
+        }
+      ],
+      "differences": {
+        "summary": {
+          "so": "Culimadu waxay isku raacsan yihiin in la maydho meydka, laakiin xukunkiisa way ku kala duwan yihiin.",
+          "ar": "اتفق العلماء على مشروعية غسل الميت، واختلفوا في حكمه.",
+          "en": "Scholars agree that washing the deceased is prescribed, but differ on its exact ruling."
+        },
+        "opinions": [
+          {
+            "school": "majority",
+            "opinion": {
+              "so": "Fard kifaayo (waajib bulsheed).",
+              "ar": "فرض كفاية.",
+              "en": "A communal obligation (fard kifayah)."
+            }
+          },
+          {
+            "school": "maliki",
+            "opinion": {
+              "so": "Waxaa jira aragti caan ah oo leh waa sunno kifaayo; aragtida kale waa fard kifaayo.",
+              "ar": "في المذهب قول مشهور بأنه سنة على الكفاية، وقول بأنه فرض كفاية.",
+              "en": "A well-known view holds it is a communal sunnah; another view holds it is a communal obligation."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "source_id": "bidayat",
+            "reference": "Kitab Ahkam al-Mayyit",
+            "url": "https://ar.wikisource.org/wiki/%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9_%D8%A7%D9%84%D9%85%D8%AC%D8%AA%D9%87%D8%AF_-_%D9%83%D8%AA%D8%A7%D8%A8_%D8%A3%D8%AD%D9%83%D8%A7%D9%85_%D8%A7%D9%84%D9%85%D9%8A%D8%AA",
+            "checked_online": true
+          },
+          {
+            "source_id": "dorar",
+            "reference": "Feqhia 1924",
+            "url": "https://dorar.net/feqhia/1924",
+            "checked_online": false
+          }
+        ]
+      },
+      "verification": {
+        "status": "pending_verification",
+        "reviewers": [],
+        "notes": "Martyr exception: Bukhari 1343 (not washed, not prayed over). Prayer over martyrs is disputed — see janazah notes."
+      }
+    },
+    {
+      "illustration_id": "ghusl_who_washes_male",
+      "content_version": 1,
+      "last_updated": "2026-11-26",
+      "id": "ghusl.who_washes.male",
+      "category": "ghusl",
+      "step_number": 2,
+      "gender": "male",
+      "title": {
+        "so": "Yaa maydha ninka?",
+        "ar": "من يغسّل الرجل؟",
+        "en": "Who washes a man?"
+      },
+      "description": {
+        "so": "Ninka waxaa maydha rag. Xaaskiisu way maydhi kartaa ninkeeda.",
+        "ar": "يغسّل الرجلَ الرجالُ، ويجوز للزوجة أن تغسّل زوجها.",
+        "en": "A man is washed by men. A wife may wash her husband."
+      },
+      "classification": "mubah",
+      "sources": [
+        {
+          "source_id": "abudawud",
+          "reference": "3141",
+          "url": "https://sunnah.com/abudawud:3141",
+          "authenticity": "hasan",
+          "grader": "al-Albani",
+          "checked_online": true
+        },
+        {
+          "source_id": "ibnmajah",
+          "reference": "1464",
+          "url": "https://sunnah.com/ibnmajah:1464",
+          "authenticity": "hasan",
+          "grader": "Darussalam",
+          "checked_online": true
+        }
+      ],
+      "differences": {
+        "summary": {
+          "so": "In xaasku maydho ninkeeda waa la isku raacsan yahay.",
+          "ar": "تغسيل الزوجة زوجها جائز باتفاق.",
+          "en": "A wife washing her husband is agreed upon."
+        },
+        "opinions": [],
+        "sources": [
+          {
+            "source_id": "bidayat",
+            "reference": "Kitab Ahkam al-Mayyit",
+            "url": "https://ar.wikisource.org/wiki/%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9_%D8%A7%D9%84%D9%85%D8%AC%D8%AA%D9%87%D8%AF_-_%D9%83%D8%AA%D8%A7%D8%A8_%D8%A3%D8%AD%D9%83%D8%A7%D9%85_%D8%A7%D9%84%D9%85%D9%8A%D8%AA",
+            "checked_online": true
+          }
+        ]
+      },
+      "verification": {
+        "status": "draft",
+        "reviewers": [],
+        "notes": "Original Arabic wording intentionally omitted until copied verbatim from abudawud:3141 (only number, grade and meaning were checked)."
+      }
+    },
+    {
+      "illustration_id": "ghusl_who_washes_female",
+      "content_version": 1,
+      "last_updated": "2026-11-26",
+      "id": "ghusl.who_washes.female",
+      "category": "ghusl",
+      "step_number": 2,
+      "gender": "female",
+      "title": {
+        "so": "Yaa maydha haweeneyda?",
+        "ar": "من يغسّل المرأة؟",
+        "en": "Who washes a woman?"
+      },
+      "description": {
+        "so": "Haweeneyda waxaa maydha dumar. Nebigu (scw) wuxuu dumarka u sheegay sida loo maydho gabadhiisa. In ninku maydho xaaskiisa culimadu way ku kala duwan yihiin.",
+        "ar": "تغسّل المرأةَ النساءُ، وقد علّم النبي ﷺ النساء كيف يغسّلن ابنته. واختلف العلماء في تغسيل الزوج زوجته.",
+        "en": "A woman is washed by women; the Prophet ﷺ instructed women how to wash his daughter. Scholars differ on whether a husband may wash his wife."
+      },
+      "classification": "mubah",
+      "sources": [
+        {
+          "source_id": "bukhari",
+          "reference": "1253",
+          "url": "https://sunnah.com/bukhari:1253",
+          "authenticity": "sahih",
+          "checked_online": true
+        }
+      ],
+      "differences": {
+        "summary": {
+          "so": "Ninku ma maydhi karaa xaaskiisa?",
+          "ar": "هل يغسّل الزوج زوجته؟",
+          "en": "May a husband wash his wife?"
+        },
+        "opinions": [
+          {
+            "school": "majority",
+            "opinion": {
+              "so": "Waa bannaan yahay.",
+              "ar": "يجوز.",
+              "en": "Permitted."
+            }
+          },
+          {
+            "school": "hanafi",
+            "opinion": {
+              "so": "Abuu Xaniifa: lama oggola, waayo geeridu waxay la mid tahay furriin.",
+              "ar": "قال أبو حنيفة: لا يجوز، لأن الموت عنده كالفرقة.",
+              "en": "Abu Hanifa: not permitted, since death ends the marriage bond in his view."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "source_id": "bidayat",
+            "reference": "Kitab Ahkam al-Mayyit",
+            "url": "https://ar.wikisource.org/wiki/%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9_%D8%A7%D9%84%D9%85%D8%AC%D8%AA%D9%87%D8%AF_-_%D9%83%D8%AA%D8%A7%D8%A8_%D8%A3%D8%AD%D9%83%D8%A7%D9%85_%D8%A7%D9%84%D9%85%D9%8A%D8%AA",
+            "checked_online": true
+          },
+          {
+            "source_id": "ibnmajah",
+            "reference": "1465",
+            "url": "https://sunnah.com/ibnmajah:1465",
+            "authenticity": "daif",
+            "grader": "Darussalam",
+            "checked_online": true
+          }
+        ]
+      },
+      "verification": {
+        "status": "pending_verification",
+        "reviewers": [],
+        "notes": "Ibn Majah 1465 (husband washing wife) is graded da'if by Darussalam — listed only under differences, not as proof."
+      }
+    },
+    {
+      "illustration_id": "ghusl_privacy",
+      "content_version": 1,
+      "last_updated": "2026-11-26",
+      "id": "ghusl.privacy",
+      "category": "ghusl",
+      "step_number": 3,
+      "gender": "both",
+      "title": {
+        "so": "Asturnaanta iyo naxariista",
+        "ar": "الستر والرفق بالميت",
+        "en": "Privacy and gentleness"
+      },
+      "description": {
+        "so": "Cawrada meydka waa la asturaa inta lagu jiro maydhidda, waxaana la maamulaa si tartiib ah oo xushmad leh. Lafta meydka in la jebiyo waxay la mid tahay in la jebiyo isagoo nool.",
+        "ar": "تُستر عورة الميت أثناء الغسل، ويُعامَل برفق واحترام، فإن كسر عظم الميت ككسره حيًّا.",
+        "en": "The deceased's private parts are kept covered during washing, and the body is handled gently and respectfully: breaking the bone of a dead person is like breaking it while alive."
+      },
+      "original_text": "كَسْرُ عَظْمِ الْمَيِّتِ كَكَسْرِهِ حَيًّا",
+      "classification": "wajib",
+      "sources": [
+        {
+          "source_id": "abudawud",
+          "reference": "3207",
+          "url": "https://sunnah.com/abudawud:3207",
+          "authenticity": "sahih",
+          "grader": "al-Albani",
+          "checked_online": true
+        },
+        {
+          "source_id": "ibnmajah",
+          "reference": "1616",
+          "url": "https://sunnah.com/ibnmajah:1616",
+          "authenticity": "hasan",
+          "grader": "Darussalam",
+          "checked_online": true
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "reviewers": [],
+        "notes": "Covering the awrah: no checked source yet. Abu Dawud 3140 (Ali, thigh) is graded da'if jiddan and must NOT be used as proof. Needs a fiqh reference. Classification \"wajib\" applies to covering the awrah — confirm."
+      }
+    },
+    {
+      "illustration_id": "ghusl_start_right_wudu",
+      "content_version": 1,
+      "last_updated": "2026-11-26",
+      "id": "ghusl.start_right_wudu",
+      "category": "ghusl",
+      "step_number": 4,
+      "gender": "both",
+      "title": {
+        "so": "Ka bilow dhinaca midig iyo xubnaha weysada",
+        "ar": "البدء بالميامن ومواضع الوضوء",
+        "en": "Begin with the right side and the places of wudu"
+      },
+      "description": {
+        "so": "Maydhidda waxaa laga bilaabaa dhinaca midig iyo xubnaha weysada.",
+        "ar": "يُبدأ في الغسل بالميامن ومواضع الوضوء.",
+        "en": "Begin the washing with the right side and the parts washed in wudu."
+      },
+      "original_text": "ابْدَأْنَ بِمَيَامِنِهَا وَمَوَاضِعِ الْوُضُوءِ مِنْهَا",
+      "classification": "sunnah",
+      "sources": [
+        {
+          "source_id": "bukhari",
+          "reference": "1255",
+          "url": "https://sunnah.com/bukhari:1255",
+          "authenticity": "sahih",
+          "checked_online": true
+        },
+        {
+          "source_id": "bukhari",
+          "reference": "167",
+          "url": "https://sunnah.com/bukhari:167",
+          "authenticity": "sahih",
+          "checked_online": true
+        }
+      ],
+      "differences": {
+        "summary": {
+          "so": "Weysada meydka culimadu way ku kala duwan yihiin.",
+          "ar": "اختلفت النقول في توضئة الميت.",
+          "en": "Reports differ on performing wudu for the deceased."
+        },
+        "opinions": [
+          {
+            "school": "majority",
+            "opinion": {
+              "so": "Waa la jecel yahay (mustaxab).",
+              "ar": "مستحب.",
+              "en": "Recommended."
+            }
+          },
+          {
+            "school": "other",
+            "opinion": {
+              "so": "Ibnu Rushd wuxuu Abuu Xaniifa ka soo weriyay \"meydka weyso lama siiyo\", Maalikna \"haddii la weyseeyo waa wanaag\".",
+              "ar": "نقل ابن رشد عن أبي حنيفة: «لا يوضأ الميت»، وعن مالك: «إن وضئ فحسن».",
+              "en": "Ibn Rushd reports Abu Hanifa: \"the deceased is not given wudu\", and Malik: \"if given wudu, it is good\"."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "source_id": "bidayat",
+            "reference": "Kitab Ahkam al-Mayyit",
+            "url": "https://ar.wikisource.org/wiki/%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9_%D8%A7%D9%84%D9%85%D8%AC%D8%AA%D9%87%D8%AF_-_%D9%83%D8%AA%D8%A7%D8%A8_%D8%A3%D8%AD%D9%83%D8%A7%D9%85_%D8%A7%D9%84%D9%85%D9%8A%D8%AA",
+            "checked_online": true
+          },
+          {
+            "source_id": "islamqa",
+            "reference": "Answer 155043",
+            "url": "https://islamqa.info/ar/answers/155043",
+            "checked_online": true
+          }
+        ]
+      },
+      "verification": {
+        "status": "pending_verification",
+        "reviewers": [],
+        "notes": "Conflicting reports on the Hanafi position (al-Kasani: sunnah vs. Ibn Rushd's report). Scholar to resolve."
+      }
+    },
+    {
+      "illustration_id": "ghusl_odd_washes",
+      "content_version": 1,
+      "last_updated": "2026-11-26",
+      "id": "ghusl.odd_washes",
+      "category": "ghusl",
+      "step_number": 5,
+      "gender": "both",
+      "title": {
+        "so": "Maydh tiro kisi ah, biyo iyo sidir",
+        "ar": "الغسل وترًا بماء وسدر",
+        "en": "Wash an odd number of times with water and sidr"
+      },
+      "description": {
+        "so": "Hal maydhid oo jidhka oo dhan gaarta ayaa waajib ah. Waxaa la jecel yahay in la maydho saddex, shan ama in ka badan haddii loo baahdo, tiro kisi ah, biyo iyo sidir (caleen gob), maydhidda u dambeysana kaafuur lagu daro.",
+        "ar": "الواجب غسلة واحدة تعمّ البدن، ويُستحب الغسل وترًا ثلاثًا أو خمسًا أو أكثر عند الحاجة، بماء وسدر، ويُجعل في الأخيرة كافور.",
+        "en": "One wash covering the whole body is obligatory. It is recommended to wash an odd number of times — three, five or more if needed — with water and sidr (lote leaves), adding camphor to the last wash."
+      },
+      "original_text": "اغْسِلْنَهَا ثَلاَثًا أَوْ خَمْسًا أَوْ أَكْثَرَ مِنْ ذَلِكَ إِنْ رَأَيْتُنَّ ذَلِكَ بِمَاءٍ وَسِدْرٍ وَاجْعَلْنَ فِي الآخِرَةِ كَافُورًا أَوْ شَيْئًا مِنْ كَافُورٍ فَإِذَا فَرَغْتُنَّ فَآذِنَّنِي",
+      "classification": "sunnah",
+      "sources": [
+        {
+          "source_id": "muslim",
+          "reference": "939a",
+          "url": "https://sunnah.com/muslim:939a",
+          "authenticity": "sahih",
+          "checked_online": true
+        },
+        {
+          "source_id": "bukhari",
+          "reference": "1253",
+          "url": "https://sunnah.com/bukhari:1253",
+          "authenticity": "sahih",
+          "checked_online": true
+        }
+      ],
+      "differences": {
+        "summary": {
+          "so": "Tirada la jecel yahay madaahibtu way ku kala duwan yihiin.",
+          "ar": "اختلفت المذاهب في العدد المستحب.",
+          "en": "The schools differ on the recommended number."
+        },
+        "opinions": [
+          {
+            "school": "shafii",
+            "opinion": {
+              "so": "Ugu yaraan saddex.",
+              "ar": "ثلاث على الأقل.",
+              "en": "At least three."
+            }
+          },
+          {
+            "school": "hanafi",
+            "opinion": {
+              "so": "Saddex.",
+              "ar": "ثلاث.",
+              "en": "Three."
+            }
+          },
+          {
+            "school": "hanbali",
+            "opinion": {
+              "so": "Kama badna toddobo.",
+              "ar": "لا يزاد على سبع.",
+              "en": "No more than seven."
+            }
+          },
+          {
+            "school": "maliki",
+            "opinion": {
+              "so": "Kisi, tiro go'an ma leh.",
+              "ar": "وترًا من غير تحديد.",
+              "en": "Odd, with no fixed number."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "source_id": "bidayat",
+            "reference": "Kitab Ahkam al-Mayyit",
+            "url": "https://ar.wikisource.org/wiki/%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9_%D8%A7%D9%84%D9%85%D8%AC%D8%AA%D9%87%D8%AF_-_%D9%83%D8%AA%D8%A7%D8%A8_%D8%A3%D8%AD%D9%83%D8%A7%D9%85_%D8%A7%D9%84%D9%85%D9%8A%D8%AA",
+            "checked_online": true
+          }
+        ]
+      },
+      "verification": {
+        "status": "pending_verification",
+        "reviewers": []
+      }
+    },
+    {
+      "illustration_id": "ghusl_female_hair",
+      "content_version": 1,
+      "last_updated": "2026-11-26",
+      "id": "ghusl.female_hair",
+      "category": "ghusl",
+      "step_number": 6,
+      "gender": "female",
+      "title": {
+        "so": "Timaha haweeneyda",
+        "ar": "ضفر شعر المرأة",
+        "en": "Braiding a woman's hair"
+      },
+      "description": {
+        "so": "Timaha haweeneyda waxaa loo tidcaa saddex tidcood, waxaana la dhigaa gadaasheeda.",
+        "ar": "يُضفر شعر المرأة ثلاثة قرون ويُلقى خلفها.",
+        "en": "A woman's hair is braided into three braids and placed behind her."
+      },
+      "original_text": "فَضَفَرْنَا شَعَرَهَا ثَلاَثَةَ قُرُونٍ وَأَلْقَيْنَاهَا خَلْفَهَا",
+      "classification": "mustahabb",
+      "sources": [
+        {
+          "source_id": "bukhari",
+          "reference": "1263",
+          "url": "https://sunnah.com/bukhari:1263",
+          "authenticity": "sahih",
+          "checked_online": true
+        }
+      ],
+      "verification": {
+        "status": "pending_verification",
+        "reviewers": []
+      }
+    },
+    {
+      "illustration_id": "ghusl_special_cases",
+      "content_version": 1,
+      "last_updated": "2026-11-26",
+      "id": "ghusl.special_cases",
+      "category": "ghusl",
+      "step_number": 7,
+      "gender": "both",
+      "title": {
+        "so": "Xaalado gaar ah: muxrim iyo shahiid",
+        "ar": "حالات خاصة: المحرم والشهيد",
+        "en": "Special cases: pilgrim in ihram and martyr"
+      },
+      "description": {
+        "so": "Qofka ku dhinta ihraam waxaa lagu maydhaa biyo iyo sidir, lama barfuuneeyo, madaxana lama daboolo. Shahiidka dagaalka lama maydho, waxaana lagu aasaa dhiigiisa.",
+        "ar": "المحرم إذا مات يُغسَّل بماء وسدر، ولا يُطيَّب ولا يُغطّى رأسه. وشهيد المعركة لا يُغسَّل ويُدفن بدمائه.",
+        "en": "A person who dies in ihram is washed with water and sidr, is not perfumed, and the head is not covered. A martyr killed in battle is not washed and is buried in his blood."
+      },
+      "original_text": "اغْسِلُوهُ بِمَاءٍ وَسِدْرٍ، وَكَفِّنُوهُ فِي ثَوْبَيْنِ، وَلاَ تُحَنِّطُوهُ وَلاَ تُخَمِّرُوا رَأْسَهُ، فَإِنَّهُ يُبْعَثُ يَوْمَ الْقِيَامَةِ مُلَبِّيًا",
+      "sources": [
+        {
+          "source_id": "bukhari",
+          "reference": "1265",
+          "url": "https://sunnah.com/bukhari:1265",
+          "authenticity": "sahih",
+          "checked_online": true
+        },
+        {
+          "source_id": "muslim",
+          "reference": "1206a",
+          "url": "https://sunnah.com/muslim:1206a",
+          "authenticity": "sahih",
+          "checked_online": true
+        },
+        {
+          "source_id": "bukhari",
+          "reference": "1343",
+          "url": "https://sunnah.com/bukhari:1343",
+          "authenticity": "sahih",
+          "checked_online": true
+        }
+      ],
+      "verification": {
+        "status": "pending_verification",
+        "reviewers": [],
+        "notes": "No single classification: these are exceptions. Martyr definition and edge cases need scholar input."
+      }
+    },
+    {
+      "illustration_id": "kafan_minimum",
+      "content_version": 1,
+      "last_updated": "2026-11-26",
+      "id": "kafan.minimum",
+      "category": "kafan",
+      "step_number": 1,
+      "gender": "both",
+      "title": {
+        "so": "Xukunka iyo inta ugu yar ee kafanka",
+        "ar": "حكم الكفن وأقله",
+        "en": "The ruling and the minimum shroud"
+      },
+      "description": {
+        "so": "Kafan-gelintu waa fard kifaayo. Ugu yaraan waa maro hal ah oo jidhka oo dhan qarisa. Kafanka si wanaagsan ha loo sameeyo. Haddii marada ay gaaban tahay, madaxa ayaa la daboolaa, cagahana waxaa la saaraa caws (idhkhir).",
+        "ar": "تكفين الميت فرض كفاية، وأقله ثوب واحد يستر جميع البدن، ويُحسَّن الكفن. فإن ضاق الثوب غُطّي الرأس وجُعل على الرجلين إذخر.",
+        "en": "Shrouding is a communal obligation. The minimum is one garment covering the whole body, and the shroud should be made good. If the cloth is too short, cover the head and place grass (idhkhir) over the feet."
+      },
+      "original_text": "إِذَا كَفَّنَ أَحَدُكُمْ أَخَاهُ فَلْيُحَسِّنْ كَفَنَهُ",
+      "classification": "fard_kifayah",
+      "sources": [
+        {
+          "source_id": "muslim",
+          "reference": "943",
+          "url": "https://sunnah.com/muslim:943",
+          "authenticity": "sahih",
+          "checked_online": true
+        },
+        {
+          "source_id": "bukhari",
+          "reference": "1276",
+          "url": "https://sunnah.com/bukhari:1276",
+          "authenticity": "sahih",
+          "checked_online": true
+        },
+        {
+          "source_id": "muslim",
+          "reference": "940a",
+          "url": "https://sunnah.com/muslim:940a",
+          "authenticity": "sahih",
+          "checked_online": true
+        }
+      ],
+      "differences": {
+        "summary": {
+          "so": "Inta ugu yar: hal maro oo jidhka oo dhan qarisa (fuqahada ayaa ku heshiiyay sida Daarul-Iftaa'du sheegtay). Waxaa jirta aragti ah in qarinta cawrada ay ku filan tahay.",
+          "ar": "أقله ثوب يستر جميع البدن (نقلت دار الإفتاء اتفاق الفقهاء)، وفي قول عند بعض الشافعية والمالكية يكفي ستر العورة.",
+          "en": "The minimum is one garment covering the whole body (Dar al-Ifta reports agreement); a view among some Shafi'is and Malikis holds that covering the awrah suffices."
+        },
+        "opinions": [],
+        "sources": [
+          {
+            "source_id": "daralifta",
+            "reference": "Fatwa 16290",
+            "url": "https://www.dar-alifta.org/ar/fatwa/details/16290",
+            "checked_online": true
+          },
+          {
+            "source_id": "dorar",
+            "reference": "Feqhia 1937",
+            "url": "https://dorar.net/feqhia/1937",
+            "checked_online": false
+          }
+        ]
+      },
+      "verification": {
+        "status": "pending_verification",
+        "reviewers": []
+      }
+    },
+    {
+      "illustration_id": "kafan_white",
+      "content_version": 1,
+      "last_updated": "2026-11-26",
+      "id": "kafan.white",
+      "category": "kafan",
+      "step_number": 2,
+      "gender": "both",
+      "title": {
+        "so": "Maro cad oo nadiif ah",
+        "ar": "الكفن الأبيض",
+        "en": "White, clean cloth"
+      },
+      "description": {
+        "so": "Waxaa la jecel yahay in kafanku noqdo maro cad oo nadiif ah.",
+        "ar": "يُستحب أن يكون الكفن أبيض نظيفًا.",
+        "en": "It is recommended that the shroud be white and clean."
+      },
+      "original_text": "الْبَسُوا مِنْ ثِيَابِكُمُ الْبَيَاضَ فَإِنَّهَا مِنْ خَيْرِ ثِيَابِكُمْ وَكَفِّنُوا فِيهَا مَوْتَاكُمْ",
+      "classification": "mustahabb",
+      "sources": [
+        {
+          "source_id": "tirmidhi",
+          "reference": "994",
+          "url": "https://sunnah.com/tirmidhi:994",
+          "authenticity": "hasan",
+          "grader": "Darussalam",
+          "checked_online": true
+        },
+        {
+          "source_id": "abudawud",
+          "reference": "3878",
+          "url": "https://sunnah.com/abudawud:3878",
+          "authenticity": "sahih",
+          "grader": "al-Albani",
+          "checked_online": true
+        },
+        {
+          "source_id": "ibnmajah",
+          "reference": "1472",
+          "url": "https://sunnah.com/ibnmajah:1472",
+          "authenticity": "hasan",
+          "grader": "Darussalam",
+          "checked_online": true
+        }
+      ],
+      "verification": {
+        "status": "pending_verification",
+        "reviewers": [],
+        "notes": "original_text is the Tirmidhi 994 wording (Tirmidhi: hasan sahih)."
+      }
+    },
+    {
+      "illustration_id": "kafan_male",
+      "content_version": 1,
+      "last_updated": "2026-11-26",
+      "id": "kafan.male",
+      "category": "kafan",
+      "step_number": 3,
+      "gender": "male",
+      "title": {
+        "so": "Kafanka ninka: saddex maro",
+        "ar": "كفن الرجل: ثلاث لفائف",
+        "en": "A man's shroud: three sheets"
+      },
+      "description": {
+        "so": "Nebiga (scw) waxaa lagu kafanay saddex maro oo cad, oo aan qamiis iyo cimaamad lahayn. Ninka waxaa lagu duudduubaa saddex maro.",
+        "ar": "كُفّن النبي ﷺ في ثلاثة أثواب بيض ليس فيها قميص ولا عمامة، فيُلفّ الرجل في ثلاث لفائف.",
+        "en": "The Prophet ﷺ was shrouded in three white garments with no shirt or turban; a man is wrapped in three sheets."
+      },
+      "original_text": "كُفِّنَ فِي ثَلاَثَةِ أَثْوَابٍ يَمَانِيَةٍ بِيضٍ سَحُولِيَّةٍ مِنْ كُرْسُفٍ، لَيْسَ فِيهِنَّ قَمِيصٌ وَلاَ عِمَامَةٌ",
+      "classification": "sunnah",
+      "sources": [
+        {
+          "source_id": "bukhari",
+          "reference": "1264",
+          "url": "https://sunnah.com/bukhari:1264",
+          "authenticity": "sahih",
+          "checked_online": true
+        },
+        {
+          "source_id": "muslim",
+          "reference": "941a",
+          "url": "https://sunnah.com/muslim:941a",
+          "authenticity": "sahih",
+          "checked_online": true
+        }
+      ],
+      "differences": {
+        "summary": {
+          "so": "Tirada marooyinka madaahibtu way ku kala duwan yihiin.",
+          "ar": "اختلفت المذاهب في عدد الأثواب.",
+          "en": "The schools differ on the number of pieces."
+        },
+        "opinions": [
+          {
+            "school": "shafii",
+            "opinion": {
+              "so": "Saddex maro waa sunno.",
+              "ar": "السنة ثلاثة أثواب.",
+              "en": "Three pieces are sunnah."
+            }
+          },
+          {
+            "school": "hanbali",
+            "opinion": {
+              "so": "Saddex maro waa sunno.",
+              "ar": "السنة ثلاثة أثواب.",
+              "en": "Three pieces are sunnah."
+            }
+          },
+          {
+            "school": "hanafi",
+            "opinion": {
+              "so": "Ugu yaraan laba, sunnaduna waa saddex.",
+              "ar": "أقله ثوبان والسنة ثلاثة.",
+              "en": "Minimum two; the sunnah is three."
+            }
+          },
+          {
+            "school": "maliki",
+            "opinion": {
+              "so": "Tiro go'an ma leh, kisi ayaa la jecel yahay.",
+              "ar": "لا حدّ فيه، ويُستحب الوتر.",
+              "en": "No fixed number; odd numbers are preferred."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "source_id": "bidayat",
+            "reference": "Kitab Ahkam al-Mayyit",
+            "url": "https://ar.wikisource.org/wiki/%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9_%D8%A7%D9%84%D9%85%D8%AC%D8%AA%D9%87%D8%AF_-_%D9%83%D8%AA%D8%A7%D8%A8_%D8%A3%D8%AD%D9%83%D8%A7%D9%85_%D8%A7%D9%84%D9%85%D9%8A%D8%AA",
+            "checked_online": true
+          },
+          {
+            "source_id": "islamqa",
+            "reference": "Answer 98189",
+            "url": "https://islamqa.info/ar/answers/98189",
+            "checked_online": true
+          },
+          {
+            "source_id": "daralifta",
+            "reference": "Fatwa 16290",
+            "url": "https://www.dar-alifta.org/ar/fatwa/details/16290",
+            "checked_online": true
+          }
+        ]
+      },
+      "verification": {
+        "status": "pending_verification",
+        "reviewers": []
+      }
+    },
+    {
+      "illustration_id": "kafan_female",
+      "content_version": 1,
+      "last_updated": "2026-11-26",
+      "id": "kafan.female",
+      "category": "kafan",
+      "step_number": 3,
+      "gender": "female",
+      "title": {
+        "so": "Kafanka haweeneyda: shan maro",
+        "ar": "كفن المرأة: خمسة أثواب",
+        "en": "A woman's shroud: five pieces"
+      },
+      "description": {
+        "so": "Inta badan culimadu waxay jecel yihiin in haweeneyda lagu kafano shan maro: maro hoose (izaar), khimaar, qamiis iyo laba maro oo lagu duudduubo. Xadiiska arrintan ku saabsan waa daciif.",
+        "ar": "استحب جمهور العلماء تكفين المرأة في خمسة أثواب: إزار وخمار وقميص ولفافتين. والحديث الوارد في ذلك ضعيف.",
+        "en": "Most scholars recommend shrouding a woman in five pieces: a lower wrap (izar), a head covering (khimar), a shirt (qamis) and two wrapping sheets. The hadith on this is graded weak."
+      },
+      "classification": "mustahabb",
+      "sources": [
+        {
+          "source_id": "abudawud",
+          "reference": "3157",
+          "url": "https://sunnah.com/abudawud:3157",
+          "authenticity": "daif",
+          "grader": "al-Albani",
+          "checked_online": true
+        }
+      ],
+      "differences": {
+        "summary": {
+          "so": "Madaahibtu way ku kala duwan yihiin.",
+          "ar": "اختلفت المذاهب.",
+          "en": "The schools differ."
+        },
+        "opinions": [
+          {
+            "school": "shafii",
+            "opinion": {
+              "so": "Shan maro.",
+              "ar": "خمسة أثواب.",
+              "en": "Five pieces."
+            }
+          },
+          {
+            "school": "hanbali",
+            "opinion": {
+              "so": "Shan maro.",
+              "ar": "خمسة أثواب.",
+              "en": "Five pieces."
+            }
+          },
+          {
+            "school": "hanafi",
+            "opinion": {
+              "so": "Ugu yaraan saddex, sunnaduna waa shan.",
+              "ar": "أقله ثلاثة والسنة خمسة.",
+              "en": "Minimum three; the sunnah is five."
+            }
+          },
+          {
+            "school": "maliki",
+            "opinion": {
+              "so": "Tiro go'an ma leh, kisi ayaa la jecel yahay.",
+              "ar": "لا حدّ فيه، ويُستحب الوتر.",
+              "en": "No fixed number; odd numbers are preferred."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "source_id": "bidayat",
+            "reference": "Kitab Ahkam al-Mayyit",
+            "url": "https://ar.wikisource.org/wiki/%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9_%D8%A7%D9%84%D9%85%D8%AC%D8%AA%D9%87%D8%AF_-_%D9%83%D8%AA%D8%A7%D8%A8_%D8%A3%D8%AD%D9%83%D8%A7%D9%85_%D8%A7%D9%84%D9%85%D9%8A%D8%AA",
+            "checked_online": true
+          },
+          {
+            "source_id": "islamqa",
+            "reference": "Answer 98189",
+            "url": "https://islamqa.info/ar/answers/98189",
+            "checked_online": true
+          },
+          {
+            "source_id": "daralifta",
+            "reference": "Fatwa 16290",
+            "url": "https://www.dar-alifta.org/ar/fatwa/details/16290",
+            "checked_online": true
+          }
+        ]
+      },
+      "verification": {
+        "status": "draft",
+        "reviewers": [],
+        "notes": "Abu Dawud 3157 (Layla bint Qanif) is graded da'if by al-Albani. The recommendation rests on the scholars' positions; scholar must confirm how to present this."
+      }
+    },
+    {
+      "illustration_id": "kafan_perfume",
+      "content_version": 1,
+      "last_updated": "2026-11-26",
+      "id": "kafan.perfume",
+      "category": "kafan",
+      "step_number": 4,
+      "gender": "both",
+      "title": {
+        "so": "Barfuunka meydka",
+        "ar": "تطييب الميت",
+        "en": "Perfuming the deceased"
+      },
+      "description": {
+        "so": "Kaafuur ayaa lagu daraa maydhidda u dambeysa, meydkana waa la barfuuneeyaa, marka laga reebo qofka ku dhintay ihraam.",
+        "ar": "يُجعل الكافور في الغسلة الأخيرة ويُطيَّب الميت، إلا المحرم فلا يُطيَّب.",
+        "en": "Camphor is added to the last wash and the deceased is perfumed, except a person who died in ihram, who is not perfumed."
+      },
+      "classification": "mustahabb",
+      "sources": [
+        {
+          "source_id": "bukhari",
+          "reference": "1253",
+          "url": "https://sunnah.com/bukhari:1253",
+          "authenticity": "sahih",
+          "checked_online": true
+        },
+        {
+          "source_id": "bukhari",
+          "reference": "1265",
+          "url": "https://sunnah.com/bukhari:1265",
+          "authenticity": "sahih",
+          "checked_online": true
+        }
+      ],
+      "verification": {
+        "status": "pending_verification",
+        "reviewers": [],
+        "notes": "General perfuming (hanut) is inferred from the ihram exception in Bukhari 1265; confirm with scholar."
+      }
+    },
+    {
+      "illustration_id": "janazah_ruling",
+      "content_version": 1,
+      "last_updated": "2026-11-26",
+      "id": "janazah.ruling",
+      "category": "janazah",
+      "step_number": 1,
+      "gender": "both",
+      "title": {
+        "so": "Xukunka iyo fadliga salaadda",
+        "ar": "حكم صلاة الجنازة وفضلها",
+        "en": "Ruling and virtue of the prayer"
+      },
+      "description": {
+        "so": "Salaadda janaasadu waa fard kifaayo. Qofka ka qayb gala ilaa lagu tukado wuxuu helaa hal qiiraad, qofka sii joogana ilaa la aaso wuxuu helaa laba qiiraad.",
+        "ar": "صلاة الجنازة فرض كفاية. ومن شهدها حتى يُصلّى عليها فله قيراط، ومن شهدها حتى تُدفن فله قيراطان.",
+        "en": "The funeral prayer is a communal obligation. Whoever attends until the prayer receives one qirat of reward, and whoever stays until the burial receives two."
+      },
+      "classification": "fard_kifayah",
+      "sources": [
+        {
+          "source_id": "bukhari",
+          "reference": "1325",
+          "url": "https://sunnah.com/bukhari:1325",
+          "authenticity": "sahih",
+          "checked_online": true
+        },
+        {
+          "source_id": "muslim",
+          "reference": "945a",
+          "url": "https://sunnah.com/muslim:945a",
+          "authenticity": "sahih",
+          "checked_online": true
+        }
+      ],
+      "differences": {
+        "summary": {
+          "so": "Shahiidka dagaalka ma lagu tukadaa?",
+          "ar": "هل يُصلّى على شهيد المعركة؟",
+          "en": "Is the funeral prayer offered for a battlefield martyr?"
+        },
+        "opinions": [
+          {
+            "school": "hanafi",
+            "opinion": {
+              "so": "Haa, waa lagu tukadaa.",
+              "ar": "يُصلّى عليه.",
+              "en": "Yes, he is prayed over."
+            }
+          },
+          {
+            "school": "maliki",
+            "opinion": {
+              "so": "Maya.",
+              "ar": "لا يُصلّى عليه.",
+              "en": "No."
+            }
+          },
+          {
+            "school": "shafii",
+            "opinion": {
+              "so": "Maya.",
+              "ar": "لا يُصلّى عليه.",
+              "en": "No."
+            }
+          },
+          {
+            "school": "hanbali",
+            "opinion": {
+              "so": "Laba riwaayo; tan saxda ah waa in aan lagu tukan.",
+              "ar": "روايتان، أصحهما لا يُصلّى عليه.",
+              "en": "Two reports; the sounder is that he is not prayed over."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "source_id": "bidayat",
+            "reference": "Kitab Ahkam al-Mayyit",
+            "url": "https://ar.wikisource.org/wiki/%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9_%D8%A7%D9%84%D9%85%D8%AC%D8%AA%D9%87%D8%AF_-_%D9%83%D8%AA%D8%A7%D8%A8_%D8%A3%D8%AD%D9%83%D8%A7%D9%85_%D8%A7%D9%84%D9%85%D9%8A%D8%AA",
+            "checked_online": true
+          },
+          {
+            "source_id": "islamqa",
+            "reference": "Answer 14012",
+            "url": "https://islamqa.info/ar/answers/14012",
+            "checked_online": true
+          },
+          {
+            "source_id": "bukhari",
+            "reference": "1343",
+            "url": "https://sunnah.com/bukhari:1343",
+            "authenticity": "sahih",
+            "checked_online": true
+          }
+        ]
+      },
+      "verification": {
+        "status": "pending_verification",
+        "reviewers": []
+      }
+    },
+    {
+      "illustration_id": "janazah_position_male",
+      "content_version": 1,
+      "last_updated": "2026-11-26",
+      "id": "janazah.position.male",
+      "category": "janazah",
+      "step_number": 2,
+      "gender": "male",
+      "title": {
+        "so": "Meesha imaamku istaagayo: nin",
+        "ar": "موقف الإمام من الرجل",
+        "en": "Where the imam stands: a man"
+      },
+      "description": {
+        "so": "Imaamku wuxuu ka istaagaa meydka ninka meel u dhow madaxiisa.",
+        "ar": "يقف الإمام عند رأس الرجل.",
+        "en": "The imam stands level with the head of a deceased man."
+      },
+      "classification": "sunnah",
+      "sources": [
+        {
+          "source_id": "abudawud",
+          "reference": "3194",
+          "url": "https://sunnah.com/abudawud:3194",
+          "authenticity": "sahih",
+          "grader": "al-Albani",
+          "checked_online": true
+        },
+        {
+          "source_id": "tirmidhi",
+          "reference": "1034",
+          "url": "https://sunnah.com/tirmidhi:1034",
+          "authenticity": "hasan",
+          "grader": "Darussalam",
+          "checked_online": true
+        },
+        {
+          "source_id": "ibnmajah",
+          "reference": "1494",
+          "url": "https://sunnah.com/ibnmajah:1494",
+          "authenticity": "hasan",
+          "grader": "Darussalam",
+          "checked_online": true
+        }
+      ],
+      "differences": {
+        "summary": {
+          "so": "Meesha imaamku istaagayo waa sunno, ma aha shardi; madaahibtu way ku kala duwan yihiin.",
+          "ar": "موقف الإمام سنة لا شرط، واختلفت فيه المذاهب.",
+          "en": "The imam's position is a sunnah, not a condition; the schools differ."
+        },
+        "opinions": [
+          {
+            "school": "shafii",
+            "opinion": {
+              "so": "Madaxa ninka.",
+              "ar": "عند رأس الرجل.",
+              "en": "At the man's head."
+            }
+          },
+          {
+            "school": "hanbali",
+            "opinion": {
+              "so": "Madaxa ninka.",
+              "ar": "عند رأس الرجل.",
+              "en": "At the man's head."
+            }
+          },
+          {
+            "school": "hanafi",
+            "opinion": {
+              "so": "Laabta (xabadka) ninka iyo haweeneyda labadaba.",
+              "ar": "عند الصدر للرجل والمرأة.",
+              "en": "At the chest, for both man and woman."
+            }
+          },
+          {
+            "school": "maliki",
+            "opinion": {
+              "so": "Dhexda ninka.",
+              "ar": "عند وسط الرجل.",
+              "en": "At the man's middle."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "source_id": "daralifta",
+            "reference": "Fatwa 15884",
+            "url": "https://www.dar-alifta.org/ar/fatwa/details/15884",
+            "checked_online": true
+          },
+          {
+            "source_id": "islamqa",
+            "reference": "Answer 162565",
+            "url": "https://islamqa.info/ar/answers/162565",
+            "checked_online": true
+          }
+        ]
+      },
+      "verification": {
+        "status": "pending_verification",
+        "reviewers": [],
+        "notes": "Abu Dawud 3194 grade on page: sahih except Abu Ghalib's report of the reason (al-Albani)."
+      }
+    },
+    {
+      "illustration_id": "janazah_position_female",
+      "content_version": 1,
+      "last_updated": "2026-11-26",
+      "id": "janazah.position.female",
+      "category": "janazah",
+      "step_number": 2,
+      "gender": "female",
+      "title": {
+        "so": "Meesha imaamku istaagayo: haweeney",
+        "ar": "موقف الإمام من المرأة",
+        "en": "Where the imam stands: a woman"
+      },
+      "description": {
+        "so": "Imaamku wuxuu ka istaagaa meydka haweeneyda dhexdeeda.",
+        "ar": "يقف الإمام عند وسط المرأة.",
+        "en": "The imam stands level with the middle of a deceased woman."
+      },
+      "original_text": "صَلَّيْتُ وَرَاءَ النَّبِيِّ صلى الله عليه وسلم عَلَى امْرَأَةٍ مَاتَتْ فِي نِفَاسِهَا فَقَامَ عَلَيْهَا وَسَطَهَا",
+      "classification": "sunnah",
+      "sources": [
+        {
+          "source_id": "bukhari",
+          "reference": "1332",
+          "url": "https://sunnah.com/bukhari:1332",
+          "authenticity": "sahih",
+          "checked_online": true
+        },
+        {
+          "source_id": "muslim",
+          "reference": "964a",
+          "url": "https://sunnah.com/muslim:964a",
+          "authenticity": "sahih",
+          "checked_online": true
+        },
+        {
+          "source_id": "abudawud",
+          "reference": "3194",
+          "url": "https://sunnah.com/abudawud:3194",
+          "authenticity": "sahih",
+          "grader": "al-Albani",
+          "checked_online": true
+        }
+      ],
+      "differences": {
+        "summary": {
+          "so": "Meesha imaamku istaagayo waa sunno, ma aha shardi; madaahibtu way ku kala duwan yihiin.",
+          "ar": "موقف الإمام سنة لا شرط، واختلفت فيه المذاهب.",
+          "en": "The imam's position is a sunnah, not a condition; the schools differ."
+        },
+        "opinions": [
+          {
+            "school": "shafii",
+            "opinion": {
+              "so": "Sinta (cajiizada) haweeneyda.",
+              "ar": "عند عجيزة المرأة.",
+              "en": "At the woman's hips."
+            }
+          },
+          {
+            "school": "hanbali",
+            "opinion": {
+              "so": "Dhexda haweeneyda.",
+              "ar": "عند وسط المرأة.",
+              "en": "At the woman's middle."
+            }
+          },
+          {
+            "school": "hanafi",
+            "opinion": {
+              "so": "Laabta (xabadka) ninka iyo haweeneyda labadaba.",
+              "ar": "عند الصدر للرجل والمرأة.",
+              "en": "At the chest, for both man and woman."
+            }
+          },
+          {
+            "school": "maliki",
+            "opinion": {
+              "so": "Garbaha haweeneyda.",
+              "ar": "عند منكبي المرأة.",
+              "en": "At the woman's shoulders."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "source_id": "daralifta",
+            "reference": "Fatwa 15884",
+            "url": "https://www.dar-alifta.org/ar/fatwa/details/15884",
+            "checked_online": true
+          },
+          {
+            "source_id": "islamqa",
+            "reference": "Answer 162565",
+            "url": "https://islamqa.info/ar/answers/162565",
+            "checked_online": true
+          }
+        ]
+      },
+      "verification": {
+        "status": "pending_verification",
+        "reviewers": []
+      }
+    },
+    {
+      "illustration_id": "janazah_takbir1",
+      "content_version": 1,
+      "last_updated": "2026-11-26",
+      "id": "janazah.takbir1",
+      "category": "janazah",
+      "step_number": 3,
+      "gender": "both",
+      "title": {
+        "so": "Takbiirta 1aad: Faatixada",
+        "ar": "التكبيرة الأولى: الفاتحة",
+        "en": "1st takbir: al-Fatihah"
+      },
+      "description": {
+        "so": "Salaadda janaasadu waxay leedahay afar takbiir, rukuuc iyo sujuud ma leh. Takbiirta koowaad kadib waxaa si hoose loo akhriyaa Suuratul-Faatixa.",
+        "ar": "صلاة الجنازة أربع تكبيرات بلا ركوع ولا سجود، ويُقرأ بعد التكبيرة الأولى بفاتحة الكتاب سرًّا.",
+        "en": "The funeral prayer has four takbirs, with no bowing or prostration. After the first takbir, al-Fatihah is recited quietly."
+      },
+      "original_text": "السُّنَّةُ فِي الصَّلاَةِ عَلَى الْجَنَازَةِ أَنْ يَقْرَأَ فِي التَّكْبِيرَةِ الأُولَى بِأُمِّ الْقُرْآنِ مُخَافَتَةً ثُمَّ يُكَبِّرَ ثَلاَثًا وَالتَّسْلِيمُ عِنْدَ الآخِرَةِ",
+      "classification": "wajib",
+      "sources": [
+        {
+          "source_id": "nasai",
+          "reference": "1989",
+          "url": "https://sunnah.com/nasai:1989",
+          "authenticity": "sahih",
+          "grader": "Darussalam",
+          "checked_online": true
+        },
+        {
+          "source_id": "bukhari",
+          "reference": "1335",
+          "url": "https://sunnah.com/bukhari:1335",
+          "authenticity": "sahih",
+          "checked_online": true
+        },
+        {
+          "source_id": "bukhari",
+          "reference": "1245",
+          "url": "https://sunnah.com/bukhari:1245",
+          "authenticity": "sahih",
+          "checked_online": true
+        },
+        {
+          "source_id": "muslim",
+          "reference": "951a",
+          "url": "https://sunnah.com/muslim:951a",
+          "authenticity": "sahih",
+          "checked_online": true
+        }
+      ],
+      "differences": {
+        "summary": {
+          "so": "Akhrinta Faatixada iyo kor u qaadista gacmaha madaahibtu way ku kala duwan yihiin. Afarta takbiir waa aragtida afarta madhab.",
+          "ar": "اختلفت المذاهب في قراءة الفاتحة ورفع اليدين، والتكبيرات الأربع قول المذاهب الأربعة.",
+          "en": "The schools differ on reciting al-Fatihah and on raising the hands. Four takbirs is the position of the four schools."
+        },
+        "opinions": [
+          {
+            "school": "shafii",
+            "opinion": {
+              "so": "Faatixadu waa fard. Gacmaha waa la qaadaa takbiir kasta.",
+              "ar": "الفاتحة فرض، وترفع اليدان مع كل تكبيرة.",
+              "en": "Al-Fatihah is obligatory; hands are raised with every takbir."
+            }
+          },
+          {
+            "school": "hanbali",
+            "opinion": {
+              "so": "Faatixadu waa fard. Gacmaha waa la qaadaa takbiir kasta.",
+              "ar": "الفاتحة فرض، وترفع اليدان مع كل تكبيرة.",
+              "en": "Al-Fatihah is obligatory; hands are raised with every takbir."
+            }
+          },
+          {
+            "school": "hanafi",
+            "opinion": {
+              "so": "Akhris lama qorin; haddii loo akhriyo nimad ducadeed ama ammaan waa bannaan. Gacmaha waxaa la qaadaa takbiirta koowaad oo kaliya (aragtida dhaqanka).",
+              "ar": "لا قراءة مقررة، ولا بأس بقراءتها بنية الدعاء أو الثناء. وترفع اليدان في الأولى فقط (ظاهر الرواية).",
+              "en": "No recitation is prescribed; reciting it as supplication or praise is acceptable. Hands raised at the first takbir only (zahir al-riwayah)."
+            }
+          },
+          {
+            "school": "maliki",
+            "opinion": {
+              "so": "Imaam Maalik wuxuu yiri ma aha camalka Madiina. Gacmaha: aragtida la doorbiday waa takbiirta koowaad oo kaliya.",
+              "ar": "قال مالك: ليس ذلك بمعمول به بالمدينة. ورفع اليدين: الراجح في الأولى فقط.",
+              "en": "Malik said it is not the practice of Madinah. Hands: the preferred view is the first takbir only."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "source_id": "bidayat",
+            "reference": "Kitab Ahkam al-Mayyit",
+            "url": "https://ar.wikisource.org/wiki/%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9_%D8%A7%D9%84%D9%85%D8%AC%D8%AA%D9%87%D8%AF_-_%D9%83%D8%AA%D8%A7%D8%A8_%D8%A3%D8%AD%D9%83%D8%A7%D9%85_%D8%A7%D9%84%D9%85%D9%8A%D8%AA",
+            "checked_online": true
+          },
+          {
+            "source_id": "islamqa",
+            "reference": "Answer 72221",
+            "url": "https://islamqa.info/ar/answers/72221",
+            "checked_online": true
+          },
+          {
+            "source_id": "daralifta",
+            "reference": "Fatwa 21677",
+            "url": "https://www.dar-alifta.org/ar/fatwa/details/21677",
+            "checked_online": true
+          },
+          {
+            "source_id": "dorar",
+            "reference": "Feqhia 1968",
+            "url": "https://dorar.net/feqhia/1968",
+            "checked_online": false
+          }
+        ]
+      },
+      "verification": {
+        "status": "pending_verification",
+        "reviewers": [],
+        "notes": "Classification \"wajib\" reflects only the Shafi'i/Hanbali view — present with differences. Maliki \"makruh\" claim was NOT verified and is intentionally omitted."
+      }
+    },
+    {
+      "illustration_id": "janazah_takbir2",
+      "content_version": 1,
+      "last_updated": "2026-11-26",
+      "id": "janazah.takbir2",
+      "category": "janazah",
+      "step_number": 4,
+      "gender": "both",
+      "title": {
+        "so": "Takbiirta 2aad: salli Nebiga (scw)",
+        "ar": "التكبيرة الثانية: الصلاة على النبي ﷺ",
+        "en": "2nd takbir: blessings on the Prophet ﷺ"
+      },
+      "description": {
+        "so": "Takbiirta labaad kadib waxaa la yiraahdaa salaadda Nebiga (salawaadka Ibraahiimiyada).",
+        "ar": "يُصلّى على النبي ﷺ بعد التكبيرة الثانية (الصلاة الإبراهيمية).",
+        "en": "After the second takbir, send blessings on the Prophet ﷺ (the Ibrahimiyyah wording)."
+      },
+      "original_text": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ، وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ، اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ، وَعَلَى آلِ مُحَمَّدٍ، كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ، وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ",
+      "classification": "sunnah",
+      "sources": [
+        {
+          "source_id": "bukhari",
+          "reference": "3370",
+          "url": "https://sunnah.com/bukhari:3370",
+          "authenticity": "sahih",
+          "checked_online": true
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "reviewers": [],
+        "notes": "Bukhari 3370 gives the wording of the salah upon the Prophet in general, not specifically in the funeral prayer. A checked source for placing it after the 2nd takbir is still needed (e.g. a fuller Abu Umamah narration outside the six books). Classification not verified."
+      }
+    },
+    {
+      "illustration_id": "janazah_takbir3",
+      "content_version": 1,
+      "last_updated": "2026-11-26",
+      "id": "janazah.takbir3",
+      "category": "janazah",
+      "step_number": 5,
+      "gender": "both",
+      "title": {
+        "so": "Takbiirta 3aad: u duceey meydka",
+        "ar": "التكبيرة الثالثة: الدعاء للميت",
+        "en": "3rd takbir: pray for the deceased"
+      },
+      "description": {
+        "so": "Takbiirta saddexaad kadib waxaa loo duceeyaa meydka, si daacad ah. Ducooyinka Nebiga (scw) laga soo weriyay waxaa laga helayaa qaybta Ducooyinka.",
+        "ar": "يُدعى للميت بعد التكبيرة الثالثة بإخلاص، والأدعية المأثورة في قسم الأدعية.",
+        "en": "After the third takbir, pray sincerely for the deceased. The supplications reported from the Prophet ﷺ are in the Duas section."
+      },
+      "classification": "wajib",
+      "sources": [
+        {
+          "source_id": "muslim",
+          "reference": "963a",
+          "url": "https://sunnah.com/muslim:963a",
+          "authenticity": "sahih",
+          "checked_online": true
+        },
+        {
+          "source_id": "abudawud",
+          "reference": "3201",
+          "url": "https://sunnah.com/abudawud:3201",
+          "authenticity": "sahih",
+          "grader": "al-Albani",
+          "checked_online": true
+        },
+        {
+          "source_id": "ibnmajah",
+          "reference": "1498",
+          "url": "https://sunnah.com/ibnmajah:1498",
+          "authenticity": "hasan",
+          "grader": "Darussalam",
+          "checked_online": true
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "reviewers": [],
+        "notes": "The hadiths give the wording of the dua; its placement after the 3rd takbir and its classification as wajib (rukn per Shafi'i/Hanbali) need a checked fiqh source."
+      }
+    },
+    {
+      "illustration_id": "janazah_takbir4",
+      "content_version": 1,
+      "last_updated": "2026-11-26",
+      "id": "janazah.takbir4",
+      "category": "janazah",
+      "step_number": 6,
+      "gender": "both",
+      "title": {
+        "so": "Takbiirta 4aad iyo salaanta",
+        "ar": "التكبيرة الرابعة والتسليم",
+        "en": "4th takbir and the taslim"
+      },
+      "description": {
+        "so": "Takbiirta afraad kadib waa la salaamaa. Hal salaan oo midig ah waa ansax sida ay culimadu isku raaceen.",
+        "ar": "بعد التكبيرة الرابعة يُسلَّم، والتسليمة الواحدة تجزئ بالإجماع.",
+        "en": "After the fourth takbir, give the taslim. One taslim to the right is valid by consensus."
+      },
+      "classification": "wajib",
+      "sources": [
+        {
+          "source_id": "nasai",
+          "reference": "1989",
+          "url": "https://sunnah.com/nasai:1989",
+          "authenticity": "sahih",
+          "grader": "Darussalam",
+          "checked_online": true
+        }
+      ],
+      "differences": {
+        "summary": {
+          "so": "Hal salaan mise laba?",
+          "ar": "تسليمة أم تسليمتان؟",
+          "en": "One taslim or two?"
+        },
+        "opinions": [
+          {
+            "school": "hanafi",
+            "opinion": {
+              "so": "Laba salaan.",
+              "ar": "تسليمتان.",
+              "en": "Two."
+            }
+          },
+          {
+            "school": "shafii",
+            "opinion": {
+              "so": "Tan koowaad waa waajib; laba ayaa ah aragtida saxsan.",
+              "ar": "الأولى واجبة، والأصح تسليمتان.",
+              "en": "The first is obligatory; two is the sounder view."
+            }
+          },
+          {
+            "school": "hanbali",
+            "opinion": {
+              "so": "Hal salaan ayaa sunno ah.",
+              "ar": "السنة تسليمة واحدة.",
+              "en": "One taslim is the sunnah."
+            }
+          },
+          {
+            "school": "maliki",
+            "opinion": {
+              "so": "Hal salaan (aragtida inta badan).",
+              "ar": "تسليمة واحدة على المشهور.",
+              "en": "One (the prevailing view)."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "source_id": "bidayat",
+            "reference": "Kitab Ahkam al-Mayyit",
+            "url": "https://ar.wikisource.org/wiki/%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9_%D8%A7%D9%84%D9%85%D8%AC%D8%AA%D9%87%D8%AF_-_%D9%83%D8%AA%D8%A7%D8%A8_%D8%A3%D8%AD%D9%83%D8%A7%D9%85_%D8%A7%D9%84%D9%85%D9%8A%D8%AA",
+            "checked_online": true
+          },
+          {
+            "source_id": "islamqa",
+            "reference": "Answer 245030",
+            "url": "https://islamqa.info/ar/answers/245030",
+            "checked_online": true
+          },
+          {
+            "source_id": "daralifta",
+            "reference": "Fatwa 12565",
+            "url": "https://www.dar-alifta.org/ar/fatwa/details/12565",
+            "checked_online": true
+          }
+        ]
+      },
+      "verification": {
+        "status": "pending_verification",
+        "reviewers": [],
+        "notes": "Consensus that one taslim suffices is reported from Ibn al-Mundhir (via the research sources) — confirm."
+      }
+    },
+    {
+      "illustration_id": "janazah_child",
+      "content_version": 1,
+      "last_updated": "2026-11-26",
+      "id": "janazah.child",
+      "category": "janazah",
+      "step_number": 7,
+      "gender": "both",
+      "title": {
+        "so": "Salaadda ilmaha yar",
+        "ar": "الصلاة على الطفل",
+        "en": "Praying over a child"
+      },
+      "description": {
+        "so": "Ilmaha yar sidoo kale waa lagu tukadaa. Al-Xasan al-Basri wuxuu yiri: waxaa lagu akhriyaa Faatixada, waxaana la yiraahdaa ducada qaybta Ducooyinka ku jirta.",
+        "ar": "يُصلّى على الطفل كذلك. قال الحسن البصري: يُقرأ عليه بفاتحة الكتاب ويُدعى بالدعاء المذكور في قسم الأدعية.",
+        "en": "A child is also prayed over. Al-Hasan al-Basri said: recite al-Fatihah over the child and say the supplication given in the Duas section."
+      },
+      "original_text": "وَقَالَ الْحَسَنُ يَقْرَأُ عَلَى الطِّفْلِ بِفَاتِحَةِ الْكِتَابِ وَيَقُولُ اللَّهُمَّ اجْعَلْهُ لَنَا فَرَطًا وَسَلَفًا وَأَجْرًا",
+      "classification": "mustahabb",
+      "sources": [
+        {
+          "source_id": "bukhari",
+          "reference": "Kitab al-Jana'iz, bab 65 (mu'allaq)",
+          "url": "https://sunnah.com/bukhari/23",
+          "authenticity": "athar",
+          "grader": "statement of al-Hasan al-Basri",
+          "checked_online": true
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "reviewers": [],
+        "notes": "This is a saying of al-Hasan al-Basri (athar), quoted without chain in Bukhari — not a hadith of the Prophet. Rulings for miscarried/stillborn infants are not covered and need scholar input."
+      }
+    },
+    {
+      "illustration_id": "burial_follow",
+      "content_version": 1,
+      "last_updated": "2026-11-26",
+      "id": "burial.follow",
+      "category": "burial",
+      "step_number": 1,
+      "gender": "both",
+      "title": {
+        "so": "Raacidda janaasada",
+        "ar": "اتباع الجنازة",
+        "en": "Following the funeral"
+      },
+      "description": {
+        "so": "Ragga waxaa loo jecel yahay inay raacaan janaasada ilaa la aaso. Dumarka waa laga reebay raacidda janaasada, laakiin lagama adkayn; culimadu way ku kala duwan yihiin xukunkeeda.",
+        "ar": "يُستحب للرجال اتباع الجنازة حتى تُدفن. ونُهيت النساء عن اتباع الجنائز ولم يُعزم عليهن، واختلف العلماء في حكمه.",
+        "en": "Men are encouraged to follow the funeral until the burial. Women were forbidden from following funerals, but it was not made strict on them; scholars differ on the ruling."
+      },
+      "original_text": "نُهِينَا عَنِ اتِّبَاعِ الْجَنَائِزِ، وَلَمْ يُعْزَمْ عَلَيْنَا",
+      "classification": "mustahabb",
+      "sources": [
+        {
+          "source_id": "bukhari",
+          "reference": "1325",
+          "url": "https://sunnah.com/bukhari:1325",
+          "authenticity": "sahih",
+          "checked_online": true
+        },
+        {
+          "source_id": "bukhari",
+          "reference": "1278",
+          "url": "https://sunnah.com/bukhari:1278",
+          "authenticity": "sahih",
+          "checked_online": true
+        },
+        {
+          "source_id": "muslim",
+          "reference": "938a",
+          "url": "https://sunnah.com/muslim:938a",
+          "authenticity": "sahih",
+          "checked_online": true
+        }
+      ],
+      "differences": {
+        "summary": {
+          "so": "Dumarka raacidda janaasada:",
+          "ar": "اتباع النساء للجنائز:",
+          "en": "Women following the funeral:"
+        },
+        "opinions": [
+          {
+            "school": "shafii",
+            "opinion": {
+              "so": "Waa makruuh, ma aha xaaraan.",
+              "ar": "مكروه غير محرم.",
+              "en": "Disliked, not forbidden."
+            }
+          },
+          {
+            "school": "hanbali",
+            "opinion": {
+              "so": "Waa makruuh.",
+              "ar": "مكروه.",
+              "en": "Disliked."
+            }
+          },
+          {
+            "school": "hanafi",
+            "opinion": {
+              "so": "Waa karaahiyo tahriim (mamnuuc).",
+              "ar": "مكروه تحريمًا.",
+              "en": "Prohibitively disliked."
+            }
+          },
+          {
+            "school": "maliki",
+            "opinion": {
+              "so": "Haweeney waayeel ah waa u bannaan tahay; gabar da'yar waa u bannaan tahay haddii fitno laga baqayn, gaar ahaan qaraabada dhow; waa xaaraan haddii fitno laga baqo.",
+              "ar": "تجوز للمتجالّة مطلقًا، وللشابة إن لم تُخش الفتنة لا سيما في القريب، وتحرم إن خيفت الفتنة.",
+              "en": "Permitted for an elderly woman; for a young woman where no fitnah is feared, especially for close relatives; forbidden where fitnah is feared."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "source_id": "daralifta",
+            "reference": "Fatwa 13809",
+            "url": "https://www.dar-alifta.org/ar/fatwa/details/13809",
+            "checked_online": true
+          },
+          {
+            "source_id": "dorar",
+            "reference": "Feqhia 1986",
+            "url": "https://dorar.net/feqhia/1986",
+            "checked_online": false
+          }
+        ]
+      },
+      "verification": {
+        "status": "pending_verification",
+        "reviewers": []
+      }
+    },
+    {
+      "illustration_id": "burial_grave",
+      "content_version": 1,
+      "last_updated": "2026-11-26",
+      "id": "burial.grave",
+      "category": "burial",
+      "step_number": 2,
+      "gender": "both",
+      "title": {
+        "so": "Qodista qabriga iyo lalaxda",
+        "ar": "حفر القبر واللحد",
+        "en": "Digging the grave and the lahd"
+      },
+      "description": {
+        "so": "Qabriga waa la qotomiyaa, waa la ballaariyaa, si wanaagsanna waa loo qodaa. Lalaxda (god dhinaca qibladda laga qodo) ayaa ka fiican shaqqa (god dhexda laga qodo) haddii carradu oggolaato.",
+        "ar": "يُحفر القبر ويُعمَّق ويُوسَّع ويُحسَّن، واللحد أفضل من الشق إذا كانت الأرض صلبة.",
+        "en": "The grave is dug deep, wide and well. A lahd (a niche dug into the qiblah side) is better than a shaqq (a trench in the middle) where the soil allows."
+      },
+      "original_text": "الْحَدُوا لِي لَحْدًا وَانْصِبُوا عَلَىَّ اللَّبِنَ نَصْبًا كَمَا صُنِعَ بِرَسُولِ اللَّهِ صلى الله عليه وسلم",
+      "classification": "sunnah",
+      "sources": [
+        {
+          "source_id": "muslim",
+          "reference": "966",
+          "url": "https://sunnah.com/muslim:966",
+          "authenticity": "sahih",
+          "checked_online": true
+        },
+        {
+          "source_id": "nasai",
+          "reference": "2010",
+          "url": "https://sunnah.com/nasai:2010",
+          "authenticity": "sahih",
+          "grader": "Darussalam",
+          "checked_online": true
+        },
+        {
+          "source_id": "abudawud",
+          "reference": "3215",
+          "url": "https://sunnah.com/abudawud:3215",
+          "authenticity": "sahih",
+          "grader": "al-Albani",
+          "checked_online": true
+        },
+        {
+          "source_id": "abudawud",
+          "reference": "3208",
+          "url": "https://sunnah.com/abudawud:3208",
+          "authenticity": "sahih",
+          "grader": "al-Albani",
+          "checked_online": true
+        }
+      ],
+      "differences": {
+        "summary": {
+          "so": "Lalaxdu guud ahaan way ka fiican tahay, sida la isku raacsan yahay; shaqqa waa la oggol yahay carro jilicsan ama baahi.",
+          "ar": "اللحد أفضل من حيث الجملة باتفاق، ويجوز الشق في الأرض الرخوة أو للحاجة.",
+          "en": "The lahd is better in general by agreement; the shaqq is acceptable in soft soil or when needed."
+        },
+        "opinions": [],
+        "sources": [
+          {
+            "source_id": "dorar",
+            "reference": "Feqhia 2017",
+            "url": "https://dorar.net/feqhia/2017",
+            "checked_online": false
+          }
+        ]
+      },
+      "verification": {
+        "status": "pending_verification",
+        "reviewers": [],
+        "notes": "\"The lahd is for us…\": only Abu Dawud 3208 is graded sahih (al-Albani); Tirmidhi 1045, Nasa'i 2009 and Ibn Majah 1554 are graded da'if. \"Deep\" (Nasa'i 2010) and \"wide\" (Abu Dawud 3215) are from different narrations."
+      }
+    },
+    {
+      "illustration_id": "burial_lowering_male",
+      "content_version": 1,
+      "last_updated": "2026-11-26",
+      "id": "burial.lowering.male",
+      "category": "burial",
+      "step_number": 3,
+      "gender": "male",
+      "title": {
+        "so": "Dejinta meydka qabriga",
+        "ar": "إدخال الميت القبر",
+        "en": "Lowering the deceased into the grave"
+      },
+      "description": {
+        "so": "Meydka waxaa qabriga la geliyaa dhinaca lugaha qabriga, waxaana dejiya rag.",
+        "ar": "يُدخل الميت القبر من جهة رجلي القبر، ويتولى ذلك الرجال.",
+        "en": "The deceased is brought into the grave from the foot end, and men carry this out."
+      },
+      "classification": "sunnah",
+      "sources": [
+        {
+          "source_id": "abudawud",
+          "reference": "3211",
+          "url": "https://sunnah.com/abudawud:3211",
+          "authenticity": "sahih",
+          "grader": "al-Albani",
+          "checked_online": true
+        }
+      ],
+      "verification": {
+        "status": "pending_verification",
+        "reviewers": [],
+        "notes": "\"men carry this out\" needs a checked source for men; Bukhari 1285 concerns a woman."
+      }
+    },
+    {
+      "illustration_id": "burial_lowering_female",
+      "content_version": 1,
+      "last_updated": "2026-11-26",
+      "id": "burial.lowering.female",
+      "category": "burial",
+      "step_number": 3,
+      "gender": "female",
+      "title": {
+        "so": "Dejinta haweeneyda qabriga",
+        "ar": "إدخال المرأة القبر",
+        "en": "Lowering a woman into the grave"
+      },
+      "description": {
+        "so": "Haweeneyda waxaa qabriga dejiya rag. Gabadha Nebiga (scw) waxaa qabriga u degay Abuu Dalxa ka dib markii Nebigu weydiiyay cid aan xalay galmo samayn. Waxaa la jecel yahay in qabriga maro lagu daboolo marka haweeneyda la dejinayo.",
+        "ar": "يُدخل المرأةَ قبرَها الرجالُ، وقد نزل أبو طلحة في قبر ابنة النبي ﷺ بعد أن سأل: هل فيكم من أحد لم يقارف الليلة؟ ويُستحب ستر القبر بثوب عند إدخال المرأة.",
+        "en": "Men lower a woman into the grave. Abu Talhah went down into the grave of the Prophet's daughter after the Prophet ﷺ asked who had not had relations the previous night. It is recommended to screen the grave with a cloth while a woman is lowered."
+      },
+      "classification": "mustahabb",
+      "sources": [
+        {
+          "source_id": "bukhari",
+          "reference": "1285",
+          "url": "https://sunnah.com/bukhari:1285",
+          "authenticity": "sahih",
+          "checked_online": true
+        },
+        {
+          "source_id": "bukhari",
+          "reference": "1342",
+          "url": "https://sunnah.com/bukhari:1342",
+          "authenticity": "sahih",
+          "checked_online": true
+        },
+        {
+          "source_id": "abudawud",
+          "reference": "3211",
+          "url": "https://sunnah.com/abudawud:3211",
+          "authenticity": "sahih",
+          "grader": "al-Albani",
+          "checked_online": true
+        }
+      ],
+      "differences": {
+        "summary": {
+          "so": "Daboolidda qabriga haweeneyda waa la jecel yahay iyadoo aan khilaaf la ogeyn. Ninka:",
+          "ar": "ستر قبر المرأة مستحب بلا خلاف يُعلم. وأما الرجل:",
+          "en": "Screening a woman's grave is recommended with no known disagreement. For a man:"
+        },
+        "opinions": [
+          {
+            "school": "shafii",
+            "opinion": {
+              "so": "Ninka iyo haweeneyda labadaba waa la jecel yahay.",
+              "ar": "يُستحب للرجل والمرأة.",
+              "en": "Recommended for both men and women."
+            }
+          },
+          {
+            "school": "majority",
+            "opinion": {
+              "so": "Abuu Xaniifa, Maalik iyo Axmed: haweeneyda oo kaliya.",
+              "ar": "أبو حنيفة ومالك وأحمد: للمرأة فقط.",
+              "en": "Abu Hanifa, Malik and Ahmad: for women only."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "source_id": "islamqa",
+            "reference": "Answer 105817",
+            "url": "https://islamqa.info/ar/answers/105817",
+            "checked_online": true
+          },
+          {
+            "source_id": "daralifta",
+            "reference": "Fatwa 12419",
+            "url": "https://www.dar-alifta.org/ar/fatwa/details/12419",
+            "checked_online": true
+          }
+        ]
+      },
+      "verification": {
+        "status": "pending_verification",
+        "reviewers": [],
+        "notes": "Preference for a mahram/husband to lower a woman is not yet sourced — scholar question."
+      }
+    },
+    {
+      "illustration_id": "burial_placing",
+      "content_version": 1,
+      "last_updated": "2026-11-26",
+      "id": "burial.placing",
+      "category": "burial",
+      "step_number": 4,
+      "gender": "both",
+      "title": {
+        "so": "Dhigista meydka iyo waxa la yiraahdo",
+        "ar": "وضع الميت في لحده وما يقال",
+        "en": "Placing the deceased and what to say"
+      },
+      "description": {
+        "so": "Marka meydka la dhigayo waxaa la yiraahdaa: \"Bismillaahi wa calaa sunnati rasuulillaah\". Meydka waxaa la dhigaa dhinaciisa midig isagoo qibladda u jeeda, kadibna lalaxda waxaa lagu xiraa leben.",
+        "ar": "يقول من يضع الميت: «بسم الله وعلى سنة رسول الله»، ويوضع على جنبه الأيمن مستقبل القبلة، ثم يُنصب عليه اللبن.",
+        "en": "When placing the deceased, say \"Bismillahi wa 'ala sunnati rasulillah\". The deceased is laid on the right side facing the qiblah, then the lahd is closed with unbaked bricks."
+      },
+      "original_text": "بِسْمِ اللَّهِ وَعَلَى سُنَّةِ رَسُولِ اللَّهِ صلى الله عليه وسلم",
+      "classification": "sunnah",
+      "sources": [
+        {
+          "source_id": "abudawud",
+          "reference": "3213",
+          "url": "https://sunnah.com/abudawud:3213",
+          "authenticity": "sahih",
+          "grader": "al-Albani",
+          "checked_online": true
+        },
+        {
+          "source_id": "tirmidhi",
+          "reference": "1046",
+          "url": "https://sunnah.com/tirmidhi:1046",
+          "authenticity": "sahih",
+          "grader": "Darussalam",
+          "checked_online": true
+        },
+        {
+          "source_id": "ibnmajah",
+          "reference": "1550",
+          "url": "https://sunnah.com/ibnmajah:1550",
+          "authenticity": "sahih",
+          "grader": "Darussalam",
+          "checked_online": true
+        },
+        {
+          "source_id": "muslim",
+          "reference": "966",
+          "url": "https://sunnah.com/muslim:966",
+          "authenticity": "sahih",
+          "checked_online": true
+        }
+      ],
+      "differences": {
+        "summary": {
+          "so": "U jeedinta qibladda iyo dhinaca midig:",
+          "ar": "استقبال القبلة والجنب الأيمن:",
+          "en": "Facing the qiblah and lying on the right side:"
+        },
+        "opinions": [
+          {
+            "school": "shafii",
+            "opinion": {
+              "so": "U jeedinta qibladda waa waajib.",
+              "ar": "استقبال القبلة واجب.",
+              "en": "Facing the qiblah is obligatory."
+            }
+          },
+          {
+            "school": "hanbali",
+            "opinion": {
+              "so": "U jeedinta qibladda waa waajib (aragtida saxda).",
+              "ar": "واجب على الصحيح.",
+              "en": "Obligatory (the sound view)."
+            }
+          },
+          {
+            "school": "hanafi",
+            "opinion": {
+              "so": "Waa waajib sida al-Xaskafi sheegay; qaar kale waxay yiraahdeen waa sunno.",
+              "ar": "واجب عند الحصكفي، وفي التحفة سنة.",
+              "en": "Obligatory per al-Haskafi; another text calls it sunnah."
+            }
+          },
+          {
+            "school": "maliki",
+            "opinion": {
+              "so": "Waa la jecel yahay.",
+              "ar": "مستحب.",
+              "en": "Recommended."
+            }
+          },
+          {
+            "school": "other",
+            "opinion": {
+              "so": "Dhinaca midig ku dhigiddu waa la jecel yahay afarta madhab.",
+              "ar": "وضعه على جنبه الأيمن مستحب عند المذاهب الأربعة.",
+              "en": "Laying on the right side is recommended in all four schools."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "source_id": "daralifta",
+            "reference": "Fatwa 16699",
+            "url": "https://www.dar-alifta.org/ar/fatwa/details/16699",
+            "checked_online": true
+          }
+        ]
+      },
+      "verification": {
+        "status": "pending_verification",
+        "reviewers": [],
+        "notes": "Wording differs between narrations: Tirmidhi adds «وَبِاللَّهِ» and gives «مِلَّةِ»; Ibn Majah has «مِلَّةِ» and a variant with «وَفِي سَبِيلِ اللَّهِ»."
+      }
+    },
+    {
+      "illustration_id": "burial_soil",
+      "content_version": 1,
+      "last_updated": "2026-11-26",
+      "id": "burial.soil",
+      "category": "burial",
+      "step_number": 5,
+      "gender": "both",
+      "title": {
+        "so": "Saddex sacab oo carro ah",
+        "ar": "حثو التراب ثلاثًا",
+        "en": "Three handfuls of soil"
+      },
+      "description": {
+        "so": "Waxaa la jecel yahay in qabriga lagu shubo saddex sacab oo carro ah, dhinaca madaxa.",
+        "ar": "يُستحب أن يُحثى على القبر ثلاث حثيات من قِبَل الرأس.",
+        "en": "It is recommended to scatter three handfuls of soil into the grave from the head side."
+      },
+      "classification": "mustahabb",
+      "sources": [
+        {
+          "source_id": "ibnmajah",
+          "reference": "1565",
+          "url": "https://sunnah.com/ibnmajah:1565",
+          "authenticity": "hasan",
+          "grader": "Darussalam",
+          "checked_online": true
+        }
+      ],
+      "verification": {
+        "status": "pending_verification",
+        "reviewers": []
+      }
+    },
+    {
+      "illustration_id": "burial_grave_shape",
+      "content_version": 1,
+      "last_updated": "2026-11-26",
+      "id": "burial.grave_shape",
+      "category": "burial",
+      "step_number": 6,
+      "gender": "both",
+      "title": {
+        "so": "Qaabka qabriga",
+        "ar": "صفة القبر بعد الدفن",
+        "en": "The shape of the grave"
+      },
+      "description": {
+        "so": "Qabriga waxaa laga kor qaadaa dhulka qiyaas taako (shibir), lama dhiso, lama sibideeyo, lagumana fadhiisto. Qabriyada aadka u sarreeya waa la siman jiray.",
+        "ar": "يُرفع القبر عن الأرض قدر شبر، ولا يُبنى عليه ولا يُجصَّص ولا يُقعد عليه، وكانت القبور المشرفة تُسوّى.",
+        "en": "The grave is raised about a hand-span above the ground. It is not built over, plastered or sat on; graves raised high were levelled."
+      },
+      "original_text": "نَهَى رَسُولُ اللَّهِ صلى الله عليه وسلم أَنْ يُجَصَّصَ الْقَبْرُ وَأَنْ يُقْعَدَ عَلَيْهِ وَأَنْ يُبْنَى عَلَيْهِ",
+      "classification": "haram",
+      "sources": [
+        {
+          "source_id": "muslim",
+          "reference": "970a",
+          "url": "https://sunnah.com/muslim:970a",
+          "authenticity": "sahih",
+          "checked_online": true
+        },
+        {
+          "source_id": "muslim",
+          "reference": "969a",
+          "url": "https://sunnah.com/muslim:969a",
+          "authenticity": "sahih",
+          "checked_online": true
+        },
+        {
+          "source_id": "bukhari",
+          "reference": "1390b",
+          "url": "https://sunnah.com/bukhari:1390b",
+          "authenticity": "sahih",
+          "checked_online": true
+        },
+        {
+          "source_id": "bulugh",
+          "reference": "578",
+          "url": "https://sunnah.com/bulugh:578",
+          "authenticity": "sahih",
+          "grader": "Ibn Hibban (as cited)",
+          "checked_online": true
+        }
+      ],
+      "differences": {
+        "summary": {
+          "so": "Kor u qaadista qiyaas taako waa la isku raacsan yahay afarta madhab. Qaabka:",
+          "ar": "رفع القبر قدر شبر متفق عليه في المذاهب الأربعة. وأما صفته:",
+          "en": "Raising the grave about a hand-span is agreed by the four schools. As for its shape:"
+        },
+        "opinions": [
+          {
+            "school": "majority",
+            "opinion": {
+              "so": "Xanafi, Maaliki iyo Xanbali: qaab kuus ah (musannam) ayaa ka fiican.",
+              "ar": "الحنفية والمالكية والحنابلة: التسنيم أفضل.",
+              "en": "Hanafi, Maliki and Hanbali: a humped (musannam) shape is better."
+            }
+          },
+          {
+            "school": "shafii",
+            "opinion": {
+              "so": "Aragtida la isku halleeyo: siman (musaddax).",
+              "ar": "المعتمد: التسطيح.",
+              "en": "Relied-upon view: flat."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "source_id": "dorar",
+            "reference": "Feqhia 2013",
+            "url": "https://dorar.net/feqhia/2013",
+            "checked_online": false
+          },
+          {
+            "source_id": "islamqa",
+            "reference": "Answer 83133",
+            "url": "https://islamqa.info/ar/answers/83133",
+            "checked_online": true
+          }
+        ]
+      },
+      "verification": {
+        "status": "pending_verification",
+        "reviewers": [],
+        "notes": "Classification \"haram\" applies to building over/plastering per the prohibition wording; some schools say makruh — scholar to confirm. Bulugh 578 cites al-Bayhaqi; sahih per Ibn Hibban as stated on the page."
+      }
+    },
+    {
+      "illustration_id": "burial_after",
+      "content_version": 1,
+      "last_updated": "2026-11-26",
+      "id": "burial.after",
+      "category": "burial",
+      "step_number": 7,
+      "gender": "both",
+      "title": {
+        "so": "Aaska kadib: u duceey",
+        "ar": "بعد الدفن: الدعاء للميت",
+        "en": "After burial: pray for the deceased"
+      },
+      "description": {
+        "so": "Marka la dhammeeyo aaska, qabriga agtiisa ha la istaago, waxaana loo duceeyaa meydka denbi dhaaf iyo in Alle sugo (tathbiit), waayo hadda ayaa la weydiinayaa.",
+        "ar": "إذا فُرغ من الدفن وُقف على القبر ودُعي للميت بالمغفرة والتثبيت، فإنه الآن يُسأل.",
+        "en": "When the burial is complete, stand by the grave and ask Allah to forgive the deceased and keep them firm, for they are now being questioned."
+      },
+      "original_text": "اسْتَغْفِرُوا لأَخِيكُمْ وَسَلُوا لَهُ التَّثْبِيتَ فَإِنَّهُ الآنَ يُسْأَلُ",
+      "classification": "mustahabb",
+      "sources": [
+        {
+          "source_id": "abudawud",
+          "reference": "3221",
+          "url": "https://sunnah.com/abudawud:3221",
+          "authenticity": "sahih",
+          "grader": "al-Albani",
+          "checked_online": true
+        }
+      ],
+      "differences": {
+        "summary": {
+          "so": "Talqiinta meydka aaska kadib waa arrin lagu kala duwan yahay.",
+          "ar": "تلقين الميت بعد الدفن مسألة خلافية.",
+          "en": "Prompting (talqin) the deceased after burial is disputed."
+        },
+        "opinions": [
+          {
+            "school": "shafii",
+            "opinion": {
+              "so": "Shaaficiyada dambe waa jecel yihiin; an-Nawawi wuxuu sheegay xadiiskeedu inuu daciif yahay.",
+              "ar": "استحبه متأخرو الشافعية، وذكر النووي ضعف حديثه.",
+              "en": "Later Shafi'is recommend it; al-Nawawi notes its hadith is weak."
+            }
+          },
+          {
+            "school": "hanbali",
+            "opinion": {
+              "so": "Inta badan waa jecel yihiin; Ibnu Taymiyah wuxuu u arkay bannaan oo kaliya.",
+              "ar": "استحبه أكثرهم، ورآه ابن تيمية مباحًا.",
+              "en": "Most recommend it; Ibn Taymiyyah held it merely permissible."
+            }
+          },
+          {
+            "school": "maliki",
+            "opinion": {
+              "so": "Maalik waxaa laga weriyay inuu karhay; qaar kale waa jeclaadeen.",
+              "ar": "نُقل عن مالك كراهته، واستحبه آخرون.",
+              "en": "Malik is reported to have disliked it; others recommended it."
+            }
+          },
+          {
+            "school": "other",
+            "opinion": {
+              "so": "Culimo casri ah qaarkood waxay u arkaan bidco.",
+              "ar": "يرى بعض المعاصرين أنه بدعة.",
+              "en": "Some contemporary scholars consider it an innovation (bid'ah)."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "source_id": "daralifta",
+            "reference": "Fatwa 12664",
+            "url": "https://www.dar-alifta.org/ar/fatwa/details/12664",
+            "checked_online": true
+          },
+          {
+            "source_id": "binbaz",
+            "reference": "Fatwa 4911",
+            "url": "https://binbaz.org.sa/fatwas/4911",
+            "checked_online": true
+          }
+        ]
+      },
+      "verification": {
+        "status": "pending_verification",
+        "reviewers": [],
+        "notes": "Hanafi position on talqin after burial was NOT verified and is omitted."
+      }
+    },
+    {
+      "illustration_id": "burial_family_food",
+      "content_version": 1,
+      "last_updated": "2026-11-26",
+      "id": "burial.family_food",
+      "category": "burial",
+      "step_number": 8,
+      "gender": "both",
+      "title": {
+        "so": "U diyaari cunto qoyska",
+        "ar": "صنع الطعام لأهل الميت",
+        "en": "Prepare food for the family"
+      },
+      "description": {
+        "so": "Waxaa la jecel yahay in qaraabada iyo deriskuba cunto u diyaariyaan qoyska geerida ku dhacday, waayo waxaa haya wax ka mashquuliya.",
+        "ar": "يُستحب أن يصنع الأقارب والجيران طعامًا لأهل الميت، فقد أتاهم ما يشغلهم.",
+        "en": "Relatives and neighbours are encouraged to prepare food for the bereaved family, as something has befallen them that keeps them occupied."
+      },
+      "classification": "mustahabb",
+      "sources": [
+        {
+          "source_id": "abudawud",
+          "reference": "3132",
+          "url": "https://sunnah.com/abudawud:3132",
+          "authenticity": "hasan",
+          "grader": "al-Albani",
+          "checked_online": true
+        },
+        {
+          "source_id": "tirmidhi",
+          "reference": "998",
+          "url": "https://sunnah.com/tirmidhi:998",
+          "authenticity": "hasan",
+          "grader": "Darussalam",
+          "checked_online": true
+        },
+        {
+          "source_id": "ibnmajah",
+          "reference": "1610",
+          "url": "https://sunnah.com/ibnmajah:1610",
+          "authenticity": "hasan",
+          "grader": "Darussalam",
+          "checked_online": true
+        }
+      ],
+      "verification": {
+        "status": "draft",
+        "reviewers": [],
+        "notes": "Original Arabic wording intentionally omitted until copied verbatim from abudawud:3132 (only number, grade and meaning were checked)."
+      }
+    }
+  ]
+}

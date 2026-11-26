@@ -1,0 +1,82 @@
+import 'package:flutter/material.dart';
+
+/// Typography scale.
+///
+/// Latin/Somali text uses the platform font (Roboto / SF Pro).
+/// Arabic religious text uses [arabic] with generous line height so that
+/// diacritics (tashkeel) never collide. No font is downloaded at runtime.
+abstract final class AppTypography {
+  /// Arabic font families tried in order. A bundled font (e.g. Amiri) can be
+  /// prepended here once its asset is added — see IMPLEMENTATION_ROADMAP.md.
+  static const List<String> arabicFallback = [
+    'Noto Naskh Arabic',
+    'Geeza Pro',
+    'Arial',
+  ];
+
+  static TextTheme textTheme(Color ink, Color muted) {
+    return TextTheme(
+      displaySmall: TextStyle(
+        fontSize: 30,
+        height: 1.2,
+        fontWeight: FontWeight.w600,
+        letterSpacing: -0.3,
+        color: ink,
+      ),
+      headlineSmall: TextStyle(
+        fontSize: 22,
+        height: 1.3,
+        fontWeight: FontWeight.w600,
+        color: ink,
+      ),
+      titleLarge: TextStyle(
+        fontSize: 19,
+        height: 1.3,
+        fontWeight: FontWeight.w600,
+        color: ink,
+      ),
+      titleMedium: TextStyle(
+        fontSize: 16,
+        height: 1.35,
+        fontWeight: FontWeight.w600,
+        color: ink,
+      ),
+      titleSmall: TextStyle(
+        fontSize: 14,
+        height: 1.35,
+        fontWeight: FontWeight.w600,
+        color: ink,
+      ),
+      bodyLarge: TextStyle(fontSize: 17, height: 1.6, color: ink),
+      bodyMedium: TextStyle(fontSize: 15, height: 1.5, color: ink),
+      bodySmall: TextStyle(fontSize: 13, height: 1.45, color: muted),
+      labelLarge: const TextStyle(
+        fontSize: 15,
+        height: 1.2,
+        fontWeight: FontWeight.w600,
+        letterSpacing: 0.1,
+      ),
+      labelMedium: TextStyle(
+        fontSize: 13,
+        height: 1.2,
+        fontWeight: FontWeight.w600,
+        color: muted,
+      ),
+      labelSmall: TextStyle(
+        fontSize: 12,
+        height: 1.2,
+        fontWeight: FontWeight.w600,
+        letterSpacing: 0.4,
+        color: muted,
+      ),
+    );
+  }
+
+  /// Arabic religious text (Qur'an, hadith, duas).
+  static TextStyle arabic(Color ink, {double fontSize = 24}) => TextStyle(
+        fontSize: fontSize,
+        height: 2.0,
+        color: ink,
+        fontFamilyFallback: arabicFallback,
+      );
+}

@@ -1,0 +1,301 @@
+// ignore: unused_import
+import 'package:intl/intl.dart' as intl;
+
+import 'app_localizations.dart';
+
+// ignore_for_file: type=lint
+
+/// The translations for English (`en`).
+class AppLocalizationsEn extends AppLocalizations {
+  AppLocalizationsEn([String locale = 'en']) : super(locale);
+
+  @override
+  String get appName => 'Hagidda Janaasada';
+
+  @override
+  String get appTagline => 'Step-by-step funeral guidance';
+
+  @override
+  String get navGuide => 'Guide';
+
+  @override
+  String get navDuas => 'Duas';
+
+  @override
+  String get navSettings => 'Settings';
+
+  @override
+  String get homeGreeting => 'Assalamu alaikum';
+
+  @override
+  String get homeIntro => 'Choose the section you need.';
+
+  @override
+  String get homeSections => 'Sections';
+
+  @override
+  String get categoryGhuslTitle => 'Washing (Ghusl)';
+
+  @override
+  String get categoryGhuslSubtitle => 'How to wash the deceased';
+
+  @override
+  String get categoryKafanTitle => 'Shrouding (Kafan)';
+
+  @override
+  String get categoryKafanSubtitle => 'How to shroud the deceased';
+
+  @override
+  String get categoryJanazahTitle => 'Funeral prayer';
+
+  @override
+  String get categoryJanazahSubtitle => 'How to pray over the deceased';
+
+  @override
+  String get categoryBurialTitle => 'Burial';
+
+  @override
+  String get categoryBurialSubtitle => 'How to bury the deceased';
+
+  @override
+  String stepsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count steps',
+      one: '1 step',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get genderSheetTitle => 'Is the deceased a man or a woman?';
+
+  @override
+  String get genderSheetHint => 'Some steps differ for each.';
+
+  @override
+  String get genderMale => 'Man';
+
+  @override
+  String get genderFemale => 'Woman';
+
+  @override
+  String get genderChange => 'Change';
+
+  @override
+  String stepOf(int current, int total) {
+    return 'Step $current of $total';
+  }
+
+  @override
+  String get start => 'Start';
+
+  @override
+  String get next => 'Next';
+
+  @override
+  String get previous => 'Previous';
+
+  @override
+  String get finish => 'Finish';
+
+  @override
+  String get close => 'Close';
+
+  @override
+  String get source => 'Source';
+
+  @override
+  String get references => 'References';
+
+  @override
+  String get referencesEmpty =>
+      'References will be added once the content is approved.';
+
+  @override
+  String get contentPendingTitle => 'Content under review';
+
+  @override
+  String get contentPendingBody =>
+      'Guidance for this section will be added once approved by scholars.';
+
+  @override
+  String get draftBadge => 'Draft · not approved';
+
+  @override
+  String get illustration => 'Illustration';
+
+  @override
+  String get duasTitle => 'Duas';
+
+  @override
+  String get duasIntro => 'Supplications for the funeral and burial.';
+
+  @override
+  String get duaContextAtDeath => 'At the time of death';
+
+  @override
+  String get duaContextJanazahPrayer => 'Funeral prayer';
+
+  @override
+  String get duaContextBurial => 'At burial';
+
+  @override
+  String get duaContextAfterBurial => 'After burial';
+
+  @override
+  String get duaContextCondolence => 'Condolence for the family';
+
+  @override
+  String get duaMeaning => 'Meaning';
+
+  @override
+  String get settingsTitle => 'Settings';
+
+  @override
+  String get settingsLanguage => 'Language';
+
+  @override
+  String get settingsAppearance => 'Appearance';
+
+  @override
+  String get settingsTheme => 'Theme';
+
+  @override
+  String get themeSystem => 'System';
+
+  @override
+  String get themeLight => 'Light';
+
+  @override
+  String get themeDark => 'Dark';
+
+  @override
+  String get settingsTextSize => 'Text size';
+
+  @override
+  String get textSizePreview => 'Text will appear at this size.';
+
+  @override
+  String get settingsInformation => 'Information';
+
+  @override
+  String get about => 'About';
+
+  @override
+  String get aboutBody =>
+      'Hagidda Janaasada is a free guide that helps families and volunteers prepare a funeral, step by step.';
+
+  @override
+  String get disclaimerTitle => 'Disclaimer';
+
+  @override
+  String get disclaimerBody =>
+      'This app is a general guide. For specific situations, consult a scholar or imam you trust.';
+
+  @override
+  String get privacyNote =>
+      'No data is collected. No internet or sign-up needed.';
+
+  @override
+  String appVersion(String version) {
+    return 'Version $version';
+  }
+
+  @override
+  String get categoryPreparationTitle => 'At the time of death';
+
+  @override
+  String get categoryPreparationSubtitle => 'What to do first';
+
+  @override
+  String get statusDraft => 'Draft';
+
+  @override
+  String get statusPending => 'Pending verification';
+
+  @override
+  String get statusVerified => 'Verified · not approved';
+
+  @override
+  String get statusApproved => 'Approved';
+
+  @override
+  String get statusRejected => 'Rejected';
+
+  @override
+  String get reviewBanner =>
+      'Review build: this content has not yet been approved by scholars. Do not treat it as an authoritative ruling.';
+
+  @override
+  String get classFardKifayah => 'Communal obligation';
+
+  @override
+  String get classWajib => 'Obligatory';
+
+  @override
+  String get classSunnah => 'Sunnah';
+
+  @override
+  String get classMustahabb => 'Recommended';
+
+  @override
+  String get classMubah => 'Permissible';
+
+  @override
+  String get classMakruh => 'Disliked';
+
+  @override
+  String get classHaram => 'Prohibited';
+
+  @override
+  String get authQuran => 'Qur\'an';
+
+  @override
+  String get authSahih => 'Sahih';
+
+  @override
+  String get authHasan => 'Hasan';
+
+  @override
+  String get authDaif => 'Weak (da\'if)';
+
+  @override
+  String get authAthar => 'Athar';
+
+  @override
+  String get originalText => 'Original text';
+
+  @override
+  String get differencesTitle => 'Differences of scholarly opinion';
+
+  @override
+  String get schoolHanafi => 'Hanafi';
+
+  @override
+  String get schoolMaliki => 'Maliki';
+
+  @override
+  String get schoolShafii => 'Shafi\'i';
+
+  @override
+  String get schoolHanbali => 'Hanbali';
+
+  @override
+  String get schoolMajority => 'Majority of scholars';
+
+  @override
+  String get schoolOther => 'Other view';
+
+  @override
+  String get duaContextVisitingGraves => 'Visiting graves';
+
+  @override
+  String get notCheckedOnline => 'Not checked';
+
+  @override
+  String contentVersion(String version) {
+    return 'Content version $version';
+  }
+}

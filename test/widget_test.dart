@@ -1,0 +1,235 @@
+import 'package:flutter/material.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:hagahajanazada/app.dart';
+import 'package:hagahajanazada/application/app_settings.dart';
+import 'package:hagahajanazada/core/l10n/l10n.dart';
+import 'package:hagahajanazada/data/preferences_repository.dart';
+import 'package:hagahajanazada/domain/models.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+
+import 'package:hagahajanazada/presentation/components/content_widgets.dart';
+
+import 'helpers.dart';
+
+/// Phone sizes checked for overflow: small Android, iPhone SE, large phone, tablet.
+const _sizes = <Size>[Size(320, 568), Size(375, 667), Size(430, 932), Size(800, 1280)];
+
+Future<AppSettings> _settings({
+  String? locale,
+  bool withSample = true,
+  Map<String, Object> extra = const {},
+}) async {
+  SharedPreferences.setMockInitialValues({
+    ...?locale == null ? null : {'locale': locale},
+    ...extra,
+  });
+  final prefs = await PreferencesRepository.create();
+  return AppSettings(
+    prefs,
+    loadPack(showUnapproved: withSample),
+  );
+}
+
+Future<void> _pump(WidgetTester tester, AppSettings s, Size size) async {
+  tester.view.physicalSize = size;
+  tester.view.devicePixelRatio = 1;
+  addTearDown(tester.view.reset);
+  await tester.pumpWidget(HagiddaApp(settings: s, showSplash: false));
+  await tester.pumpAndSettle();
+}
+
+void main() {
+  group('Language & direction', () {
+    testWidgets('defaults to Somali, LTR', (tester) async {
+      final s = await _settings();
+      await _pump(tester, s, _sizes[1]);
+      expect(s.language, AppLanguage.somali);
+      expect(find.text('Assalaamu calaykum'), findsOneWidget);
+      expect(find.text('Maydhidda meydka'), findsOneWidget);
+      final dir = Directionality.of(tester.element(find.text('Assalaamu calaykum')));
+      expect(dir, TextDirection.ltr);
+    });
+
+    testWidgets('Arabic is RTL', (tester) async {
+      final s = await _settings(locale: 'ar');
+      await _pump(tester, s, _sizes[1]);
+      expect(find.text('غسل الميت'), findsOneWidget);
+      final dir = Directionality.of(tester.element(find.text('غسل الميت')));
+      expect(dir, TextDirection.rtl);
+    });
+
+    testWidgets('switching language in Settings updates live', (tester) async {
+      final s = await _settings();
+      await _pump(tester, s, _sizes[2]);
+      await tester.tap(find.text('Dejin'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('English'));
+      await tester.pumpAndSettle();
+      expect(s.language, AppLanguage.english);
+      expect(find.text('Settings'), findsWidgets);
+    });
+  });
+
+  group('No layout overflow', () {
+    for (final lang in AppLanguage.values) {
+      for (final size in _sizes) {
+        testWidgets('${lang.code} @ ${size.width.toInt()}x${size.height.toInt()}',
+            (tester) async {
+          final s = await _settings(locale: lang.code, extra: {'lastGender': 'female'});
+          await _pump(tester, s, size);
+          final l = AppLocalizations.of(tester.element(find.byType(Scaffold).first));
+
+          // Home → tabs
+          await tester.tap(find.text(l.navDuas));
+          await tester.pumpAndSettle();
+          await tester.tap(find.text(l.navSettings));
+          await tester.pumpAndSettle();
+          await tester.tap(find.text(l.navGuide));
+          await tester.pumpAndSettle();
+
+          // Category → overview → steps
+          await _tapScrolled(tester, l.categoryGhuslTitle);
+          await tester.pumpAndSettle();
+          await tester.tap(find.text(l.start));
+          await tester.pumpAndSettle();
+          final total = s.content.stepsFor(GuidanceCategory.ghusl, Gender.female).length;
+          expect(find.text(l.stepOf(1, total)), findsOneWidget);
+          await tester.tap(find.text(l.next));
+          await tester.pumpAndSettle();
+          expect(find.text(l.stepOf(2, total)), findsOneWidget);
+          expect(tester.takeException(), isNull);
+        });
+      }
+    }
+
+    testWidgets('large text scale (Somali, small phone)', (tester) async {
+      final s = await _settings(extra: {'textScale': 1.4});
+      tester.platformDispatcher.textScaleFactorTestValue = 1.4;
+      addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
+      await _pump(tester, s, _sizes[0]);
+      await _tapScrolled(tester, 'Kafan-gelinta');
+      await tester.pumpAndSettle();
+      await tester.ensureVisible(find.text('Nin'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Nin'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Bilow'));
+      await tester.pumpAndSettle();
+      expect(tester.takeException(), isNull);
+    });
+  });
+
+  group('Navigation & gender', () {
+    testWidgets('gender sheet appears for ghusl when no choice made', (tester) async {
+      final s = await _settings();
+      await _pump(tester, s, _sizes[1]);
+      await _tapScrolled(tester, 'Maydhidda meydka');
+      await tester.pumpAndSettle();
+      expect(find.text('Meydku waa nin mise haweeney?'), findsOneWidget);
+      await tester.tap(find.text('Haweeney'));
+      await tester.pumpAndSettle();
+      expect(s.gender, Gender.female);
+      expect(find.text('Bilow'), findsOneWidget);
+      // Bottom action bar must stay compact and the step list visible.
+      expect(tester.getSize(find.byType(FilledButton)).height, lessThan(80));
+      expect(find.text('Xukunka maydhidda meydka'), findsOneWidget);
+    });
+
+    testWidgets('step viewer shows content and compact bottom bar', (tester) async {
+      final s = await _settings(extra: {'lastGender': 'male'});
+      await _pump(tester, s, _sizes[1]);
+      await _tapScrolled(tester, 'Maydhidda meydka');
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Bilow'));
+      await tester.pumpAndSettle();
+      expect(find.text('Xukunka maydhidda meydka'), findsOneWidget);
+      expect(find.text('Sugaya hubin'), findsOneWidget);
+      expect(find.text('Fard kifaayo'), findsOneWidget);
+      expect(tester.getSize(find.byType(FilledButton)).height, lessThan(80));
+    });
+
+    testWidgets('step shows graded references and expandable differences', (tester) async {
+      final s = await _settings(extra: {'lastGender': 'male'});
+      await _pump(tester, s, _sizes[2]);
+      await _tapScrolled(tester, 'Maydhidda meydka');
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Bilow'));
+      await tester.pumpAndSettle();
+      final vertical = find.byWidgetPredicate(
+        (w) => w is Scrollable && w.axisDirection == AxisDirection.down,
+      );
+      await tester.scrollUntilVisible(find.text('Kala duwanaanshaha culimada'), 120,
+          scrollable: vertical.last);
+      await tester.tap(find.text('Kala duwanaanshaha culimada'));
+      await tester.pumpAndSettle();
+      expect(find.text('Inta badan culimada'), findsOneWidget);
+      await tester.scrollUntilVisible(find.text('Saxiix al-Bukhaari 1253 · Saxiix'), 120,
+          scrollable: vertical.last);
+      expect(find.text('Saxiix al-Bukhaari 1253 · Saxiix'), findsWidgets);
+      expect(tester.takeException(), isNull);
+    });
+
+    testWidgets('duas show Arabic RTL, meaning and review banner', (tester) async {
+      final s = await _settings();
+      await _pump(tester, s, _sizes[1]);
+      await tester.tap(find.text('Ducooyin'));
+      await tester.pumpAndSettle();
+      expect(find.byType(ReviewBanner), findsOneWidget);
+      expect(find.text('Ducada musiibada'), findsOneWidget);
+      final arabic = find.textContaining('إِنَّا لِلَّهِ');
+      expect(arabic, findsOneWidget);
+      expect(Directionality.of(tester.element(arabic)), TextDirection.rtl);
+    });
+
+    testWidgets('no gender sheet for the at-death section', (tester) async {
+      final s = await _settings();
+      await _pump(tester, s, _sizes[1]);
+      await _tapScrolled(tester, 'Marka qofku dhinto');
+      await tester.pumpAndSettle();
+      expect(find.text('Meydku waa nin mise haweeney?'), findsNothing);
+    });
+
+    testWidgets('last step shows Finish and returns', (tester) async {
+      final s = await _settings(extra: {'lastGender': 'male'});
+      await _pump(tester, s, _sizes[1]);
+      await _tapScrolled(tester, 'Aasidda');
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Bilow'));
+      await tester.pumpAndSettle();
+      final n = s.content.stepsFor(GuidanceCategory.burial, Gender.male).length;
+      for (var i = 0; i < n - 1; i++) {
+        await tester.tap(find.text('Xiga'));
+        await tester.pumpAndSettle();
+      }
+      await tester.tap(find.text('Dhammee'));
+      await tester.pumpAndSettle();
+      expect(find.text('Bilow'), findsOneWidget);
+    });
+  });
+
+  group('Release content gate', () {
+    testWidgets('unapproved content is hidden; pending state shown', (tester) async {
+      final s = await _settings(withSample: false, extra: {'lastGender': 'male'});
+      await _pump(tester, s, _sizes[1]);
+      await _tapScrolled(tester, 'Maydhidda meydka');
+      await tester.pumpAndSettle();
+      expect(find.text('Nuxurka waa la hubinayaa'), findsOneWidget);
+    });
+
+    test('LocalizedText falls back when a language is missing', () {
+      const t = LocalizedText(so: '', ar: 'ع', en: 'E');
+      expect(t.resolve('so'), 'E');
+      expect(t.resolve('ar'), 'ع');
+    });
+  });
+}
+
+Future<void> _tapScrolled(WidgetTester tester, String text) async {
+  await tester.scrollUntilVisible(
+    find.text(text),
+    120,
+    scrollable: find.byType(Scrollable).first,
+  );
+  await tester.pumpAndSettle();
+  await tester.tap(find.text(text));
+}

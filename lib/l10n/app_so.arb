@@ -1,0 +1,124 @@
+{
+  "@@locale": "so",
+  "appName": "Hagidda Janaasada",
+  "appTagline": "Hagaha diyaarinta janaasada",
+  "navGuide": "Hage",
+  "navDuas": "Ducooyin",
+  "navSettings": "Dejin",
+  "homeGreeting": "Assalaamu calaykum",
+  "homeIntro": "Dooro qaybta aad u baahan tahay.",
+  "homeSections": "Qaybaha",
+  "categoryGhuslTitle": "Maydhidda meydka",
+  "categoryGhuslSubtitle": "Sida meydka loo maydho",
+  "categoryKafanTitle": "Kafan-gelinta",
+  "categoryKafanSubtitle": "Sida meydka loo kafanto",
+  "categoryJanazahTitle": "Salaadda janaasada",
+  "categoryJanazahSubtitle": "Sida loogu tukado meydka",
+  "categoryBurialTitle": "Aasidda",
+  "categoryBurialSubtitle": "Sida meydka loo aaso",
+  "stepsCount": "{count} tallaabo",
+  "@stepsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "genderSheetTitle": "Meydku waa nin mise haweeney?",
+  "genderSheetHint": "Tallaabooyinka qaarkood way kala duwan yihiin.",
+  "genderMale": "Nin",
+  "genderFemale": "Haweeney",
+  "genderChange": "Beddel",
+  "stepOf": "Tallaabo {current} / {total}",
+  "@stepOf": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "start": "Bilow",
+  "next": "Xiga",
+  "previous": "Hore",
+  "finish": "Dhammee",
+  "close": "Xir",
+  "source": "Tixraac",
+  "references": "Tixraacyada",
+  "referencesEmpty": "Tixraacyada waa la soo gelin doonaa marka nuxurka la ansixiyo.",
+  "contentPendingTitle": "Nuxurka waa la hubinayaa",
+  "contentPendingBody": "Tilmaamaha qaybtan waa la soo gelin doonaa marka culimadu ansixiyaan.",
+  "draftBadge": "Qabyo · lama ansixin",
+  "illustration": "Sawir",
+  "duasTitle": "Ducooyinka",
+  "duasIntro": "Ducooyinka janaasada iyo aaska.",
+  "duaContextAtDeath": "Marka qofku dhinto",
+  "duaContextJanazahPrayer": "Salaadda janaasada",
+  "duaContextBurial": "Aaska",
+  "duaContextAfterBurial": "Aaska kadib",
+  "duaContextCondolence": "Tacsida qoyska",
+  "duaMeaning": "Macnaha",
+  "settingsTitle": "Dejinta",
+  "settingsLanguage": "Luqadda",
+  "settingsAppearance": "Muuqaalka",
+  "settingsTheme": "Midabka",
+  "themeSystem": "Taleefanka",
+  "themeLight": "Iftiin",
+  "themeDark": "Mugdi",
+  "settingsTextSize": "Cabbirka qoraalka",
+  "textSizePreview": "Qoraalku sidan ayuu u muuqan doonaa.",
+  "settingsInformation": "Macluumaad",
+  "about": "Ku saabsan",
+  "aboutBody": "Hagidda Janaasada waa hage bilaash ah oo qoysaska iyo mutadawiciinta ku caawiya diyaarinta janaasada, tallaabo-tallaabo.",
+  "disclaimerTitle": "Ogeysiis",
+  "disclaimerBody": "App-kani waa hage guud. Xaaladaha gaarka ah, la tasho sheekh ama imaam aad ku kalsoon tahay.",
+  "privacyNote": "Xog lagama ururiyo. Uma baahnid internet ama is-diiwaangelin.",
+  "appVersion": "Nooca {version}",
+  "@appVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "categoryPreparationTitle": "Marka qofku dhinto",
+  "categoryPreparationSubtitle": "Waxa la sameeyo marka ugu horreysa",
+  "statusDraft": "Qabyo",
+  "statusPending": "Sugaya hubin",
+  "statusVerified": "La hubiyay · lama ansixin",
+  "statusApproved": "La ansixiyay",
+  "statusRejected": "La diiday",
+  "reviewBanner": "Nooca dib-u-eegista: nuxurkan culimo wali ma ansixin. Ha u qaadan xukun diini ah oo rasmi ah.",
+  "classFardKifayah": "Fard kifaayo",
+  "classWajib": "Waajib",
+  "classSunnah": "Sunno",
+  "classMustahabb": "Mustaxab",
+  "classMubah": "Bannaan",
+  "classMakruh": "Makruuh",
+  "classHaram": "Xaaraan",
+  "authQuran": "Qur'aan",
+  "authSahih": "Saxiix",
+  "authHasan": "Xasan",
+  "authDaif": "Daciif",
+  "authAthar": "Athar",
+  "originalText": "Qoraalka asalka ah",
+  "differencesTitle": "Kala duwanaanshaha culimada",
+  "schoolHanafi": "Xanafi",
+  "schoolMaliki": "Maaliki",
+  "schoolShafii": "Shaafici",
+  "schoolHanbali": "Xanbali",
+  "schoolMajority": "Inta badan culimada",
+  "schoolOther": "Aragti kale",
+  "duaContextVisitingGraves": "Booqashada qabuuraha",
+  "notCheckedOnline": "Lama hubin",
+  "contentVersion": "Nooca nuxurka {version}",
+  "@contentVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  }
+}
