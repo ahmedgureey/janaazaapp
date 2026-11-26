@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_svg/flutter_svg.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hagahajanazada/app.dart';
 import 'package:hagahajanazada/application/app_settings.dart';
@@ -179,6 +180,37 @@ void main() {
       final arabic = find.textContaining('إِنَّا لِلَّهِ');
       expect(arabic, findsOneWidget);
       expect(Directionality.of(tester.element(arabic)), TextDirection.rtl);
+    });
+
+    for (final lang in AppLanguage.values) {
+      testWidgets('illustration shows with caption and review tag (${lang.code})', (tester) async {
+        final s = await _settings(locale: lang.code, extra: {'lastGender': 'male'});
+        await _pump(tester, s, _sizes[0]);
+        final l = AppLocalizations.of(tester.element(find.byType(Scaffold).first));
+        await _tapScrolled(tester, l.categoryKafanTitle);
+        await tester.pumpAndSettle();
+        await tester.tap(find.text(l.start));
+        await tester.pumpAndSettle();
+        final step = s.content.stepsFor(GuidanceCategory.kafan, Gender.male).first;
+        final ill = s.content.illustrationFor(step)!;
+        expect(find.byType(SvgPicture), findsOneWidget);
+        expect(find.text(ill.caption.resolve(lang.code)), findsOneWidget);
+        expect(find.text(l.illustrationPending), findsOneWidget);
+        expect(tester.takeException(), isNull);
+      });
+    }
+
+    testWidgets('missing illustration asset falls back gracefully', (tester) async {
+      final s = await _settings(extra: {'lastGender': 'male'});
+      await _pump(tester, s, _sizes[1]);
+      await _tapScrolled(tester, 'Marka qofku dhinto');
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Bilow'));
+      await tester.pumpAndSettle();
+      // preparation.talqin has no illustration → category icon placeholder.
+      expect(find.byType(SvgPicture), findsNothing);
+      expect(find.byIcon(GuidanceCategory.preparation.icon), findsWidgets);
+      expect(tester.takeException(), isNull);
     });
 
     testWidgets('no gender sheet for the at-death section', (tester) async {

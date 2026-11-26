@@ -294,4 +294,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String contentVersion(String version) {
     return 'Nooca nuxurka $version';
   }
+
+  @override
+  String get illustrationPending => 'Sawir lama ansixin';
 }

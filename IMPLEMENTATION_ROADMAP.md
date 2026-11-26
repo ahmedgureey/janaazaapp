@@ -78,15 +78,33 @@ Goal: structured, sourced, trilingual content with a verification workflow, conn
 
 **Exit:** content is structured, sourced and connected; nothing unapproved reaches store users. ✅
 
-## Phase 4 — Scholar approval & illustrations
-Goal: approved content. **Scholar-led; I only import and structure what reviewers decide.**
+## Phase 4 — Educational illustrations ✅ (completed 2026-11-26, awaiting approval)
+Goal: a consistent, respectful visual system connected to the steps.
 
-1. Scholar review using `SCHOLAR_REVIEW_CHECKLIST.md` → `approved` status with reviewer and date.
-2. Somali translation review by a native speaker.
-3. Illustrations for each `illustration_id`: produce/collect, compress (WebP/SVG), add alt text.
-4. Proof-read Arabic tashkeel rendering on real Android & iOS devices; bundle an Arabic font.
+**Done**
+- [x] Visual audit: no image assets existed before; 36 placeholder IDs (`ILLUSTRATION_GUIDELINES.md` §1).
+- [x] 22 original symbolic SVG diagrams (~31 KB total, largest 3 KB) for ghusl, kafan, prayer and burial steps:
+  - the deceased is always a covered form;
+  - no faces and no text inside the images.
+- [x] Generator `tool/illustrations/generate.js` is the single source for the SVGs, `illustrations.json`, `ASSET_MANIFEST.json` and `ILLUSTRATION_PROMPTS.md`.
+- [x] `flutter_svg` added (the only new dependency). Illustration folders are registered in `pubspec.yaml`.
+- [x] `Illustration` model and `ContentRepository.illustrationFor()`. Store builds show an illustration only if both it and its step are approved.
+- [x] `IllustrationFrame`:
+  - 16:9, no stretching or cropping;
+  - localized caption and screen-reader description;
+  - "Illustration not approved" tag;
+  - graceful fallback when an asset is missing.
+- [x] Docs: `ILLUSTRATION_GUIDELINES.md`, `ILLUSTRATION_PROMPTS.md`, `ASSET_MANIFEST.json`, `VISUAL_REVIEW_CHECKLIST.md`.
+- [x] `flutter analyze`: no issues. `flutter test`: 52/52 pass (9 new illustration tests, 4 new widget tests).
 
-**Exit:** every category has 100 % approved content in all three languages.
+**Not done / carried forward**
+- [ ] **No illustration is approved.** Review it using `VISUAL_REVIEW_CHECKLIST.md`, and only after its step is approved.
+- [ ] 14 steps have no illustration (by design, informational); topics not yet in the content (drying, tying, tayammum, infants) are not drawn.
+- [ ] No raster art was generated. Production prompts are ready for a commissioned illustrator or image model.
+- [ ] Scholar approval of the content (`SCHOLAR_REVIEW_CHECKLIST.md`) and Somali translation review: still pending (owner-led).
+- [ ] Bundle an Arabic font and proof-read tashkeel on real Android/iOS devices.
+
+**Exit:** every illustrated step has a matching, captioned, accessible diagram; nothing unapproved reaches store users. ✅
 
 ## Phase 5 — Optional online content updates *(only if approved)*
 1. Choose a static host (no backend server, no database, no auth).

@@ -403,3 +403,41 @@ class ContentManifest {
   final String contentVersion;
   final String lastUpdated;
 }
+
+/// An educational illustration linked to one or more steps (Phase 4).
+/// Shares the verification workflow of the content: store builds only show
+/// `approved` illustrations.
+@immutable
+class Illustration {
+  const Illustration({
+    required this.id,
+    required this.file,
+    required this.stepIds,
+    required this.caption,
+    required this.alt,
+    required this.status,
+  });
+
+  factory Illustration.fromJson(Map<String, dynamic> j) => Illustration(
+        id: j['id'] as String,
+        file: j['file'] as String,
+        stepIds: [for (final s in j['step_ids'] as List) s as String],
+        caption: LocalizedText.fromJson(j['caption'] as Map<String, dynamic>),
+        alt: LocalizedText.fromJson(j['alt'] as Map<String, dynamic>),
+        status: VerificationStatus.parse(j['status'] as String),
+      );
+
+  final String id;
+
+  /// Asset path, e.g. `assets/illustrations/ghusl/common/ghusl_privacy.svg`.
+  final String file;
+  final List<String> stepIds;
+  final LocalizedText caption;
+
+  /// Screen-reader description.
+  final LocalizedText alt;
+  final VerificationStatus status;
+
+  bool get isSvg => file.toLowerCase().endsWith('.svg');
+  bool get isApproved => status == VerificationStatus.approved;
+}

@@ -137,9 +137,7 @@ class _StepPage extends StatelessWidget {
         children: [
           IllustrationFrame(
             fallbackIcon: step.category.icon,
-            assetPath: step.illustrationId == null
-                ? null
-                : 'assets/illustrations/${step.illustrationId}',
+            illustration: AppScope.of(context).content.illustrationFor(step),
           ),
           const SizedBox(height: AppSpacing.xl),
           ContentTags(status: step.status, classification: step.classification),

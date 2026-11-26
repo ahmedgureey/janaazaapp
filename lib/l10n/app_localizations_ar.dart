@@ -299,4 +299,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String contentVersion(String version) {
     return 'إصدار المحتوى $version';
   }
+
+  @override
+  String get illustrationPending => 'رسم غير معتمد';
 }

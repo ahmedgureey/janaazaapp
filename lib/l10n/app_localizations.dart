@@ -639,6 +639,12 @@ abstract class AppLocalizations {
   /// In so, this message translates to:
   /// **'Nooca nuxurka {version}'**
   String contentVersion(String version);
+
+  /// No description provided for @illustrationPending.
+  ///
+  /// In so, this message translates to:
+  /// **'Sawir lama ansixin'**
+  String get illustrationPending;
 }
 
 class _AppLocalizationsDelegate

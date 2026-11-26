@@ -1,0 +1,820 @@
+{
+  "schema_version": 1,
+  "generated": "2026-11-26",
+  "generator": "tool/illustrations/generate.js",
+  "style": {
+    "palette": {
+      "bg": "#F1F7F4",
+      "line": "#1E5A4C",
+      "mid": "#7FC4AE",
+      "soft": "#E3EFEA",
+      "cloth": "#FFFFFF",
+      "clothLine": "#9DB8AE",
+      "sand": "#B08D57",
+      "sandSoft": "#F3EBDD",
+      "water": "#6FA8BC",
+      "waterSoft": "#DCEBF0",
+      "earth": "#CDB792",
+      "earthDark": "#A88F68",
+      "muted": "#C9C5BC",
+      "dark": "#2B2B2B"
+    },
+    "canvas": "640x360",
+    "global_prompt": "clean minimal educational flat vector illustration, soft neutral mint background (#F1F7F4), deep green outlines (#1E5A4C), white cloth, muted sand accents (#B08D57), consistent perspective, no text, no shadows, generous whitespace, respectful Islamic funeral guidance",
+    "global_negative_prompt": "face, facial features, skin, nudity, exposed body, awrah, body contours under cloth, blood, injury, wound, gore, realistic photo, photorealistic, corpse, horror, dramatic lighting, heavy shadows, gradients, decoration, text, letters, watermark, logo, crosses, candles, flowers wreath, coffin lid, tombstone carving"
+  },
+  "illustrations": [
+    {
+      "id": "ghusl_privacy",
+      "file": "assets/illustrations/ghusl/common/ghusl_privacy.svg",
+      "step_ids": [
+        "ghusl.privacy"
+      ],
+      "caption": {
+        "so": "Meydka oo dhan waa la daboolaa; cawrada maro gaar ah ayaa lagu asturaa, meeshuna waa qarsoon tahay.",
+        "ar": "يُغطّى الميت كله وتُستر عورته بثوب، ويكون المكان مستورًا.",
+        "en": "The deceased stays fully covered, the private area under an extra cloth, in a screened place."
+      },
+      "alt": {
+        "so": "Sawir sare: miis maydhid ah oo meyd maro ku daboolan saaran yahay, maro kale oo dhexda saaran, laba darbi oo qarinaya.",
+        "ar": "منظر علوي: طاولة غسل عليها ميت مغطى بثوب، وثوب آخر على وسطه، وساتران على الجانبين.",
+        "en": "Top view: a washing table with a fully covered form, an extra cloth across the middle, and privacy screens on both sides."
+      },
+      "status": "draft",
+      "format": "svg",
+      "dimensions": "640x360 (16:9)",
+      "size_bytes": 1077,
+      "visual_description": "Top-down view of a raised washing table inside a screened area. The deceased is a smooth, fully sheeted form; a second sand-coloured cloth lies across the middle (navel-to-knee region). Two vertical privacy screens at left and right. No body contours.",
+      "prompt": "clean minimal educational flat vector illustration, soft neutral mint background (#F1F7F4), deep green outlines (#1E5A4C), white cloth, muted sand accents (#B08D57), consistent perspective, no text, no shadows, generous whitespace, respectful Islamic funeral guidance. Top-down view of a raised washing table inside a screened area. The deceased is a smooth, fully sheeted form; a second sand-coloured cloth lies across the middle (navel-to-knee region). Two vertical privacy screens at left and right. No body contours.",
+      "negative_prompt": "face, facial features, skin, nudity, exposed body, awrah, body contours under cloth, blood, injury, wound, gore, realistic photo, photorealistic, corpse, horror, dramatic lighting, heavy shadows, gradients, decoration, text, letters, watermark, logo, crosses, candles, flowers wreath, coffin lid, tombstone carving",
+      "raster_recommendation": {
+        "format": "webp",
+        "dimensions": "1600x900",
+        "max_kb": 120
+      },
+      "review": {
+        "status": "draft",
+        "reviewers": [],
+        "note": null
+      },
+      "license": "Original work created for this project (generated vector code). No third-party images.",
+      "created": "2026-11-26"
+    },
+    {
+      "id": "ghusl_start_right_wudu",
+      "file": "assets/illustrations/ghusl/common/ghusl_start_right_wudu.svg",
+      "step_ids": [
+        "ghusl.start_right_wudu"
+      ],
+      "caption": {
+        "so": "Ka bilow dhinaca midig iyo xubnaha weysada.",
+        "ar": "ابدأ بالميامن ومواضع الوضوء.",
+        "en": "Begin with the right side and the places of wudu."
+      },
+      "alt": {
+        "so": "Sawir sare: meyd daboolan oo dhinaciisa midig la muujiyay, tilmaamo yaryar oo xubnaha weysada ah, iyo fallaar muujinaysa bilowga.",
+        "ar": "منظر علوي: ميت مغطى مع إبراز جانبه الأيمن وعلامات صغيرة لمواضع الوضوء وسهم يبيّن البداية.",
+        "en": "Top view: a covered form with its right side highlighted, small markers at the places of wudu, and an arrow showing where to begin."
+      },
+      "status": "pending_verification",
+      "format": "svg",
+      "dimensions": "640x360 (16:9)",
+      "size_bytes": 1314,
+      "visual_description": "Top-down covered form, head to the left, lying on its back. The deceased's right half (towards the viewer's bottom edge) is tinted green. Small sand dots mark the face, hands and feet (places of wudu). One arrow points to the right side as the starting point.",
+      "prompt": "clean minimal educational flat vector illustration, soft neutral mint background (#F1F7F4), deep green outlines (#1E5A4C), white cloth, muted sand accents (#B08D57), consistent perspective, no text, no shadows, generous whitespace, respectful Islamic funeral guidance. Top-down covered form, head to the left, lying on its back. The deceased's right half (towards the viewer's bottom edge) is tinted green. Small sand dots mark the face, hands and feet (places of wudu). One arrow points to the right side as the starting point.",
+      "negative_prompt": "face, facial features, skin, nudity, exposed body, awrah, body contours under cloth, blood, injury, wound, gore, realistic photo, photorealistic, corpse, horror, dramatic lighting, heavy shadows, gradients, decoration, text, letters, watermark, logo, crosses, candles, flowers wreath, coffin lid, tombstone carving",
+      "raster_recommendation": {
+        "format": "webp",
+        "dimensions": "1600x900",
+        "max_kb": 120
+      },
+      "review": {
+        "status": "pending_verification",
+        "reviewers": [],
+        "note": "Check orientation: with the head at left and the deceased on the back, the deceased's right side is the lower half of the image."
+      },
+      "license": "Original work created for this project (generated vector code). No third-party images.",
+      "created": "2026-11-26"
+    },
+    {
+      "id": "ghusl_odd_washes",
+      "file": "assets/illustrations/ghusl/common/ghusl_odd_washes.svg",
+      "step_ids": [
+        "ghusl.odd_washes"
+      ],
+      "caption": {
+        "so": "Biyo, sidir iyo kaafuur. Maydh tiro kisi ah: saddex, shan ama in ka badan.",
+        "ar": "ماء وسدر وكافور، والغسل وترًا: ثلاثًا أو خمسًا أو أكثر.",
+        "en": "Water, sidr and camphor. Wash an odd number of times: three, five or more."
+      },
+      "alt": {
+        "so": "Weel biyo ah, baaquli caleen sidir ah, weel yar oo kaafuur ah, iyo laba saf oo dhibco ah: saddex iyo shan.",
+        "ar": "إبريق ماء ووعاء أوراق سدر وإناء صغير للكافور، وصفّان من النقاط: ثلاث وخمس.",
+        "en": "A water jug, a bowl of sidr leaves, a small jar of camphor, and two rows of dots: three and five."
+      },
+      "status": "pending_verification",
+      "format": "svg",
+      "dimensions": "640x360 (16:9)",
+      "size_bytes": 2156,
+      "visual_description": "Equipment still life on a soft background: a water jug (left), a shallow bowl of green sidr (lote) leaves (centre), a small white jar of camphor (right). Beneath: a row of three dots and a row of five dots to represent odd numbers of washes.",
+      "prompt": "clean minimal educational flat vector illustration, soft neutral mint background (#F1F7F4), deep green outlines (#1E5A4C), white cloth, muted sand accents (#B08D57), consistent perspective, no text, no shadows, generous whitespace, respectful Islamic funeral guidance. Equipment still life on a soft background: a water jug (left), a shallow bowl of green sidr (lote) leaves (centre), a small white jar of camphor (right). Beneath: a row of three dots and a row of five dots to represent odd numbers of washes.",
+      "negative_prompt": "face, facial features, skin, nudity, exposed body, awrah, body contours under cloth, blood, injury, wound, gore, realistic photo, photorealistic, corpse, horror, dramatic lighting, heavy shadows, gradients, decoration, text, letters, watermark, logo, crosses, candles, flowers wreath, coffin lid, tombstone carving",
+      "raster_recommendation": {
+        "format": "webp",
+        "dimensions": "1600x900",
+        "max_kb": 120
+      },
+      "review": {
+        "status": "pending_verification",
+        "reviewers": [],
+        "note": null
+      },
+      "license": "Original work created for this project (generated vector code). No third-party images.",
+      "created": "2026-11-26"
+    },
+    {
+      "id": "ghusl_female_hair",
+      "file": "assets/illustrations/ghusl/female/ghusl_female_hair.svg",
+      "step_ids": [
+        "ghusl.female_hair"
+      ],
+      "caption": {
+        "so": "Timaha haweeneyda saddex tidcood ayaa loo tidcaa, gadaasheedana la dhigaa.",
+        "ar": "يُضفر شعر المرأة ثلاثة قرون ويُلقى خلفها.",
+        "en": "A woman's hair is braided into three braids and placed behind her."
+      },
+      "alt": {
+        "so": "Calaamad madax oo aan weji lahayn iyo saddex tidcood oo gadaal u dhacaya.",
+        "ar": "رسم رمزي لرأس بلا ملامح وثلاث ضفائر خلفه.",
+        "en": "A symbolic head with no features and three braids falling behind it."
+      },
+      "status": "pending_verification",
+      "format": "svg",
+      "dimensions": "640x360 (16:9)",
+      "size_bytes": 2120,
+      "visual_description": "Back view of a symbolic head (plain circle, no features). Three braids of equal length fall downward behind it, drawn as chains of small sand-coloured ovals. Three dots below reinforce \"three braids\".",
+      "prompt": "clean minimal educational flat vector illustration, soft neutral mint background (#F1F7F4), deep green outlines (#1E5A4C), white cloth, muted sand accents (#B08D57), consistent perspective, no text, no shadows, generous whitespace, respectful Islamic funeral guidance. Back view of a symbolic head (plain circle, no features). Three braids of equal length fall downward behind it, drawn as chains of small sand-coloured ovals. Three dots below reinforce \"three braids\".",
+      "negative_prompt": "face, facial features, skin, nudity, exposed body, awrah, body contours under cloth, blood, injury, wound, gore, realistic photo, photorealistic, corpse, horror, dramatic lighting, heavy shadows, gradients, decoration, text, letters, watermark, logo, crosses, candles, flowers wreath, coffin lid, tombstone carving",
+      "raster_recommendation": {
+        "format": "webp",
+        "dimensions": "1600x900",
+        "max_kb": 120
+      },
+      "review": {
+        "status": "pending_verification",
+        "reviewers": [],
+        "note": null
+      },
+      "license": "Original work created for this project (generated vector code). No third-party images.",
+      "created": "2026-11-26"
+    },
+    {
+      "id": "kafan_minimum",
+      "file": "assets/illustrations/kafan/common/kafan_minimum.svg",
+      "step_ids": [
+        "kafan.minimum"
+      ],
+      "caption": {
+        "so": "Ugu yaraan: hal maro oo jidhka oo dhan qarisa.",
+        "ar": "أقل الكفن: ثوب واحد يستر جميع البدن.",
+        "en": "The minimum: one cloth covering the whole body."
+      },
+      "alt": {
+        "so": "Maro hal ah oo la fidiyay iyo meyd daboolan oo dushiisa saaran, kadib fallaar iyo meydka oo gebi ahaanba lagu duudduubay.",
+        "ar": "ثوب واحد مبسوط عليه ميت مغطى، ثم سهم، ثم الميت ملفوف بالكامل.",
+        "en": "One spread cloth with a covered form on it, an arrow, then the form fully wrapped."
+      },
+      "status": "pending_verification",
+      "format": "svg",
+      "dimensions": "640x360 (16:9)",
+      "size_bytes": 1296,
+      "visual_description": "Two panels: (1) a single large white sheet spread flat with a covered form lying on it; (2) after an arrow, the same form completely wrapped in the one sheet. No ties, no body shape.",
+      "prompt": "clean minimal educational flat vector illustration, soft neutral mint background (#F1F7F4), deep green outlines (#1E5A4C), white cloth, muted sand accents (#B08D57), consistent perspective, no text, no shadows, generous whitespace, respectful Islamic funeral guidance. Two panels: (1) a single large white sheet spread flat with a covered form lying on it; (2) after an arrow, the same form completely wrapped in the one sheet. No ties, no body shape.",
+      "negative_prompt": "face, facial features, skin, nudity, exposed body, awrah, body contours under cloth, blood, injury, wound, gore, realistic photo, photorealistic, corpse, horror, dramatic lighting, heavy shadows, gradients, decoration, text, letters, watermark, logo, crosses, candles, flowers wreath, coffin lid, tombstone carving",
+      "raster_recommendation": {
+        "format": "webp",
+        "dimensions": "1600x900",
+        "max_kb": 120
+      },
+      "review": {
+        "status": "pending_verification",
+        "reviewers": [],
+        "note": null
+      },
+      "license": "Original work created for this project (generated vector code). No third-party images.",
+      "created": "2026-11-26"
+    },
+    {
+      "id": "kafan_white",
+      "file": "assets/illustrations/kafan/common/kafan_white.svg",
+      "step_ids": [
+        "kafan.white"
+      ],
+      "caption": {
+        "so": "Kafanka waxaa la jecel yahay inuu noqdo maro cad oo nadiif ah.",
+        "ar": "يُستحب أن يكون الكفن أبيض نظيفًا.",
+        "en": "A white, clean cloth is recommended."
+      },
+      "alt": {
+        "so": "Marooyin cad oo laablaaban oo is dul saaran.",
+        "ar": "أثواب بيضاء مطوية بعضها فوق بعض.",
+        "en": "A stack of folded white cloths."
+      },
+      "status": "pending_verification",
+      "format": "svg",
+      "dimensions": "640x360 (16:9)",
+      "size_bytes": 716,
+      "visual_description": "A neat stack of three folded white cloths on a soft green background; clean outlines only.",
+      "prompt": "clean minimal educational flat vector illustration, soft neutral mint background (#F1F7F4), deep green outlines (#1E5A4C), white cloth, muted sand accents (#B08D57), consistent perspective, no text, no shadows, generous whitespace, respectful Islamic funeral guidance. A neat stack of three folded white cloths on a soft green background; clean outlines only.",
+      "negative_prompt": "face, facial features, skin, nudity, exposed body, awrah, body contours under cloth, blood, injury, wound, gore, realistic photo, photorealistic, corpse, horror, dramatic lighting, heavy shadows, gradients, decoration, text, letters, watermark, logo, crosses, candles, flowers wreath, coffin lid, tombstone carving",
+      "raster_recommendation": {
+        "format": "webp",
+        "dimensions": "1600x900",
+        "max_kb": 120
+      },
+      "review": {
+        "status": "pending_verification",
+        "reviewers": [],
+        "note": null
+      },
+      "license": "Original work created for this project (generated vector code). No third-party images.",
+      "created": "2026-11-26"
+    },
+    {
+      "id": "kafan_male",
+      "file": "assets/illustrations/kafan/male/kafan_male.svg",
+      "step_ids": [
+        "kafan.male"
+      ],
+      "caption": {
+        "so": "Ninka waxaa lagu duudduubaa saddex maro oo cad.",
+        "ar": "يُلفّ الرجل في ثلاث لفائف بيض.",
+        "en": "A man is wrapped in three white sheets."
+      },
+      "alt": {
+        "so": "Saddex maro oo is dul fidsan iyo meyd daboolan oo dushooda saaran, saddex dhibcood, kadib meydka oo la duudduubay.",
+        "ar": "ثلاث لفائف مبسوطة بعضها فوق بعض عليها ميت مغطى، وثلاث نقاط، ثم الميت ملفوفًا.",
+        "en": "Three sheets spread one over another with a covered form on top, three dots, then the wrapped form."
+      },
+      "status": "pending_verification",
+      "format": "svg",
+      "dimensions": "640x360 (16:9)",
+      "size_bytes": 1736,
+      "visual_description": "Three white sheets layered with slight offsets (showing three edges), a covered form lying on top; three dots underneath. Arrow to the right, then the form fully wrapped. No shirt, no turban.",
+      "prompt": "clean minimal educational flat vector illustration, soft neutral mint background (#F1F7F4), deep green outlines (#1E5A4C), white cloth, muted sand accents (#B08D57), consistent perspective, no text, no shadows, generous whitespace, respectful Islamic funeral guidance. Three white sheets layered with slight offsets (showing three edges), a covered form lying on top; three dots underneath. Arrow to the right, then the form fully wrapped. No shirt, no turban.",
+      "negative_prompt": "face, facial features, skin, nudity, exposed body, awrah, body contours under cloth, blood, injury, wound, gore, realistic photo, photorealistic, corpse, horror, dramatic lighting, heavy shadows, gradients, decoration, text, letters, watermark, logo, crosses, candles, flowers wreath, coffin lid, tombstone carving",
+      "raster_recommendation": {
+        "format": "webp",
+        "dimensions": "1600x900",
+        "max_kb": 120
+      },
+      "review": {
+        "status": "pending_verification",
+        "reviewers": [],
+        "note": null
+      },
+      "license": "Original work created for this project (generated vector code). No third-party images.",
+      "created": "2026-11-26"
+    },
+    {
+      "id": "kafan_female",
+      "file": "assets/illustrations/kafan/female/kafan_female.svg",
+      "step_ids": [
+        "kafan.female"
+      ],
+      "caption": {
+        "so": "Shan maro: maro hoose, qamiis, khimaar iyo laba maro oo lagu duudduubo (xadiisku waa daciif).",
+        "ar": "خمسة أثواب: إزار وقميص وخمار ولفافتان (الحديث ضعيف).",
+        "en": "Five pieces: lower wrap, shirt, head covering and two wrapping sheets (the hadith is weak)."
+      },
+      "alt": {
+        "so": "Shan maro oo kala dhigan: maro hoose, qamiis, khimaar iyo laba maro waaweyn, iyo shan dhibcood.",
+        "ar": "خمس قطع مصفوفة: إزار وقميص وخمار ولفافتان كبيرتان، وخمس نقاط.",
+        "en": "Five pieces laid out separately: a lower wrap, a shirt, a head covering and two large sheets, with five dots."
+      },
+      "status": "draft",
+      "format": "svg",
+      "dimensions": "640x360 (16:9)",
+      "size_bytes": 1296,
+      "visual_description": "Flat lay of five separate white pieces: two large rectangular wrapping sheets (left), a simple long shirt (qamis, top right), a head covering (khimar, rounded shape) and a lower wrap (izar, small rectangle). Five dots beneath.",
+      "prompt": "clean minimal educational flat vector illustration, soft neutral mint background (#F1F7F4), deep green outlines (#1E5A4C), white cloth, muted sand accents (#B08D57), consistent perspective, no text, no shadows, generous whitespace, respectful Islamic funeral guidance. Flat lay of five separate white pieces: two large rectangular wrapping sheets (left), a simple long shirt (qamis, top right), a head covering (khimar, rounded shape) and a lower wrap (izar, small rectangle). Five dots beneath.",
+      "negative_prompt": "face, facial features, skin, nudity, exposed body, awrah, body contours under cloth, blood, injury, wound, gore, realistic photo, photorealistic, corpse, horror, dramatic lighting, heavy shadows, gradients, decoration, text, letters, watermark, logo, crosses, candles, flowers wreath, coffin lid, tombstone carving",
+      "raster_recommendation": {
+        "format": "webp",
+        "dimensions": "1600x900",
+        "max_kb": 120
+      },
+      "review": {
+        "status": "draft",
+        "reviewers": [],
+        "note": "Underlying step is DRAFT (Abu Dawud 3157 is da'if). Do not approve the illustration before the step."
+      },
+      "license": "Original work created for this project (generated vector code). No third-party images.",
+      "created": "2026-11-26"
+    },
+    {
+      "id": "kafan_perfume",
+      "file": "assets/illustrations/kafan/common/kafan_perfume.svg",
+      "step_ids": [
+        "kafan.perfume"
+      ],
+      "caption": {
+        "so": "Kaafuur iyo barfuun ayaa la mariyaa, marka laga reebo qofka ihraamka ku dhintay.",
+        "ar": "يُطيَّب الميت بالكافور والطيب، إلا المحرم.",
+        "en": "Camphor and perfume are applied, except for a person who died in ihram."
+      },
+      "alt": {
+        "so": "Weel kaafuur ah iyo dhalo barfuun oo dhibic u daadinaysa maro cad.",
+        "ar": "إناء كافور وقارورة طيب تقطر على ثوب أبيض.",
+        "en": "A camphor jar and a perfume bottle dripping onto a white cloth."
+      },
+      "status": "pending_verification",
+      "format": "svg",
+      "dimensions": "640x360 (16:9)",
+      "size_bytes": 833,
+      "visual_description": "A small white camphor jar and a sand-coloured perfume bottle; a single drop falls onto a folded white cloth below.",
+      "prompt": "clean minimal educational flat vector illustration, soft neutral mint background (#F1F7F4), deep green outlines (#1E5A4C), white cloth, muted sand accents (#B08D57), consistent perspective, no text, no shadows, generous whitespace, respectful Islamic funeral guidance. A small white camphor jar and a sand-coloured perfume bottle; a single drop falls onto a folded white cloth below.",
+      "negative_prompt": "face, facial features, skin, nudity, exposed body, awrah, body contours under cloth, blood, injury, wound, gore, realistic photo, photorealistic, corpse, horror, dramatic lighting, heavy shadows, gradients, decoration, text, letters, watermark, logo, crosses, candles, flowers wreath, coffin lid, tombstone carving",
+      "raster_recommendation": {
+        "format": "webp",
+        "dimensions": "1600x900",
+        "max_kb": 120
+      },
+      "review": {
+        "status": "pending_verification",
+        "reviewers": [],
+        "note": null
+      },
+      "license": "Original work created for this project (generated vector code). No third-party images.",
+      "created": "2026-11-26"
+    },
+    {
+      "id": "janazah_position_male",
+      "file": "assets/illustrations/prayer/janazah_position_male.svg",
+      "step_ids": [
+        "janazah.position.male"
+      ],
+      "caption": {
+        "so": "Imaamku wuxuu ka istaagaa madaxa ninka; jamaacadu waxay ka dambeeyaan iyagoo qibladda u jeeda.",
+        "ar": "يقف الإمام عند رأس الرجل، والمصلّون خلفه مستقبلين القبلة.",
+        "en": "The imam stands level with the man's head; the congregation stands behind, facing the qiblah."
+      },
+      "alt": {
+        "so": "Sawir sare: qibladda xagga sare, meyd daboolan oo hor yaal, imaamka oo la siman madaxa, iyo laba saf oo jamaaco ah gadaashiisa.",
+        "ar": "منظر علوي: القبلة في الأعلى، والميت المغطى أمام الإمام، والإمام بمحاذاة الرأس، وصفّان خلفه.",
+        "en": "Top view: qiblah at the top, the covered deceased in front, the imam level with the head, and two rows behind him."
+      },
+      "status": "pending_verification",
+      "format": "svg",
+      "dimensions": "640x360 (16:9)",
+      "size_bytes": 3014,
+      "visual_description": "Top-down plan. Qiblah marker (Kaaba glyph) at the top centre with an arrow. Below it, the bier with a covered form lying horizontally, head at the left. The imam (dark dot) stands directly behind the bier aligned with the head end (dashed guide line). Two rows of congregation dots behind the imam.",
+      "prompt": "clean minimal educational flat vector illustration, soft neutral mint background (#F1F7F4), deep green outlines (#1E5A4C), white cloth, muted sand accents (#B08D57), consistent perspective, no text, no shadows, generous whitespace, respectful Islamic funeral guidance. Top-down plan. Qiblah marker (Kaaba glyph) at the top centre with an arrow. Below it, the bier with a covered form lying horizontally, head at the left. The imam (dark dot) stands directly behind the bier aligned with the head end (dashed guide line). Two rows of congregation dots behind the imam.",
+      "negative_prompt": "face, facial features, skin, nudity, exposed body, awrah, body contours under cloth, blood, injury, wound, gore, realistic photo, photorealistic, corpse, horror, dramatic lighting, heavy shadows, gradients, decoration, text, letters, watermark, logo, crosses, candles, flowers wreath, coffin lid, tombstone carving",
+      "raster_recommendation": {
+        "format": "webp",
+        "dimensions": "1600x900",
+        "max_kb": 120
+      },
+      "review": {
+        "status": "pending_verification",
+        "reviewers": [],
+        "note": null
+      },
+      "license": "Original work created for this project (generated vector code). No third-party images.",
+      "created": "2026-11-26"
+    },
+    {
+      "id": "janazah_position_female",
+      "file": "assets/illustrations/prayer/janazah_position_female.svg",
+      "step_ids": [
+        "janazah.position.female"
+      ],
+      "caption": {
+        "so": "Imaamku wuxuu ka istaagaa dhexda haweeneyda; jamaacadu waxay ka dambeeyaan iyagoo qibladda u jeeda.",
+        "ar": "يقف الإمام عند وسط المرأة، والمصلّون خلفه مستقبلين القبلة.",
+        "en": "The imam stands level with the woman's middle; the congregation stands behind, facing the qiblah."
+      },
+      "alt": {
+        "so": "Sawir sare: qibladda xagga sare, meyd daboolan oo hor yaal, imaamka oo la siman dhexda, iyo laba saf oo jamaaco ah.",
+        "ar": "منظر علوي: القبلة في الأعلى، والميت المغطى أمام الإمام، والإمام بمحاذاة الوسط، وصفّان خلفه.",
+        "en": "Top view: qiblah at the top, the covered deceased in front, the imam level with the middle, and two rows behind him."
+      },
+      "status": "pending_verification",
+      "format": "svg",
+      "dimensions": "640x360 (16:9)",
+      "size_bytes": 3014,
+      "visual_description": "Same plan as the male version, but the imam is aligned with the middle of the covered form.",
+      "prompt": "clean minimal educational flat vector illustration, soft neutral mint background (#F1F7F4), deep green outlines (#1E5A4C), white cloth, muted sand accents (#B08D57), consistent perspective, no text, no shadows, generous whitespace, respectful Islamic funeral guidance. Same plan as the male version, but the imam is aligned with the middle of the covered form.",
+      "negative_prompt": "face, facial features, skin, nudity, exposed body, awrah, body contours under cloth, blood, injury, wound, gore, realistic photo, photorealistic, corpse, horror, dramatic lighting, heavy shadows, gradients, decoration, text, letters, watermark, logo, crosses, candles, flowers wreath, coffin lid, tombstone carving",
+      "raster_recommendation": {
+        "format": "webp",
+        "dimensions": "1600x900",
+        "max_kb": 120
+      },
+      "review": {
+        "status": "pending_verification",
+        "reviewers": [],
+        "note": "Shows the majority/hadith position. The schools differ (Hanafi: chest for both; Maliki: shoulders for a woman) — the step lists these differences."
+      },
+      "license": "Original work created for this project (generated vector code). No third-party images.",
+      "created": "2026-11-26"
+    },
+    {
+      "id": "janazah_takbir1",
+      "file": "assets/illustrations/prayer/janazah_takbir1.svg",
+      "step_ids": [
+        "janazah.takbir1"
+      ],
+      "caption": {
+        "so": "Takbiirta 1aad: Faatixada.",
+        "ar": "التكبيرة الأولى: الفاتحة.",
+        "en": "1st takbir: al-Fatihah."
+      },
+      "alt": {
+        "so": "Qof taagan iyo afar goobood; goobada 1aad ayaa la muujiyay.",
+        "ar": "شخص قائم وأربع دوائر، والدائرة رقم 1 مُبرزة.",
+        "en": "A standing figure and four circles; circle 1 is highlighted."
+      },
+      "status": "pending_verification",
+      "format": "svg",
+      "dimensions": "640x360 (16:9)",
+      "size_bytes": 1080,
+      "visual_description": "A simple standing figure (no face) at left; to the right, four circles in a row representing the four takbirs. Circle 1 is large and filled, earlier ones lightly filled, later ones outlined. No rukuʿ or sujud shown.",
+      "prompt": "clean minimal educational flat vector illustration, soft neutral mint background (#F1F7F4), deep green outlines (#1E5A4C), white cloth, muted sand accents (#B08D57), consistent perspective, no text, no shadows, generous whitespace, respectful Islamic funeral guidance. A simple standing figure (no face) at left; to the right, four circles in a row representing the four takbirs. Circle 1 is large and filled, earlier ones lightly filled, later ones outlined. No rukuʿ or sujud shown.",
+      "negative_prompt": "face, facial features, skin, nudity, exposed body, awrah, body contours under cloth, blood, injury, wound, gore, realistic photo, photorealistic, corpse, horror, dramatic lighting, heavy shadows, gradients, decoration, text, letters, watermark, logo, crosses, candles, flowers wreath, coffin lid, tombstone carving",
+      "raster_recommendation": {
+        "format": "webp",
+        "dimensions": "1600x900",
+        "max_kb": 120
+      },
+      "review": {
+        "status": "pending_verification",
+        "reviewers": [],
+        "note": null
+      },
+      "license": "Original work created for this project (generated vector code). No third-party images.",
+      "created": "2026-11-26"
+    },
+    {
+      "id": "janazah_takbir2",
+      "file": "assets/illustrations/prayer/janazah_takbir2.svg",
+      "step_ids": [
+        "janazah.takbir2"
+      ],
+      "caption": {
+        "so": "Takbiirta 2aad: salawaadka Nebiga (scw).",
+        "ar": "التكبيرة الثانية: الصلاة على النبي ﷺ.",
+        "en": "2nd takbir: blessings on the Prophet ﷺ."
+      },
+      "alt": {
+        "so": "Qof taagan iyo afar goobood; goobada 2aad ayaa la muujiyay.",
+        "ar": "شخص قائم وأربع دوائر، والدائرة رقم 2 مُبرزة.",
+        "en": "A standing figure and four circles; circle 2 is highlighted."
+      },
+      "status": "draft",
+      "format": "svg",
+      "dimensions": "640x360 (16:9)",
+      "size_bytes": 1083,
+      "visual_description": "A simple standing figure (no face) at left; to the right, four circles in a row representing the four takbirs. Circle 2 is large and filled, earlier ones lightly filled, later ones outlined. No rukuʿ or sujud shown.",
+      "prompt": "clean minimal educational flat vector illustration, soft neutral mint background (#F1F7F4), deep green outlines (#1E5A4C), white cloth, muted sand accents (#B08D57), consistent perspective, no text, no shadows, generous whitespace, respectful Islamic funeral guidance. A simple standing figure (no face) at left; to the right, four circles in a row representing the four takbirs. Circle 2 is large and filled, earlier ones lightly filled, later ones outlined. No rukuʿ or sujud shown.",
+      "negative_prompt": "face, facial features, skin, nudity, exposed body, awrah, body contours under cloth, blood, injury, wound, gore, realistic photo, photorealistic, corpse, horror, dramatic lighting, heavy shadows, gradients, decoration, text, letters, watermark, logo, crosses, candles, flowers wreath, coffin lid, tombstone carving",
+      "raster_recommendation": {
+        "format": "webp",
+        "dimensions": "1600x900",
+        "max_kb": 120
+      },
+      "review": {
+        "status": "draft",
+        "reviewers": [],
+        "note": "Underlying step is DRAFT (placement after this takbir lacks a checked source)."
+      },
+      "license": "Original work created for this project (generated vector code). No third-party images.",
+      "created": "2026-11-26"
+    },
+    {
+      "id": "janazah_takbir3",
+      "file": "assets/illustrations/prayer/janazah_takbir3.svg",
+      "step_ids": [
+        "janazah.takbir3"
+      ],
+      "caption": {
+        "so": "Takbiirta 3aad: ducada meydka.",
+        "ar": "التكبيرة الثالثة: الدعاء للميت.",
+        "en": "3rd takbir: supplication for the deceased."
+      },
+      "alt": {
+        "so": "Qof taagan iyo afar goobood; goobada 3aad ayaa la muujiyay.",
+        "ar": "شخص قائم وأربع دوائر، والدائرة رقم 3 مُبرزة.",
+        "en": "A standing figure and four circles; circle 3 is highlighted."
+      },
+      "status": "draft",
+      "format": "svg",
+      "dimensions": "640x360 (16:9)",
+      "size_bytes": 1086,
+      "visual_description": "A simple standing figure (no face) at left; to the right, four circles in a row representing the four takbirs. Circle 3 is large and filled, earlier ones lightly filled, later ones outlined. No rukuʿ or sujud shown.",
+      "prompt": "clean minimal educational flat vector illustration, soft neutral mint background (#F1F7F4), deep green outlines (#1E5A4C), white cloth, muted sand accents (#B08D57), consistent perspective, no text, no shadows, generous whitespace, respectful Islamic funeral guidance. A simple standing figure (no face) at left; to the right, four circles in a row representing the four takbirs. Circle 3 is large and filled, earlier ones lightly filled, later ones outlined. No rukuʿ or sujud shown.",
+      "negative_prompt": "face, facial features, skin, nudity, exposed body, awrah, body contours under cloth, blood, injury, wound, gore, realistic photo, photorealistic, corpse, horror, dramatic lighting, heavy shadows, gradients, decoration, text, letters, watermark, logo, crosses, candles, flowers wreath, coffin lid, tombstone carving",
+      "raster_recommendation": {
+        "format": "webp",
+        "dimensions": "1600x900",
+        "max_kb": 120
+      },
+      "review": {
+        "status": "draft",
+        "reviewers": [],
+        "note": "Underlying step is DRAFT (placement after this takbir lacks a checked source)."
+      },
+      "license": "Original work created for this project (generated vector code). No third-party images.",
+      "created": "2026-11-26"
+    },
+    {
+      "id": "janazah_takbir4",
+      "file": "assets/illustrations/prayer/janazah_takbir4.svg",
+      "step_ids": [
+        "janazah.takbir4"
+      ],
+      "caption": {
+        "so": "Takbiirta 4aad kadibna salaanta.",
+        "ar": "التكبيرة الرابعة ثم التسليم.",
+        "en": "4th takbir, then the taslim."
+      },
+      "alt": {
+        "so": "Qof taagan iyo afar goobood; goobada 4aad ayaa la muujiyay.",
+        "ar": "شخص قائم وأربع دوائر، والدائرة رقم 4 مُبرزة.",
+        "en": "A standing figure and four circles; circle 4 is highlighted."
+      },
+      "status": "pending_verification",
+      "format": "svg",
+      "dimensions": "640x360 (16:9)",
+      "size_bytes": 1089,
+      "visual_description": "A simple standing figure (no face) at left; to the right, four circles in a row representing the four takbirs. Circle 4 is large and filled, earlier ones lightly filled, later ones outlined. No rukuʿ or sujud shown.",
+      "prompt": "clean minimal educational flat vector illustration, soft neutral mint background (#F1F7F4), deep green outlines (#1E5A4C), white cloth, muted sand accents (#B08D57), consistent perspective, no text, no shadows, generous whitespace, respectful Islamic funeral guidance. A simple standing figure (no face) at left; to the right, four circles in a row representing the four takbirs. Circle 4 is large and filled, earlier ones lightly filled, later ones outlined. No rukuʿ or sujud shown.",
+      "negative_prompt": "face, facial features, skin, nudity, exposed body, awrah, body contours under cloth, blood, injury, wound, gore, realistic photo, photorealistic, corpse, horror, dramatic lighting, heavy shadows, gradients, decoration, text, letters, watermark, logo, crosses, candles, flowers wreath, coffin lid, tombstone carving",
+      "raster_recommendation": {
+        "format": "webp",
+        "dimensions": "1600x900",
+        "max_kb": 120
+      },
+      "review": {
+        "status": "pending_verification",
+        "reviewers": [],
+        "note": null
+      },
+      "license": "Original work created for this project (generated vector code). No third-party images.",
+      "created": "2026-11-26"
+    },
+    {
+      "id": "burial_follow",
+      "file": "assets/illustrations/burial/burial_follow.svg",
+      "step_ids": [
+        "burial.follow"
+      ],
+      "caption": {
+        "so": "Janaasada waa la qaadaa, waana la raacaa ilaa la aaso.",
+        "ar": "تُحمل الجنازة وتُتبع حتى تُدفن.",
+        "en": "The bier is carried and followed until the burial."
+      },
+      "alt": {
+        "so": "Afar qof oo qaadaya naxash ay saaran tahay meyd daboolan, iyo fallaar hore u socota.",
+        "ar": "أربعة أشخاص يحملون نعشًا عليه ميت مغطى، وسهم إلى الأمام.",
+        "en": "Four figures carrying a bier with a covered form, and an arrow pointing forward."
+      },
+      "status": "pending_verification",
+      "format": "svg",
+      "dimensions": "640x360 (16:9)",
+      "size_bytes": 1356,
+      "visual_description": "Side view: four abstract figures (no faces) carry a bier on their shoulders; on the bier lies a covered form. A ground line beneath and an arrow showing forward movement.",
+      "prompt": "clean minimal educational flat vector illustration, soft neutral mint background (#F1F7F4), deep green outlines (#1E5A4C), white cloth, muted sand accents (#B08D57), consistent perspective, no text, no shadows, generous whitespace, respectful Islamic funeral guidance. Side view: four abstract figures (no faces) carry a bier on their shoulders; on the bier lies a covered form. A ground line beneath and an arrow showing forward movement.",
+      "negative_prompt": "face, facial features, skin, nudity, exposed body, awrah, body contours under cloth, blood, injury, wound, gore, realistic photo, photorealistic, corpse, horror, dramatic lighting, heavy shadows, gradients, decoration, text, letters, watermark, logo, crosses, candles, flowers wreath, coffin lid, tombstone carving",
+      "raster_recommendation": {
+        "format": "webp",
+        "dimensions": "1600x900",
+        "max_kb": 120
+      },
+      "review": {
+        "status": "pending_verification",
+        "reviewers": [],
+        "note": null
+      },
+      "license": "Original work created for this project (generated vector code). No third-party images.",
+      "created": "2026-11-26"
+    },
+    {
+      "id": "burial_grave",
+      "file": "assets/illustrations/burial/burial_grave.svg",
+      "step_ids": [
+        "burial.grave"
+      ],
+      "caption": {
+        "so": "Lalaxda (god dhinaca qibladda) ayaa ka fiican shaqqa (god dhexda) haddii carradu oggolaato.",
+        "ar": "اللحد أفضل من الشق إذا كانت الأرض صلبة.",
+        "en": "A lahd (niche on the qiblah side) is better than a shaqq (central trench) where the soil allows."
+      },
+      "alt": {
+        "so": "Laba qaybood oo qabri ah: bidix lalax leh god dhinaca qibladda, midig shaqq dhexda ah.",
+        "ar": "مقطعان لقبرين: اليسار لحد بتجويف جهة القبلة، واليمين شق في الوسط.",
+        "en": "Two grave cross-sections: left a lahd with a niche on the qiblah side, right a central shaqq trench."
+      },
+      "status": "pending_verification",
+      "format": "svg",
+      "dimensions": "640x360 (16:9)",
+      "size_bytes": 1250,
+      "visual_description": "Cross-section of earth with two graves. Left (highlighted, green outlines): a deep pit with a side niche (lahd) cut into the qiblah wall; a Kaaba glyph and arrow at top-left show the qiblah side. Right (muted grey): a pit with a narrow central trench (shaqq).",
+      "prompt": "clean minimal educational flat vector illustration, soft neutral mint background (#F1F7F4), deep green outlines (#1E5A4C), white cloth, muted sand accents (#B08D57), consistent perspective, no text, no shadows, generous whitespace, respectful Islamic funeral guidance. Cross-section of earth with two graves. Left (highlighted, green outlines): a deep pit with a side niche (lahd) cut into the qiblah wall; a Kaaba glyph and arrow at top-left show the qiblah side. Right (muted grey): a pit with a narrow central trench (shaqq).",
+      "negative_prompt": "face, facial features, skin, nudity, exposed body, awrah, body contours under cloth, blood, injury, wound, gore, realistic photo, photorealistic, corpse, horror, dramatic lighting, heavy shadows, gradients, decoration, text, letters, watermark, logo, crosses, candles, flowers wreath, coffin lid, tombstone carving",
+      "raster_recommendation": {
+        "format": "webp",
+        "dimensions": "1600x900",
+        "max_kb": 120
+      },
+      "review": {
+        "status": "pending_verification",
+        "reviewers": [],
+        "note": null
+      },
+      "license": "Original work created for this project (generated vector code). No third-party images.",
+      "created": "2026-11-26"
+    },
+    {
+      "id": "burial_lowering_male",
+      "file": "assets/illustrations/burial/burial_lowering_male.svg",
+      "step_ids": [
+        "burial.lowering.male"
+      ],
+      "caption": {
+        "so": "Meydka waxaa qabriga la geliyaa dhinaca lugaha.",
+        "ar": "يُدخل الميت القبر من جهة رجليه.",
+        "en": "The deceased is brought into the grave from the foot end."
+      },
+      "alt": {
+        "so": "Qaybta qabriga: meyd daboolan oo la dejinayo, fallaar ka imanaysa dhinaca lugaha.",
+        "ar": "مقطع قبر: ميت مغطى يُنزَل، وسهم من جهة الرجلين.",
+        "en": "Grave cross-section: a covered form being lowered, with an arrow coming from the foot end."
+      },
+      "status": "pending_verification",
+      "format": "svg",
+      "dimensions": "640x360 (16:9)",
+      "size_bytes": 981,
+      "visual_description": "Cross-section of an open grave. A covered form (head end at left, marked by a faint dashed circle) is being lowered; an arrow enters from the upper right (foot end).",
+      "prompt": "clean minimal educational flat vector illustration, soft neutral mint background (#F1F7F4), deep green outlines (#1E5A4C), white cloth, muted sand accents (#B08D57), consistent perspective, no text, no shadows, generous whitespace, respectful Islamic funeral guidance. Cross-section of an open grave. A covered form (head end at left, marked by a faint dashed circle) is being lowered; an arrow enters from the upper right (foot end).",
+      "negative_prompt": "face, facial features, skin, nudity, exposed body, awrah, body contours under cloth, blood, injury, wound, gore, realistic photo, photorealistic, corpse, horror, dramatic lighting, heavy shadows, gradients, decoration, text, letters, watermark, logo, crosses, candles, flowers wreath, coffin lid, tombstone carving",
+      "raster_recommendation": {
+        "format": "webp",
+        "dimensions": "1600x900",
+        "max_kb": 120
+      },
+      "review": {
+        "status": "pending_verification",
+        "reviewers": [],
+        "note": null
+      },
+      "license": "Original work created for this project (generated vector code). No third-party images.",
+      "created": "2026-11-26"
+    },
+    {
+      "id": "burial_lowering_female",
+      "file": "assets/illustrations/burial/burial_lowering_female.svg",
+      "step_ids": [
+        "burial.lowering.female"
+      ],
+      "caption": {
+        "so": "Marka haweeneyda la dejinayo, qabriga maro ayaa lagu daboolaa.",
+        "ar": "يُستر القبر بثوب عند إدخال المرأة.",
+        "en": "The grave is screened with a cloth while a woman is lowered."
+      },
+      "alt": {
+        "so": "Qaybta qabriga: meyd daboolan oo la dejinayo, maro dusha ka fidsan oo laba qof hayaan.",
+        "ar": "مقطع قبر: ميت مغطى يُنزَل، وثوب مبسوط فوقه يمسكه شخصان.",
+        "en": "Grave cross-section: a covered form being lowered, a cloth held above the grave by two figures."
+      },
+      "status": "pending_verification",
+      "format": "svg",
+      "dimensions": "640x360 (16:9)",
+      "size_bytes": 1419,
+      "visual_description": "Same as the male lowering diagram, plus a white cloth stretched horizontally above the grave, held at each end by an abstract figure, screening the grave.",
+      "prompt": "clean minimal educational flat vector illustration, soft neutral mint background (#F1F7F4), deep green outlines (#1E5A4C), white cloth, muted sand accents (#B08D57), consistent perspective, no text, no shadows, generous whitespace, respectful Islamic funeral guidance. Same as the male lowering diagram, plus a white cloth stretched horizontally above the grave, held at each end by an abstract figure, screening the grave.",
+      "negative_prompt": "face, facial features, skin, nudity, exposed body, awrah, body contours under cloth, blood, injury, wound, gore, realistic photo, photorealistic, corpse, horror, dramatic lighting, heavy shadows, gradients, decoration, text, letters, watermark, logo, crosses, candles, flowers wreath, coffin lid, tombstone carving",
+      "raster_recommendation": {
+        "format": "webp",
+        "dimensions": "1600x900",
+        "max_kb": 120
+      },
+      "review": {
+        "status": "pending_verification",
+        "reviewers": [],
+        "note": null
+      },
+      "license": "Original work created for this project (generated vector code). No third-party images.",
+      "created": "2026-11-26"
+    },
+    {
+      "id": "burial_placing",
+      "file": "assets/illustrations/burial/burial_placing.svg",
+      "step_ids": [
+        "burial.placing"
+      ],
+      "caption": {
+        "so": "Meydka waxaa lagu dhigaa dhinaciisa midig isagoo qibladda u jeeda, lalaxdana leben ayaa lagu xiraa.",
+        "ar": "يوضع الميت على جنبه الأيمن مستقبل القبلة، ثم يُنصب اللبن على اللحد.",
+        "en": "The deceased is laid on the right side facing the qiblah, then the niche is closed with bricks."
+      },
+      "alt": {
+        "so": "Qaybta qabriga oo dhinaca lugaha laga eegayo: meyd daboolan oo lalaxda ku jira, fallaar u jeedda qibladda, iyo leben xiraya.",
+        "ar": "مقطع قبر من جهة الرجلين: ميت مغطى داخل اللحد، وسهم نحو القبلة، ولبن يسد اللحد.",
+        "en": "Grave cross-section seen from the foot end: a covered form inside the niche, an arrow towards the qiblah, and bricks closing the niche."
+      },
+      "status": "pending_verification",
+      "format": "svg",
+      "dimensions": "640x360 (16:9)",
+      "size_bytes": 1514,
+      "visual_description": "Cross-section seen from the foot end: a pit with a lahd niche on the left (qiblah) side. Inside, a covered oval form lies on its right side, oriented towards the qiblah (arrow and Kaaba glyph). Sand-coloured unbaked bricks lean to close the niche.",
+      "prompt": "clean minimal educational flat vector illustration, soft neutral mint background (#F1F7F4), deep green outlines (#1E5A4C), white cloth, muted sand accents (#B08D57), consistent perspective, no text, no shadows, generous whitespace, respectful Islamic funeral guidance. Cross-section seen from the foot end: a pit with a lahd niche on the left (qiblah) side. Inside, a covered oval form lies on its right side, oriented towards the qiblah (arrow and Kaaba glyph). Sand-coloured unbaked bricks lean to close the niche.",
+      "negative_prompt": "face, facial features, skin, nudity, exposed body, awrah, body contours under cloth, blood, injury, wound, gore, realistic photo, photorealistic, corpse, horror, dramatic lighting, heavy shadows, gradients, decoration, text, letters, watermark, logo, crosses, candles, flowers wreath, coffin lid, tombstone carving",
+      "raster_recommendation": {
+        "format": "webp",
+        "dimensions": "1600x900",
+        "max_kb": 120
+      },
+      "review": {
+        "status": "pending_verification",
+        "reviewers": [],
+        "note": "Check: \"right side facing qiblah\" in a cross-section is symbolic; reviewer to confirm the orientation reads correctly."
+      },
+      "license": "Original work created for this project (generated vector code). No third-party images.",
+      "created": "2026-11-26"
+    },
+    {
+      "id": "burial_soil",
+      "file": "assets/illustrations/burial/burial_soil.svg",
+      "step_ids": [
+        "burial.soil"
+      ],
+      "caption": {
+        "so": "Saddex sacab oo carro ah ayaa la shubaa, dhinaca madaxa.",
+        "ar": "تُحثى ثلاث حثيات من قِبَل الرأس.",
+        "en": "Three handfuls of soil are scattered from the head side."
+      },
+      "alt": {
+        "so": "Sawir sare: qabri, saddex fallaarood oo carro ah oo ka imanaya dhinaca madaxa, iyo saddex dhibcood.",
+        "ar": "منظر علوي: قبر، وثلاثة أسهم للتراب من جهة الرأس، وثلاث نقاط.",
+        "en": "Top view: a grave, three soil arrows coming from the head side, and three dots."
+      },
+      "status": "pending_verification",
+      "format": "svg",
+      "dimensions": "640x360 (16:9)",
+      "size_bytes": 1543,
+      "visual_description": "Top-down view of a grave containing a covered form (head at left). Three small soil mounds with arrows approach from the head side. Three dots below.",
+      "prompt": "clean minimal educational flat vector illustration, soft neutral mint background (#F1F7F4), deep green outlines (#1E5A4C), white cloth, muted sand accents (#B08D57), consistent perspective, no text, no shadows, generous whitespace, respectful Islamic funeral guidance. Top-down view of a grave containing a covered form (head at left). Three small soil mounds with arrows approach from the head side. Three dots below.",
+      "negative_prompt": "face, facial features, skin, nudity, exposed body, awrah, body contours under cloth, blood, injury, wound, gore, realistic photo, photorealistic, corpse, horror, dramatic lighting, heavy shadows, gradients, decoration, text, letters, watermark, logo, crosses, candles, flowers wreath, coffin lid, tombstone carving",
+      "raster_recommendation": {
+        "format": "webp",
+        "dimensions": "1600x900",
+        "max_kb": 120
+      },
+      "review": {
+        "status": "pending_verification",
+        "reviewers": [],
+        "note": null
+      },
+      "license": "Original work created for this project (generated vector code). No third-party images.",
+      "created": "2026-11-26"
+    },
+    {
+      "id": "burial_grave_shape",
+      "file": "assets/illustrations/burial/burial_grave_shape.svg",
+      "step_ids": [
+        "burial.grave_shape"
+      ],
+      "caption": {
+        "so": "Qabriga waxaa laga kor qaadaa qiyaas taako; lama dhiso. Qaabka (kuus ama siman) waa lagu kala duwan yahay.",
+        "ar": "يُرفع القبر قدر شبر ولا يُبنى عليه، واختُلف في تسنيمه أو تسطيحه.",
+        "en": "The grave is raised about a hand-span and not built over; scholars differ on humped or flat."
+      },
+      "alt": {
+        "so": "Laba qabri oo dhinaca laga eegayo: mid kuus ah iyo mid siman, labaduba qiyaas taako ah.",
+        "ar": "قبران من الجانب: مسنَّم ومسطَّح، وكلاهما بارتفاع شبر.",
+        "en": "Two graves from the side: one humped and one flat, both about a hand-span high."
+      },
+      "status": "pending_verification",
+      "format": "svg",
+      "dimensions": "640x360 (16:9)",
+      "size_bytes": 928,
+      "visual_description": "Side view at ground level: left a gently humped (musannam) mound, right a flat (musattah) mound, both about one hand-span high, with a small height bracket between them. No buildings, plaster or markers.",
+      "prompt": "clean minimal educational flat vector illustration, soft neutral mint background (#F1F7F4), deep green outlines (#1E5A4C), white cloth, muted sand accents (#B08D57), consistent perspective, no text, no shadows, generous whitespace, respectful Islamic funeral guidance. Side view at ground level: left a gently humped (musannam) mound, right a flat (musattah) mound, both about one hand-span high, with a small height bracket between them. No buildings, plaster or markers.",
+      "negative_prompt": "face, facial features, skin, nudity, exposed body, awrah, body contours under cloth, blood, injury, wound, gore, realistic photo, photorealistic, corpse, horror, dramatic lighting, heavy shadows, gradients, decoration, text, letters, watermark, logo, crosses, candles, flowers wreath, coffin lid, tombstone carving",
+      "raster_recommendation": {
+        "format": "webp",
+        "dimensions": "1600x900",
+        "max_kb": 120
+      },
+      "review": {
+        "status": "pending_verification",
+        "reviewers": [],
+        "note": "Both shapes are shown because the schools differ (majority humped, Shafi'i flat)."
+      },
+      "license": "Original work created for this project (generated vector code). No third-party images.",
+      "created": "2026-11-26"
+    }
+  ]
+}

@@ -298,4 +298,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String contentVersion(String version) {
     return 'Content version $version';
   }
+
+  @override
+  String get illustrationPending => 'Illustration not approved';
 }

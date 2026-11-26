@@ -89,5 +89,6 @@
   "schoolOther": "قول آخر",
   "duaContextVisitingGraves": "زيارة القبور",
   "notCheckedOnline": "لم يُتحقق منه",
-  "contentVersion": "إصدار المحتوى {version}"
+  "contentVersion": "إصدار المحتوى {version}",
+  "illustrationPending": "رسم غير معتمد"
 }

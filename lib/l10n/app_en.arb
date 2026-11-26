@@ -89,5 +89,6 @@
   "schoolOther": "Other view",
   "duaContextVisitingGraves": "Visiting graves",
   "notCheckedOnline": "Not checked",
-  "contentVersion": "Content version {version}"
+  "contentVersion": "Content version {version}",
+  "illustrationPending": "Illustration not approved"
 }

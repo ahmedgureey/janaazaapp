@@ -1,9 +1,11 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_svg/flutter_svg.dart';
 
 import '../../core/l10n/l10n.dart';
 import '../../core/theme/app_colors.dart';
 import '../../core/theme/app_spacing.dart';
 import '../../core/theme/app_typography.dart';
+import '../../domain/models.dart';
 
 /// Arabic religious text. Always RTL, regardless of the UI language.
 class ArabicText extends StatelessWidget {
@@ -245,31 +247,77 @@ class EmptyState extends StatelessWidget {
 }
 
 /// Frame for a step illustration. Shows the asset when available, otherwise a
-/// quiet placeholder with the category icon (no figurative imagery).
+/// Frame for a step illustration (16:9, never stretched or cropped).
+///
+/// * With an [illustration]: shows the SVG/raster asset, a localized caption
+///   below it, a screen-reader description, and — when not approved — a
+///   "not approved" tag so it is never mistaken for authoritative guidance.
+/// * Without one, or if the asset fails to load: a quiet placeholder with the
+///   category icon (no figurative imagery).
 class IllustrationFrame extends StatelessWidget {
-  const IllustrationFrame({super.key, required this.fallbackIcon, this.assetPath});
+  const IllustrationFrame({super.key, required this.fallbackIcon, this.illustration});
 
   final IconData fallbackIcon;
-  final String? assetPath;
+  final Illustration? illustration;
 
   @override
   Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
+    final l = context.l10n;
+    final lang = Localizations.localeOf(context).languageCode;
+    final ill = illustration;
+
+    final image = ClipRRect(
+      borderRadius: AppRadii.lgAll,
+      child: AspectRatio(
+        aspectRatio: 16 / 9,
+        child: ill == null
+            ? _placeholder(scheme)
+            : ColoredBox(
+                // Matches the illustrations' own background so letterboxing
+                // (if any) is invisible.
+                color: AppColors.green50,
+                child: ill.isSvg
+                    ? SvgPicture.asset(
+                        ill.file,
+                        fit: BoxFit.contain,
+                        excludeFromSemantics: true,
+                        errorBuilder: (_, _, _) => _placeholder(scheme),
+                      )
+                    : Image.asset(
+                        ill.file,
+                        fit: BoxFit.contain,
+                        excludeFromSemantics: true,
+                        errorBuilder: (_, _, _) => _placeholder(scheme),
+                      ),
+              ),
+      ),
+    );
+
     return Semantics(
-      label: context.l10n.illustration,
       image: true,
-      child: ClipRRect(
-        borderRadius: AppRadii.lgAll,
-        child: AspectRatio(
-          aspectRatio: 16 / 9,
-          child: assetPath != null
-              ? Image.asset(
-                  assetPath!,
-                  fit: BoxFit.contain,
-                  errorBuilder: (_, _, _) => _placeholder(scheme),
-                )
-              : _placeholder(scheme),
-        ),
+      label: ill?.alt.resolve(lang) ?? l.illustration,
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Stack(
+            children: [
+              image,
+              if (ill != null && !ill.isApproved)
+                PositionedDirectional(
+                  top: AppSpacing.sm,
+                  start: AppSpacing.sm,
+                  child: InfoTag(label: l.illustrationPending, warning: true),
+                ),
+            ],
+          ),
+          if (ill != null) ...[
+            const SizedBox(height: AppSpacing.sm),
+            ExcludeSemantics(
+              child: Text(ill.caption.resolve(lang), style: Theme.of(context).textTheme.bodySmall),
+            ),
+          ],
+        ],
       ),
     );
   }

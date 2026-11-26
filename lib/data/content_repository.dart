@@ -17,11 +17,13 @@ class ContentRepository {
     List<GuidanceStep> steps = const [],
     List<Dua> duas = const [],
     List<Source> sources = const [],
+    List<Illustration> illustrations = const [],
     this.manifest = ContentManifest.empty,
     bool? showUnapproved,
   })  : _steps = steps,
         _duas = duas,
         _sources = sources,
+        _illustrations = {for (final i in illustrations) i.id: i},
         _showUnapproved = showUnapproved ?? reviewMode;
 
   /// Debug builds, or builds made with `--dart-define=SHOW_DRAFT_CONTENT=true`
@@ -29,10 +31,12 @@ class ContentRepository {
   static const bool reviewMode = kDebugMode || bool.fromEnvironment('SHOW_DRAFT_CONTENT');
 
   static const assetDir = 'assets/content';
+  static const illustrationManifest = 'assets/illustrations/illustrations.json';
 
   final List<GuidanceStep> _steps;
   final List<Dua> _duas;
   final List<Source> _sources;
+  final Map<String, Illustration> _illustrations;
   final ContentManifest manifest;
   final bool _showUnapproved;
 
@@ -44,6 +48,7 @@ class ContentRepository {
     required String stepsJson,
     required String duasJson,
     required String sourcesJson,
+    String? illustrationsJson,
     bool? showUnapproved,
   }) {
     List<dynamic> list(String json, String key) =>
@@ -53,6 +58,12 @@ class ContentRepository {
       steps: [for (final s in list(stepsJson, 'steps')) GuidanceStep.fromJson(s as Map<String, dynamic>)],
       duas: [for (final d in list(duasJson, 'duas')) Dua.fromJson(d as Map<String, dynamic>)],
       sources: [for (final s in list(sourcesJson, 'sources')) Source.fromJson(s as Map<String, dynamic>)],
+      illustrations: illustrationsJson == null
+          ? const []
+          : [
+              for (final i in list(illustrationsJson, 'illustrations'))
+                Illustration.fromJson(i as Map<String, dynamic>),
+            ],
       showUnapproved: showUnapproved,
     );
   }
@@ -67,6 +78,7 @@ class ContentRepository {
         stepsJson: await b.loadString('$assetDir/steps.json'),
         duasJson: await b.loadString('$assetDir/duas.json'),
         sourcesJson: await b.loadString('$assetDir/sources.json'),
+        illustrationsJson: await _tryLoad(b, illustrationManifest),
       );
     } catch (e, st) {
       debugPrint('Content pack failed to load: $e\n$st');
@@ -74,7 +86,29 @@ class ContentRepository {
     }
   }
 
+  /// Illustrations are optional: a missing manifest must not block content.
+  static Future<String?> _tryLoad(AssetBundle b, String path) async {
+    try {
+      return await b.loadString(path);
+    } catch (e) {
+      debugPrint('Illustration manifest not loaded: $e');
+      return null;
+    }
+  }
+
   // Raw access (for validation and tests).
+  List<Illustration> get allIllustrations => List.unmodifiable(_illustrations.values);
+
+  /// The illustration for [step], if one exists and may be shown in this build.
+  /// Store builds only show approved illustrations of approved steps.
+  Illustration? illustrationFor(GuidanceStep step) {
+    final id = step.illustrationId;
+    if (id == null) return null;
+    final ill = _illustrations[id];
+    if (ill == null || !ill.stepIds.contains(step.id)) return null;
+    if (!_visible(ill.status) || !_visible(step.status)) return null;
+    return ill;
+  }
   List<GuidanceStep> get allSteps => List.unmodifiable(_steps);
   List<Dua> get allDuas => List.unmodifiable(_duas);
 
