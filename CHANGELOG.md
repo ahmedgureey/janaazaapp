@@ -4,6 +4,9 @@ All notable changes. Versions follow `pubspec.yaml` (app) and `assets/content/ma
 
 ## [1.0.0+1] — unreleased (release candidate, NOT approved for publishing)
 
+### New logo (2026-11-27)
+- App icon and in-app logo replaced with the owner's new logo (funeral prayer scene under an arch, crescent, green). Full-bleed icons fill their corners from the logo's own background so its gradient has no seams.
+
 ### Men/women differences shown side by side (2026-11-27)
 - A gender-specific step also shows the other version underneath ("Haddii ay haweeney tahay" / "Haddii uu nin yahay"), e.g. who washes a man and who washes a woman; 3 vs 5 shroud cloths; where the imam stands; lowering into the grave.
 - Each stage list with differences has a "Farqiga ragga iyo dumarka" card listing them side by side (Nin / Haweeney), including women-only steps such as braiding the hair.

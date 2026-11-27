@@ -64,16 +64,20 @@ Future<Uint8List> _rgba(_Logo logo, int size, {required bool fullBleed}) async {
   final recorder = ui.PictureRecorder();
   final canvas = Canvas(recorder);
   final dst = Rect.fromLTWH(0, 0, size.toDouble(), size.toDouble());
+  final paint = Paint()..filterQuality = FilterQuality.high;
   final scale = size / logo.box.width;
-  // Full-bleed: skip the source's anti-aliased edge (it left a faint seam on
-  // the flat fill) by drawing only interior pixels with a slightly larger
-  // corner; the mosque keeps its size and position.
-  final inset = fullBleed ? logo.box.width * 0.012 : 0.0;
-  final clip = RRect.fromRectAndRadius(dst.deflate(inset * scale), Radius.circular(logo.radius * scale * (fullBleed ? 1.08 : 1)));
-  if (fullBleed) canvas.drawRect(dst, Paint()..color = logo.green);
+  if (fullBleed) {
+    // Corners: the logo's own background (the part inside its rounded corners,
+    // stretched edge to edge), so a gradient background gets no seams. The
+    // logo itself is then drawn on top at its normal size.
+    final inset = logo.radius * (1 - 1 / math.sqrt2) + logo.box.width * 0.01;
+    canvas.drawImageRect(logo.image, logo.box.deflate(inset), dst, paint);
+  }
   canvas.save();
-  canvas.clipRRect(clip);
-  canvas.drawImageRect(logo.image, logo.box, dst, Paint()..filterQuality = FilterQuality.high);
+  // Slightly inside the anti-aliased edge so no light fringe shows on the fill.
+  final edge = fullBleed ? 1.5 * scale : 0.0;
+  canvas.clipRRect(RRect.fromRectAndRadius(dst.deflate(edge), Radius.circular(logo.radius * scale)));
+  canvas.drawImageRect(logo.image, logo.box, dst, paint);
   canvas.restore();
   final image = await recorder.endRecording().toImage(size, size);
   final data = await image.toByteData(format: ui.ImageByteFormat.rawStraightRgba);
