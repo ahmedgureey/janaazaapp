@@ -34,6 +34,13 @@ class DuasScreen extends StatelessWidget {
         ),
         children: [
           PageHeader(title: l.duasTitle, subtitle: l.duasIntro),
+          const SizedBox(height: AppSpacing.xl),
+          // Man / woman: duas whose wording differs (e.g. "lahu" / "lahaa")
+          // switch to the chosen form. Shares the choice made in the guide.
+          _GenderToggle(
+            selected: settings.gender ?? Gender.male,
+            onChanged: settings.setGender,
+          ),
           const SizedBox(height: AppSpacing.xxl),
           if (grouped.isEmpty)
             EmptyState(
@@ -64,6 +71,7 @@ class _DuaCard extends StatelessWidget {
   Widget build(BuildContext context) {
     final l = context.l10n;
     final lang = AppScope.of(context).language.code;
+    final gender = AppScope.of(context).gender ?? Gender.male;
     final t = Theme.of(context).textTheme;
     final showMeaning = lang != 'ar';
 
@@ -77,23 +85,18 @@ class _DuaCard extends StatelessWidget {
           const SizedBox(height: AppSpacing.sm),
           ContentTags(status: dua.status, classification: dua.classification),
           const SizedBox(height: AppSpacing.xl),
-          ArabicText(dua.arabicText, fontSize: 26),
+          ArabicText(dua.arabicFor(gender), fontSize: 26),
           if (showMeaning) ...[
             const SizedBox(height: AppSpacing.lg),
             const Divider(),
             const SizedBox(height: AppSpacing.lg),
             Text(l.duaMeaning, style: t.labelSmall),
             const SizedBox(height: AppSpacing.xs),
-            Text(dua.translation.resolve(lang), style: t.bodyLarge),
+            Text(dua.translationFor(gender).resolve(lang), style: t.bodyLarge),
           ],
-          // A note about men and women (e.g. masculine "lahu" vs feminine
-          // "lahaa") opens in its own panel; other notes stay as a note.
           if (dua.note != null) ...[
             const SizedBox(height: AppSpacing.lg),
-            if (_isGenderNote(dua))
-              GenderDifferencePanel(text: dua.note!.resolve(lang))
-            else
-              NoteBox(text: dua.note!.resolve(lang)),
+            NoteBox(text: dua.note!.resolve(lang)),
           ],
           if (dua.sourceRefs.isNotEmpty) ...[
             const SizedBox(height: AppSpacing.lg),
@@ -105,8 +108,40 @@ class _DuaCard extends StatelessWidget {
   }
 }
 
-/// True when the dua's existing note is about the difference between a man
-/// and a woman. Read from the English note so it works for every UI language;
-/// no religious text is generated here.
-bool _isGenderNote(Dua d) =>
-    RegExp(r'\b(woman|women|feminine|masculine)\b', caseSensitive: false).hasMatch(d.note?.resolve('en') ?? '');
+/// Two equal halves, "Rag" | "Dumar"; the chosen one is filled green with
+/// white bold text.
+class _GenderToggle extends StatelessWidget {
+  const _GenderToggle({required this.selected, required this.onChanged});
+
+  final Gender selected;
+  final ValueChanged<Gender> onChanged;
+
+  @override
+  Widget build(BuildContext context) {
+    final l = context.l10n;
+    final scheme = Theme.of(context).colorScheme;
+    final t = Theme.of(context).textTheme;
+    return SizedBox(
+      width: double.infinity,
+      child: SegmentedButton<Gender>(
+        showSelectedIcon: false,
+        style: ButtonStyle(
+          minimumSize: const WidgetStatePropertyAll(Size(0, 52)),
+          backgroundColor: WidgetStateProperty.resolveWith(
+            (s) => s.contains(WidgetState.selected) ? scheme.primary : scheme.surface,
+          ),
+          foregroundColor: WidgetStateProperty.resolveWith(
+            (s) => s.contains(WidgetState.selected) ? scheme.onPrimary : scheme.primary,
+          ),
+          textStyle: WidgetStatePropertyAll(t.titleMedium?.copyWith(fontWeight: FontWeight.w700)),
+        ),
+        segments: [
+          ButtonSegment(value: Gender.male, label: Text(l.duasGenderMen)),
+          ButtonSegment(value: Gender.female, label: Text(l.duasGenderWomen)),
+        ],
+        selected: {selected},
+        onSelectionChanged: (s) => onChanged(s.first),
+      ),
+    );
+  }
+}

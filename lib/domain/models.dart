@@ -339,6 +339,8 @@ class Dua {
     this.classification,
     this.sourceRefs = const [],
     this.note,
+    this.arabicTextFemale,
+    this.translationFemale,
     this.contentVersion = 1,
     this.lastUpdated = '',
   });
@@ -355,6 +357,10 @@ class Dua {
           for (final r in (j['sources'] as List? ?? const [])) SourceRef.fromJson(r as Map<String, dynamic>),
         ],
         note: j['note'] == null ? null : LocalizedText.fromJson(j['note'] as Map<String, dynamic>),
+        arabicTextFemale: j['arabic_text_female'] as String?,
+        translationFemale: j['translation_female'] == null
+            ? null
+            : LocalizedText.fromJson(j['translation_female'] as Map<String, dynamic>),
         verification: Verification.fromJson(j['verification'] as Map<String, dynamic>),
         contentVersion: (j['content_version'] as int?) ?? 1,
         lastUpdated: (j['last_updated'] as String?) ?? '',
@@ -369,12 +375,25 @@ class Dua {
   final Classification? classification;
   final List<SourceRef> sourceRefs;
   final LocalizedText? note;
+
+  /// Optional wording for a female deceased (feminine pronouns). Absent when
+  /// the dua is the same for a man and a woman.
+  final String? arabicTextFemale;
+  final LocalizedText? translationFemale;
   final Verification verification;
   final int contentVersion;
   final String lastUpdated;
 
   VerificationStatus get status => verification.status;
   bool get isApproved => status == VerificationStatus.approved;
+
+  /// True when the wording differs for a man and a woman.
+  bool get hasFemaleWording => arabicTextFemale != null;
+
+  String arabicFor(Gender g) => g == Gender.female ? (arabicTextFemale ?? arabicText) : arabicText;
+
+  LocalizedText translationFor(Gender g) =>
+      g == Gender.female ? (translationFemale ?? translation) : translation;
 }
 
 /// Metadata of the bundled content pack.

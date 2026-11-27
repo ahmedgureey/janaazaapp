@@ -103,7 +103,7 @@ abstract class AppLocalizations {
   /// No description provided for @appName.
   ///
   /// In so, this message translates to:
-  /// **'Hagidda Janaasada'**
+  /// **'Hagaha Janaasada'**
   String get appName;
 
   /// No description provided for @appTagline.
@@ -427,7 +427,7 @@ abstract class AppLocalizations {
   /// No description provided for @aboutBody.
   ///
   /// In so, this message translates to:
-  /// **'Hagidda Janaasada waa hage bilaash ah oo qoysaska iyo mutadawiciinta ku caawiya diyaarinta janaasada, tallaabo-tallaabo.'**
+  /// **'Hagaha Janaasada waa hage bilaash ah oo qoysaska iyo mutadawiciinta ku caawiya diyaarinta janaasada, tallaabo-tallaabo.'**
   String get aboutBody;
 
   /// No description provided for @disclaimerTitle.
@@ -748,11 +748,17 @@ abstract class AppLocalizations {
   /// **'Kutubta iyo xadiisyada laga soo xigtay'**
   String get referencesSubtitle;
 
-  /// Title of the collapsible panel on a dua explaining how the wording differs for a male and a female deceased
+  /// Duas tab: show the wording for a male deceased
   ///
   /// In so, this message translates to:
-  /// **'Ragga iyo dumarka: farqiga'**
-  String get duaGenderTitle;
+  /// **'Rag'**
+  String get duasGenderMen;
+
+  /// Duas tab: show the wording for a female deceased
+  ///
+  /// In so, this message translates to:
+  /// **'Dumar'**
+  String get duasGenderWomen;
 }
 
 class _AppLocalizationsDelegate

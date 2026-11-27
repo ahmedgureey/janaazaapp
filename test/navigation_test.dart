@@ -165,20 +165,44 @@ void main() {
     expect(find.text('Ducooyinka la xiriira'), findsNothing);
   });
 
-  testWidgets('funeral-prayer dua: men/women difference opens in a panel', (tester) async {
-    final s = await _settings();
+  testWidgets('Duas: Rag / Dumar switches the wording where it differs', (tester) async {
+    final s = await _settings(prefs: {'lastGender': 'male'});
     await _pump(tester, s);
     await tester.tap(find.text('Ducooyinka').last);
     await tester.pumpAndSettle();
     final awf = s.content.duas().firstWhere((d) => d.id == 'dua.janazah_awf');
-    final note = awf.note!.resolve('so');
-    await _scrollTo(tester, find.text('Ragga iyo dumarka: farqiga'));
-    expect(find.text(note), findsNothing); // collapsed
-    await tester.tap(find.text('Ragga iyo dumarka: farqiga'));
+    final istirja = s.content.duas().firstWhere((d) => d.id == 'dua.istirja');
+    expect(find.text('Rag'), findsOneWidget);
+    expect(find.text('Dumar'), findsOneWidget);
+    await _scrollTo(tester, find.byWidgetPredicate((w) => w is Semantics && w.properties.attributedLabel?.string == awf.arabicText));
+
+    await tester.drag(_vertical.last, const Offset(0, 5000)); // back to the top
     await tester.pumpAndSettle();
-    expect(find.text(note), findsOneWidget);
-    // Only duas whose note is about men/women get the panel.
-    expect(find.text('Ragga iyo dumarka: farqiga'), findsOneWidget);
+    await tester.tap(find.text('Dumar'));
+    await tester.pumpAndSettle();
+    expect(s.gender, Gender.female); // same choice as the guide
+    await _scrollTo(tester, find.byWidgetPredicate((w) => w is Semantics && w.properties.attributedLabel?.string == awf.arabicTextFemale));
+    expect(find.text(awf.translationFemale!.resolve('so')), findsOneWidget);
+    // A dua that is the same for both keeps its single wording.
+    expect(istirja.hasFemaleWording, isFalse);
+  });
+
+  test('female wording only swaps the masculine pronoun; Abu Salamah uses (fulan)', () {
+    final repo = loadPack(showUnapproved: true);
+    Dua d(String id) => repo.allDuas.firstWhere((x) => x.id == id);
+    final awf = d('dua.janazah_awf');
+    expect(awf.arabicText, contains('اغْفِرْ لَهُ'));
+    expect(awf.arabicTextFemale, contains('اغْفِرْ لَهَا'));
+    expect(awf.arabicTextFemale!.split(' ').length, awf.arabicText.split(' ').length);
+    expect(d('dua.child').arabicTextFemale, contains('اجْعَلْهَا'));
+    expect(d('dua.janazah_general').arabicTextFemale, endsWith('بَعْدَهَا'));
+    final abu = d('dua.abu_salamah');
+    expect(abu.arabicText, contains('لِـ(فُلَانٍ)'));
+    expect(abu.arabicTextFemale, contains('لِـ(فُلَانَةَ)'));
+    expect(abu.arabicText, isNot(contains('سَلَمَةَ')));
+    for (final x in repo.allDuas.where((x) => !x.hasFemaleWording)) {
+      expect(x.arabicFor(Gender.female), x.arabicText);
+    }
   });
 
   testWidgets('no review banner, status tags or "not set up" message anywhere', (tester) async {
@@ -199,6 +223,7 @@ void main() {
     await tester.drag(_vertical.last, const Offset(0, -3000));
     await tester.pumpAndSettle();
     expect(find.textContaining('weli lama diyaarin'), findsNothing);
+    expect(find.text('Cusboonaysiinta nuxurka'), findsNothing); // section removed
     expect(find.text('Siyaasadda asturnaanta'), findsNothing);
     expect(find.text('Ku saabsan'), findsOneWidget);
   });

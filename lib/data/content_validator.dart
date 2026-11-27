@@ -114,6 +114,14 @@ abstract final class ContentValidator {
       if (!d.translation.isComplete) err(d.id, 'translation missing a language');
       if (!_arabicChars.hasMatch(d.arabicText)) err(d.id, 'arabic_text is not Arabic');
       if (d.note != null && !d.note!.isComplete) err(d.id, 'note missing a translation');
+      if (d.arabicTextFemale != null) {
+        if (!_arabicChars.hasMatch(d.arabicTextFemale!)) err(d.id, 'arabic_text_female is not Arabic');
+        if (d.translationFemale == null || !d.translationFemale!.isComplete) {
+          err(d.id, 'translation_female missing or incomplete');
+        }
+      } else if (d.translationFemale != null) {
+        err(d.id, 'translation_female without arabic_text_female');
+      }
       checkRefs(d.id, d.sourceRefs, required: true);
       checkVerification(d.id, d.verification, d.sourceRefs);
     }

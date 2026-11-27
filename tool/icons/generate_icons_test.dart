@@ -1,33 +1,80 @@
-// Generates launcher / store icons from the in-app logo (AppLogoPainter).
+// Generates every app icon from the owner-supplied logo
+// (tool/icons/app_icon_source.webp: a green rounded square with a white
+// mosque, gold crescent and door, on a white margin).
 //
 //   flutter test tool/icons/generate_icons_test.dart
 //
-// Writes:
-//   android/app/src/main/res/mipmap-*/ic_launcher.png   (rounded, with alpha)
-//   ios/Runner/Assets.xcassets/AppIcon.appiconset/*.png (full-bleed, RGB, NO alpha)
-//   store/play_icon_512.png                              (full-bleed, 512x512)
-//   store/app_store_icon_1024.png                        (full-bleed, RGB, no alpha)
+// The green rounded square is found automatically (the white margin is
+// cropped) and its corner radius measured, then:
+//   android/app/src/main/res/mipmap-*/ic_launcher.png   rounded, transparent corners
+//   ios/Runner/Assets.xcassets/AppIcon.appiconset/*.png full-bleed, RGB, NO alpha
+//   web/icons/*.png, web/favicon.png                     rounded / full-bleed (maskable)
+//   store/play_icon_512.png, store/app_store_icon_1024.png
+//   assets/branding/app_logo.png                         in-app logo (rounded)
 //
 // No third-party image package: PNGs are encoded here with dart:io zlib.
 import 'dart:convert';
 import 'dart:io';
+import 'dart:math' as math;
 import 'dart:typed_data';
 import 'dart:ui' as ui;
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:hagahajanazada/core/theme/app_colors.dart';
-import 'package:hagahajanazada/presentation/components/app_logo.dart';
 
-Future<Uint8List> _rgba(int size, {required bool fullBleed}) async {
+const _source = 'tool/icons/app_icon_source.webp';
+
+class _Logo {
+  _Logo(this.image, this.box, this.radius, this.green);
+  final ui.Image image;
+  final Rect box; // the green rounded square inside the source
+  final double radius; // its corner radius, in source pixels
+  final Color green;
+}
+
+Future<_Logo> _load() async {
+  final codec = await ui.instantiateImageCodec(File(_source).readAsBytesSync());
+  final image = (await codec.getNextFrame()).image;
+  final px = (await image.toByteData(format: ui.ImageByteFormat.rawStraightRgba))!;
+  final w = image.width, h = image.height;
+  bool isGreen(int x, int y) {
+    final i = (y * w + x) * 4;
+    final r = px.getUint8(i), g = px.getUint8(i + 1), b = px.getUint8(i + 2);
+    return g > r + 40 && g > b + 10 && r < 80; // dark green, not white/gold
+  }
+
+  // Bounding box of the green square along the middle row / column.
+  int scan(Iterable<int> range, bool Function(int) hit) => range.firstWhere(hit);
+  final midY = h ~/ 2, midX = w ~/ 2;
+  final left = scan(Iterable.generate(w), (x) => isGreen(x, midY));
+  final right = scan(Iterable.generate(w, (i) => w - 1 - i), (x) => isGreen(x, midY));
+  final top = scan(Iterable.generate(h), (y) => isGreen(midX, y));
+  final bottom = scan(Iterable.generate(h, (i) => h - 1 - i), (y) => isGreen(midX, y));
+  // Corner radius from the diagonal: a circle of radius r starts r(1-1/√2) in.
+  final t = scan(Iterable.generate(math.min(right - left, bottom - top) ~/ 2), (d) => isGreen(left + d, top + d));
+  final radius = t / (1 - 1 / math.sqrt2);
+  final gi = (((top + 20) * w) + midX) * 4;
+  final green = Color.fromARGB(255, px.getUint8(gi), px.getUint8(gi + 1), px.getUint8(gi + 2));
+  return _Logo(image, Rect.fromLTRB(left + 2.0, top + 2.0, right - 1.0, bottom - 1.0), radius, green);
+}
+
+/// [fullBleed]: square filled edge to edge (the OS applies its own mask);
+/// otherwise the rounded square with transparent corners.
+Future<Uint8List> _rgba(_Logo logo, int size, {required bool fullBleed}) async {
   final recorder = ui.PictureRecorder();
   final canvas = Canvas(recorder);
-  AppLogoPainter(
-    background: AppColors.green700,
-    foreground: Colors.white,
-    accent: AppColors.sand500,
-    fullBleed: fullBleed,
-  ).paint(canvas, Size(size.toDouble(), size.toDouble()));
+  final dst = Rect.fromLTWH(0, 0, size.toDouble(), size.toDouble());
+  final scale = size / logo.box.width;
+  // Full-bleed: skip the source's anti-aliased edge (it left a faint seam on
+  // the flat fill) by drawing only interior pixels with a slightly larger
+  // corner; the mosque keeps its size and position.
+  final inset = fullBleed ? logo.box.width * 0.012 : 0.0;
+  final clip = RRect.fromRectAndRadius(dst.deflate(inset * scale), Radius.circular(logo.radius * scale * (fullBleed ? 1.08 : 1)));
+  if (fullBleed) canvas.drawRect(dst, Paint()..color = logo.green);
+  canvas.save();
+  canvas.clipRRect(clip);
+  canvas.drawImageRect(logo.image, logo.box, dst, Paint()..filterQuality = FilterQuality.high);
+  canvas.restore();
   final image = await recorder.endRecording().toImage(size, size);
   final data = await image.toByteData(format: ui.ImageByteFormat.rawStraightRgba);
   return data!.buffer.asUint8List();
@@ -78,21 +125,27 @@ Uint8List _png(Uint8List rgba, int size, {required bool alpha}) {
   ]);
 }
 
-Future<void> _write(String path, int size, {required bool fullBleed, required bool alpha}) async {
-  final f = File(path)..parent.createSync(recursive: true);
-  f.writeAsBytesSync(_png(await _rgba(size, fullBleed: fullBleed), size, alpha: alpha));
-}
-
 void main() {
-  test('generate app icons', () async {
-    // Android legacy launcher icons (rounded square, transparent corners).
-    const android = {'mdpi': 48, 'hdpi': 72, 'xhdpi': 96, 'xxhdpi': 144, 'xxxhdpi': 192};
-    for (final e in android.entries) {
-      await _write('android/app/src/main/res/mipmap-${e.key}/ic_launcher.png', e.value,
-          fullBleed: false, alpha: true);
+  test('generate app icons from the supplied logo', () async {
+    final logo = await TestWidgetsFlutterBinding.ensureInitialized().runAsync(_load);
+    final l = logo!;
+    // ignore: avoid_print
+    print('logo box ${l.box}, corner radius ${l.radius.toStringAsFixed(1)}, green ${l.green}');
+
+    Future<void> write(String path, int size, {required bool fullBleed, required bool alpha}) async {
+      final rgba = await TestWidgetsFlutterBinding.instance.runAsync(() => _rgba(l, size, fullBleed: fullBleed));
+      File(path)
+        ..parent.createSync(recursive: true)
+        ..writeAsBytesSync(_png(rgba!, size, alpha: alpha));
     }
 
-    // iOS: sizes from Contents.json; full-bleed, no alpha (the OS masks corners).
+    // Android legacy launcher icons.
+    const android = {'mdpi': 48, 'hdpi': 72, 'xhdpi': 96, 'xxhdpi': 144, 'xxxhdpi': 192};
+    for (final e in android.entries) {
+      await write('android/app/src/main/res/mipmap-${e.key}/ic_launcher.png', e.value, fullBleed: false, alpha: true);
+    }
+
+    // iOS: sizes from Contents.json.
     const dir = 'ios/Runner/Assets.xcassets/AppIcon.appiconset';
     final contents = jsonDecode(File('$dir/Contents.json').readAsStringSync()) as Map<String, dynamic>;
     final done = <String>{};
@@ -102,13 +155,21 @@ void main() {
       if (name == null || !done.add(name)) continue;
       final pt = double.parse((m['size'] as String).split('x').first);
       final scale = int.parse((m['scale'] as String).replaceAll('x', ''));
-      await _write('$dir/$name', (pt * scale).round(), fullBleed: true, alpha: false);
+      await write('$dir/$name', (pt * scale).round(), fullBleed: true, alpha: false);
     }
 
-    // Store listing icons.
-    await _write('store/play_icon_512.png', 512, fullBleed: true, alpha: true);
-    await _write('store/app_store_icon_1024.png', 1024, fullBleed: true, alpha: false);
+    // Web.
+    await write('web/icons/Icon-192.png', 192, fullBleed: false, alpha: true);
+    await write('web/icons/Icon-512.png', 512, fullBleed: false, alpha: true);
+    await write('web/icons/Icon-maskable-192.png', 192, fullBleed: true, alpha: true);
+    await write('web/icons/Icon-maskable-512.png', 512, fullBleed: true, alpha: true);
+    await write('web/favicon.png', 32, fullBleed: false, alpha: true);
 
-    expect(File('store/play_icon_512.png').existsSync(), isTrue);
+    // Stores and the in-app logo.
+    await write('store/play_icon_512.png', 512, fullBleed: true, alpha: true);
+    await write('store/app_store_icon_1024.png', 1024, fullBleed: true, alpha: false);
+    await write('assets/branding/app_logo.png', 512, fullBleed: false, alpha: true);
+
+    expect(File('assets/branding/app_logo.png').existsSync(), isTrue);
   });
 }

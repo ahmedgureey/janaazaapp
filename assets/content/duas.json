@@ -41,7 +41,7 @@
       }
     },
     {
-      "content_version": 2,
+      "content_version": 3,
       "last_updated": "2026-11-27",
       "gender": "both",
       "id": "dua.abu_salamah",
@@ -51,11 +51,11 @@
         "ar": "الدعاء عند إغماض الميت",
         "en": "Supplication when closing the eyes"
       },
-      "arabic_text": "اللَّهُمَّ اغْفِرْ لأَبِي سَلَمَةَ وَارْفَعْ دَرَجَتَهُ فِي الْمَهْدِيِّينَ وَاخْلُفْهُ فِي عَقِبِهِ فِي الْغَابِرِينَ وَاغْفِرْ لَنَا وَلَهُ يَا رَبَّ الْعَالَمِينَ وَافْسَحْ لَهُ فِي قَبْرِهِ . وَنَوِّرْ لَهُ فِيهِ",
+      "arabic_text": "اللَّهُمَّ اغْفِرْ لِـ(فُلَانٍ) وَارْفَعْ دَرَجَتَهُ فِي الْمَهْدِيِّينَ وَاخْلُفْهُ فِي عَقِبِهِ فِي الْغَابِرِينَ وَاغْفِرْ لَنَا وَلَهُ يَا رَبَّ الْعَالَمِينَ وَافْسَحْ لَهُ فِي قَبْرِهِ . وَنَوِّرْ لَهُ فِيهِ",
       "translation": {
-        "so": "Alloow u dembi dhaaf Abuu Salama, darajadiisana kor ugu qaad kuwa hanuunsan, ubadkiisa uga dambee kuwa haray, annaga iyo isagaba noo dembi dhaaf, Rabbiga caalamiintoow, qabrigiisana u ballaari una nuuree.",
-        "ar": "اللهم اغفر لأبي سلمة وارفع درجته في المهديين، واخلفه في عقبه في الغابرين، واغفر لنا وله يا رب العالمين، وافسح له في قبره ونوّر له فيه.",
-        "en": "O Allah, forgive Abu Salamah, raise his rank among the rightly guided, be his successor for those he left behind, forgive us and him, O Lord of the worlds, widen his grave and give him light in it."
+        "so": "Alloow u dembi dhaaf (hebel), darajadiisana kor ugu qaad kuwa hanuunsan, ubadkiisa uga dambee kuwa haray, annaga iyo isagaba noo dembi dhaaf, Rabbiga caalamiintoow, qabrigiisana u ballaari una nuuree.",
+        "ar": "اللهم اغفر لـ(فلان) وارفع درجته في المهديين، واخلفه في عقبه في الغابرين، واغفر لنا وله يا رب العالمين، وافسح له في قبره ونوّر له فيه.",
+        "en": "O Allah, forgive (name), raise his rank among the rightly guided, be his successor for those he left behind, forgive us and him, O Lord of the worlds, widen his grave and give him light in it."
       },
       "classification": "sunnah",
       "sources": [
@@ -68,17 +68,23 @@
         }
       ],
       "note": {
-        "so": "Nebigu (scw) wuxuu ugu duceeyay Abuu Salama magaciisa. In magaca meydka lagu beddelo culimo ha laga hubiyo.",
-        "ar": "دعا النبي ﷺ لأبي سلمة باسمه، ويُراجَع أهل العلم في إبدال الاسم باسم الميت.",
-        "en": "The Prophet ﷺ prayed for Abu Salamah by name. Ask a scholar about substituting the deceased's name."
+        "so": "Xadiiska asalka ah (Saxiix Muslim 920) wuxuu ku duceeyay Abuu Salama magaciisa. Halkan (فلان / فلانة) magaca meydka ayaa la geliyaa.",
+        "ar": "في الحديث (صحيح مسلم 920) دعا النبي ﷺ لأبي سلمة باسمه. ويوضع هنا اسم الميت مكان (فلان / فلانة).",
+        "en": "In the original hadith (Sahih Muslim 920) the Prophet ﷺ prayed for Abu Salamah by name. Put the deceased's name in place of (fulan / fulana)."
       },
       "verification": {
         "status": "pending_verification",
         "reviewers": []
+      },
+      "arabic_text_female": "اللَّهُمَّ اغْفِرْ لِـ(فُلَانَةَ) وَارْفَعْ دَرَجَتَهَا فِي الْمَهْدِيِّينَ وَاخْلُفْهَا فِي عَقِبِهَا فِي الْغَابِرِينَ وَاغْفِرْ لَنَا وَلَهَا يَا رَبَّ الْعَالَمِينَ وَافْسَحْ لَهَا فِي قَبْرِهَا . وَنَوِّرْ لَهَا فِيهِ",
+      "translation_female": {
+        "so": "Alloow u dembi dhaaf (hebla), darajadeedana kor ugu qaad kuwa hanuunsan, ubadkeeda uga dambee kuwa haray, annaga iyo iyadaba noo dembi dhaaf, Rabbiga caalamiintoow, qabrigeedana u ballaari una nuuree.",
+        "ar": "اللهم اغفر لـ(فلانة) وارفع درجتها في المهديين، واخلفها في عقبها في الغابرين، واغفر لنا ولها يا رب العالمين، وافسح لها في قبرها ونوّر لها فيه.",
+        "en": "O Allah, forgive (name), raise her rank among the rightly guided, be her successor for those she left behind, forgive us and her, O Lord of the worlds, widen her grave and give her light in it."
       }
     },
     {
-      "content_version": 2,
+      "content_version": 3,
       "last_updated": "2026-11-27",
       "gender": "both",
       "id": "dua.janazah_awf",
@@ -105,17 +111,23 @@
         }
       ],
       "note": {
-        "so": "Erayada xadiisku waa lab (lahu). Haweeneyda: culimo ha laga hubiyo in loo beddelo dhedig (lahaa).",
-        "ar": "ألفاظ الحديث بصيغة المذكر (له). وللمرأة: يُراجَع أهل العلم في تأنيث الضمائر (لها).",
-        "en": "The hadith wording is masculine (lahu). For a woman, ask a scholar about using the feminine forms (laha)."
+        "so": "Xadiisku wuxuu ku yimid erayo lab ah (lahu). Marka \"Dumar\" la doorto, erayada waxaa loo beddelay dhedig (lahaa).",
+        "ar": "لفظ الحديث بالتذكير (له). عند اختيار «امرأة» تُستعمل صيغة التأنيث (لها).",
+        "en": "The hadith wording is masculine (lahu). When \"Woman\" is chosen, the feminine forms (laha) are shown."
       },
       "verification": {
         "status": "pending_verification",
         "reviewers": []
+      },
+      "arabic_text_female": "اللَّهُمَّ اغْفِرْ لَهَا وَارْحَمْهَا وَعَافِهَا وَاعْفُ عَنْهَا وَأَكْرِمْ نُزُلَهَا وَوَسِّعْ مُدْخَلَهَا وَاغْسِلْهَا بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ وَنَقِّهَا مِنَ الْخَطَايَا كَمَا نَقَّيْتَ الثَّوْبَ الأَبْيَضَ مِنَ الدَّنَسِ وَأَبْدِلْهَا دَارًا خَيْرًا مِنْ دَارِهَا وَأَهْلاً خَيْرًا مِنْ أَهْلِهَا وَزَوْجًا خَيْرًا مِنْ زَوْجِهَا وَأَدْخِلْهَا الْجَنَّةَ وَأَعِذْهَا مِنْ عَذَابِ الْقَبْرِ أَوْ مِنْ عَذَابِ النَّارِ",
+      "translation_female": {
+        "so": "Alloow u dembi dhaaf, u naxariiso, caafimaad sii, cafi; sharaf u yeel martiqaadkeeda, ballaari meesha ay galayso; ku maydh biyo, baraf iyo roob-dhagax; dembiyada uga nadiifi sida maro cad wasakhda looga nadiifiyo; ugu beddel guri ka khayr badan gurigeedii, qoys ka khayr badan qoyskeedii iyo sey ka khayr badan seygeedii; Jannada geli, kana magangeli cadaabka qabriga ama cadaabka naarta.",
+        "ar": "اللهم اغفر لها وارحمها وعافها واعف عنها، وأكرم نزلها ووسّع مدخلها، واغسلها بالماء والثلج والبرد، ونقّها من الخطايا كما نقّيت الثوب الأبيض من الدنس، وأبدلها دارًا خيرًا من دارها وأهلًا خيرًا من أهلها وزوجًا خيرًا من زوجها، وأدخلها الجنة وأعذها من عذاب القبر أو من عذاب النار.",
+        "en": "O Allah, forgive her, have mercy on her, keep her safe and pardon her; honour her reception and widen her entry; wash her with water, snow and hail; cleanse her of sins as a white garment is cleansed of dirt; give her a home better than her home, a family better than her family and a spouse better than her spouse; admit her to Paradise and protect her from the punishment of the grave — or from the punishment of the Fire."
       }
     },
     {
-      "content_version": 2,
+      "content_version": 3,
       "last_updated": "2026-11-27",
       "gender": "both",
       "id": "dua.janazah_general",
@@ -166,11 +178,17 @@
       "verification": {
         "status": "pending_verification",
         "reviewers": []
+      },
+      "arabic_text_female": "اللَّهُمَّ اغْفِرْ لِحَيِّنَا وَمَيِّتِنَا وَشَاهِدِنَا وَغَائِبِنَا وَصَغِيرِنَا وَكَبِيرِنَا وَذَكَرِنَا وَأُنْثَانَا اللَّهُمَّ مَنْ أَحْيَيْتَهُ مِنَّا فَأَحْيِهِ عَلَى الإِسْلاَمِ وَمَنْ تَوَفَّيْتَهُ مِنَّا فَتَوَفَّهُ عَلَى الإِيمَانِ اللَّهُمَّ لاَ تَحْرِمْنَا أَجْرَهَا وَلاَ تُضِلَّنَا بَعْدَهَا",
+      "translation_female": {
+        "so": "Alloow u dembi dhaaf kuweenna nool iyo kuweenna dhintay, kuweenna jooga iyo kuweenna maqan, yaraheenna iyo waaweyneenna, raggeenna iyo dumarkeenna. Alloow qofkii aad nooleyso Islaam ku nooleey, qofkii aad oofsatana iimaan ku oofso. Alloow ha naga reebin ajarkeeda, hana na lumin iyada ka dib.",
+        "ar": "اللهم اغفر لحيّنا وميّتنا وشاهدنا وغائبنا وصغيرنا وكبيرنا وذكرنا وأنثانا، اللهم من أحييته منا فأحيه على الإسلام ومن توفيته منا فتوفه على الإيمان، اللهم لا تحرمنا أجرها ولا تضلنا بعدها.",
+        "en": "O Allah, forgive our living and our dead, those present and those absent, our young and our old, our males and our females. O Allah, whoever of us You keep alive, keep alive upon Islam, and whoever of us You take, take upon faith. O Allah, do not deprive us of her reward and do not let us go astray after her."
       }
     },
     {
-      "content_version": 1,
-      "last_updated": "2026-11-26",
+      "content_version": 2,
+      "last_updated": "2026-11-27",
       "gender": "both",
       "id": "dua.child",
       "context": "janazah_prayer",
@@ -205,6 +223,12 @@
         "status": "draft",
         "reviewers": [],
         "notes": "Athar; English/Somali rendering of \"farat\" needs review."
+      },
+      "arabic_text_female": "اللَّهُمَّ اجْعَلْهَا لَنَا فَرَطًا وَسَلَفًا وَأَجْرًا",
+      "translation_female": {
+        "so": "Alloow ka dhig mid noo hor maray (oo noo diyaariya khayr), mid na horreeyay, iyo ajar.",
+        "ar": "اللهم اجعلها لنا فرطًا وسلفًا وأجرًا.",
+        "en": "O Allah, make her for us one who goes ahead, a forerunner, and a reward."
       }
     },
     {

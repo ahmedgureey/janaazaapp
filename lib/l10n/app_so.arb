@@ -1,6 +1,6 @@
 {
   "@@locale": "so",
-  "appName": "Hagidda Janaasada",
+  "appName": "Hagaha Janaasada",
   "appTagline": "Hagaha diyaarinta janaasada",
   "navGuide": "Hagaha",
   "navDuas": "Ducooyinka",
@@ -71,7 +71,7 @@
   "textSizePreview": "Qoraalku sidan ayuu u muuqan doonaa.",
   "settingsInformation": "Macluumaad",
   "about": "Ku saabsan",
-  "aboutBody": "Hagidda Janaasada waa hage bilaash ah oo qoysaska iyo mutadawiciinta ku caawiya diyaarinta janaasada, tallaabo-tallaabo.",
+  "aboutBody": "Hagaha Janaasada waa hage bilaash ah oo qoysaska iyo mutadawiciinta ku caawiya diyaarinta janaasada, tallaabo-tallaabo.",
   "disclaimerTitle": "Ogeysiis",
   "disclaimerBody": "App-kani waa hage guud. Haddii xaaladdu gaar tahay, la tasho sheekh ama imaam aad ku kalsoon tahay.",
   "privacyNote": "Xog lagama ururiyo. Uma baahnid internet ama is-diiwaangelin.",
@@ -148,8 +148,12 @@
   "@referencesSubtitle": {
     "description": "Subtitle of the References entry on the Home screen"
   },
-  "duaGenderTitle": "Ragga iyo dumarka: farqiga",
-  "@duaGenderTitle": {
-    "description": "Title of the collapsible panel on a dua explaining how the wording differs for a male and a female deceased"
+  "duasGenderMen": "Rag",
+  "duasGenderWomen": "Dumar",
+  "@duasGenderMen": {
+    "description": "Duas tab: show the wording for a male deceased"
+  },
+  "@duasGenderWomen": {
+    "description": "Duas tab: show the wording for a female deceased"
   }
 }

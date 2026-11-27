@@ -1,6 +1,6 @@
 {
   "@@locale": "ar",
-  "appName": "Hagidda Janaasada",
+  "appName": "Hagaha Janaasada",
   "appTagline": "دليل تجهيز الجنازة خطوة بخطوة",
   "navGuide": "الدليل",
   "navDuas": "الأدعية",
@@ -54,7 +54,7 @@
   "textSizePreview": "سيظهر النص بهذا الحجم.",
   "settingsInformation": "معلومات",
   "about": "حول التطبيق",
-  "aboutBody": "تطبيق Hagidda Janaasada دليل مجاني يساعد الأسر والمتطوعين على تجهيز الجنازة خطوة بخطوة.",
+  "aboutBody": "تطبيق Hagaha Janaasada دليل مجاني يساعد الأسر والمتطوعين على تجهيز الجنازة خطوة بخطوة.",
   "disclaimerTitle": "تنبيه",
   "disclaimerBody": "هذا التطبيق دليل عام. في الحالات الخاصة، استشر عالمًا أو إمامًا تثق به.",
   "privacyNote": "لا نجمع أي بيانات. لا يتطلب إنترنت أو تسجيلًا.",
@@ -108,5 +108,6 @@
   "relatedDuas": "أدعية ذات صلة",
   "nextStage": "المرحلة التالية",
   "referencesSubtitle": "الكتب والأحاديث المستشهد بها",
-  "duaGenderTitle": "الفرق بين الرجل والمرأة"
+  "duasGenderMen": "رجل",
+  "duasGenderWomen": "امرأة"
 }

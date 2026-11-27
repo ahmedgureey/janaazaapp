@@ -1,6 +1,7 @@
 # Hagidda Janaasada — Data Model
 
 > **Implementation status (independent audit, 2026-11-27).** The body below is the Phase 1 plan; the implemented schema is version 2 (see the Phase 3 note and `DATABASE_SCHEMA.md`).
+> **Dua (2026-11-27):** optional `arabic_text_female` and `translation_female` (so/ar/en) for duas whose wording differs for a female deceased.
 > - **IDs:** descriptive, e.g. `ghusl.who_washes.male`, not `ghusl.m.003`.
 > - **Categories:** an enum in code; there is no `categories.json`.
 > - **Illustrations:** SVG, not WebP; no fonts are bundled.

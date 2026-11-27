@@ -7,7 +7,6 @@ import '../../core/theme/app_spacing.dart';
 import '../components/app_card.dart';
 import '../components/app_logo.dart';
 import '../components/app_top_bar.dart';
-import '../components/content_updates_card.dart';
 import '../components/content_widgets.dart';
 import '../components/language_selector.dart';
 import '../components/page_body.dart';
@@ -103,10 +102,6 @@ class SettingsScreen extends StatelessWidget {
               ],
             ),
           ),
-          const SizedBox(height: AppSpacing.xl),
-
-          SectionHeader(l.updatesTitle),
-          const ContentUpdatesCard(),
           const SizedBox(height: AppSpacing.xl),
 
           SectionHeader(l.settingsInformation),

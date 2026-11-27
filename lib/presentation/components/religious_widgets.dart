@@ -141,32 +141,6 @@ class DifferencesPanel extends StatelessWidget {
   }
 }
 
-/// Collapsible "Men and women" panel for a dua whose wording differs for a
-/// male and a female deceased. Shows the content's own note, unchanged.
-class GenderDifferencePanel extends StatelessWidget {
-  const GenderDifferencePanel({super.key, required this.text});
-
-  final String text;
-
-  @override
-  Widget build(BuildContext context) {
-    final t = Theme.of(context).textTheme;
-    return AppCard(
-      padding: EdgeInsets.zero,
-      child: Theme(
-        data: Theme.of(context).copyWith(dividerColor: Colors.transparent),
-        child: ExpansionTile(
-          leading: const Icon(Icons.wc_rounded),
-          title: Text(context.l10n.duaGenderTitle, style: t.titleSmall),
-          childrenPadding: const EdgeInsets.fromLTRB(AppSpacing.lg, 0, AppSpacing.lg, AppSpacing.lg),
-          expandedCrossAxisAlignment: CrossAxisAlignment.start,
-          children: [Text(text, style: t.bodyMedium)],
-        ),
-      ),
-    );
-  }
-}
-
 /// Labelled block for original Arabic wording.
 class OriginalTextBlock extends StatelessWidget {
   const OriginalTextBlock({super.key, required this.text, this.fontSize = 24});

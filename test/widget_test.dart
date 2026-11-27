@@ -203,19 +203,14 @@ void main() {
     }
 
     for (final lang in AppLanguage.values) {
-      testWidgets('settings shows content updates section offline (${lang.code})', (tester) async {
+      testWidgets('settings has no content-updates section (${lang.code})', (tester) async {
         final s = await _settings(locale: lang.code);
         await _pump(tester, s, _sizes[1]);
         final l = AppLocalizations.of(tester.element(find.byType(Scaffold).first));
         await tester.tap(find.text(l.navSettings));
         await tester.pumpAndSettle();
-        await _tapScrolledFind(tester, find.text(l.updatesTitle));
-        expect(find.text(l.updatesTitle), findsOneWidget);
-        await _tapScrolledFind(tester, find.text(l.updatesNever));
-        expect(find.text(l.syncNotConfigured), findsNothing, reason: "message removed on request");
-        expect(find.text(l.originBundled), findsOneWidget);
-        expect(find.text(l.updatesNever), findsOneWidget);
-        expect(find.text(l.updatesCheck), findsNothing, reason: 'no button when updates are off');
+        await _tapScrolledFind(tester, find.text(l.about));
+        expect(find.text(l.updatesTitle), findsNothing);
         expect(tester.takeException(), isNull);
       });
     }

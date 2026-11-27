@@ -10,7 +10,7 @@ class AppLocalizationsSo extends AppLocalizations {
   AppLocalizationsSo([String locale = 'so']) : super(locale);
 
   @override
-  String get appName => 'Hagidda Janaasada';
+  String get appName => 'Hagaha Janaasada';
 
   @override
   String get appTagline => 'Hagaha diyaarinta janaasada';
@@ -180,7 +180,7 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get aboutBody =>
-      'Hagidda Janaasada waa hage bilaash ah oo qoysaska iyo mutadawiciinta ku caawiya diyaarinta janaasada, tallaabo-tallaabo.';
+      'Hagaha Janaasada waa hage bilaash ah oo qoysaska iyo mutadawiciinta ku caawiya diyaarinta janaasada, tallaabo-tallaabo.';
 
   @override
   String get disclaimerTitle => 'Ogeysiis';
@@ -356,5 +356,8 @@ class AppLocalizationsSo extends AppLocalizations {
   String get referencesSubtitle => 'Kutubta iyo xadiisyada laga soo xigtay';
 
   @override
-  String get duaGenderTitle => 'Ragga iyo dumarka: farqiga';
+  String get duasGenderMen => 'Rag';
+
+  @override
+  String get duasGenderWomen => 'Dumar';
 }

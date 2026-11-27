@@ -2,7 +2,7 @@
     <!-- Only used for optional content updates (see CONTENT_SYNC.md). Essential guidance never needs it. -->
     <uses-permission android:name="android.permission.INTERNET"/>
     <application
-        android:label="Hagidda Janaasada"
+        android:label="Hagaha Janaasada"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity

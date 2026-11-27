@@ -2,8 +2,8 @@
   "steps": [
     {
       "illustration_id": "preparation_talqin",
-      "content_version": 1,
-      "last_updated": "2026-11-26",
+      "content_version": 2,
+      "last_updated": "2026-11-27",
       "id": "preparation.talqin",
       "category": "preparation",
       "step_number": 1,
@@ -14,9 +14,9 @@
         "en": "Prompt the dying person with the shahadah"
       },
       "description": {
-        "so": "Marka qofku geeriyoodo, si deggan ugu xusuusi \"Laa ilaaha illallaah\" si uu u yiraahdo. Ha ku cadaadin, hana ku celcelin si uu u dhibsado.",
-        "ar": "يُلقَّن المحتضر كلمة التوحيد «لا إله إلا الله» برفق ليقولها، من غير إلحاح يُضجره.",
-        "en": "Gently prompt the dying person to say \"La ilaha illallah\", without pressing or repeating it in a way that distresses them."
+        "so": "Marka qofku geeriyoodo, si deggan ugu xusuusi \"Laa ilaaha illallaah\" si uu u yiraahdo. Ha ku cadaadin.",
+        "ar": "يُلقَّن المحتضر كلمة التوحيد «لا إله إلا الله» برفق ليقولها، من غير إلحاح.",
+        "en": "Gently prompt the dying person to say \"La ilaha illallah\", without pressing them."
       },
       "original_text": "لَقِّنُوا مَوْتَاكُمْ لاَ إِلَهَ إِلاَّ اللَّهُ",
       "classification": "mustahabb",

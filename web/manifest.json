@@ -1,11 +1,11 @@
 {
-    "name": "hagahajanazada",
-    "short_name": "hagahajanazada",
+    "name": "Hagaha Janaasada",
+    "short_name": "Hagaha",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "description": "Hagaha Janaasada – hage tallaabo-tallaabo ah oo ku saabsan diyaarinta janaasada.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [

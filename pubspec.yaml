@@ -1,5 +1,5 @@
 name: hagahajanazada
-description: "Hagidda Janaasada – hage tallaabo-tallaabo ah oo ku saabsan diyaarinta janaasada."
+description: "Hagaha Janaasada – hage tallaabo-tallaabo ah oo ku saabsan diyaarinta janaasada."
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
@@ -67,6 +67,7 @@ flutter:
   uses-material-design: true
   generate: true
   assets:
+    - assets/branding/
     - assets/content/
     - assets/illustrations/
     - assets/illustrations/ghusl/common/
