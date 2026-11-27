@@ -240,7 +240,7 @@ void main() {
       expect(find.text('Meydku waa nin mise haweeney?'), findsNothing);
     });
 
-    testWidgets('last step shows Finish and returns', (tester) async {
+    testWidgets('last step shows Finish and returns to Home', (tester) async {
       final s = await _settings(extra: {'lastGender': 'male'});
       await _pump(tester, s, _sizes[1]);
       await _tapScrolled(tester, 'Aasidda meydka');
@@ -254,7 +254,9 @@ void main() {
       }
       await tester.tap(find.text('Dhammee'));
       await tester.pumpAndSettle();
-      expect(find.text('Bilow'), findsOneWidget);
+      // Back on Home (timeline visible), not on the step list of the stage.
+      expect(find.text('Bilow'), findsNothing);
+      expect(find.text('Marka qofku dhinto'), findsOneWidget);
     });
   });
 

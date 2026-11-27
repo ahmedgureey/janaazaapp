@@ -362,4 +362,13 @@ class AppLocalizationsSo extends AppLocalizations {
   @override
   String get privacyPolicyBody =>
       'Hagidda Janaasada xog shakhsi ah ma ururiso, ma keydiso, mana la wadaagto.\n\n• Ma jiro is-diiwaangelin, koonto, xayeysiis, raadraac ama falanqeyn.\n• Luqadda, midabka shaashadda, cabbirka qoraalka iyo doorashada nin/haweeney waxaa lagu keydiyaa taleefankaaga oo kaliya.\n• Nuxurka oo dhan wuxuu ku jiraa app-ka, internet la\'aanna wuu shaqeeyaa.\n• Haddii cusboonaysiinta online la shido, app-ku wuxuu soo dejiyaa faylal nuxur ah oo guud. Codsiyadaas kuma jiraan xog shakhsi ah; sida codsi kasta oo internet ah, adeegga martigeliyaha wuxuu arki karaa ciwaanka IP-ga.\n\nSu\'aalo: la xiriir horumariyaha adigoo isticmaalaya macluumaadka bogga dukaanka.';
+
+  @override
+  String get relatedDuas => 'Ducooyinka la xiriira';
+
+  @override
+  String get nextStage => 'Qaybta xigta';
+
+  @override
+  String get referencesSubtitle => 'Kutubta iyo xadiisyada laga soo xigtay';
 }

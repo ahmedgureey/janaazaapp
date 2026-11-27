@@ -10,8 +10,8 @@ import '../components/content_widgets.dart';
 import '../components/page_body.dart';
 import '../components/selection_cards.dart';
 import '../labels.dart';
-import 'category_overview_screen.dart';
-import 'gender_selection_sheet.dart';
+import '../navigation.dart';
+import 'references_screen.dart';
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
@@ -66,6 +66,22 @@ class HomeScreen extends StatelessWidget {
                 ),
             ],
           ),
+          // The single entry point to all sources: references are part of the
+          // guidance, so they live here rather than under Settings.
+          const SizedBox(height: AppSpacing.xl),
+          SectionHeader(l.settingsInformation),
+          AppGroup(
+            children: [
+              LinkRow(
+                icon: Icons.menu_book_outlined,
+                title: l.references,
+                subtitle: l.referencesSubtitle,
+                onTap: () => Navigator.of(context).push(
+                  MaterialPageRoute<void>(builder: (_) => const ReferencesScreen()),
+                ),
+              ),
+            ],
+          ),
         ],
       ),
     );
@@ -82,19 +98,4 @@ class HomeScreen extends StatelessWidget {
     final count = settings.content.stepsFor(category, gender ?? Gender.male).length;
     return count == 0 ? null : context.l10n.stepsCount(count);
   }
-}
-
-/// Opens a category, asking for the deceased's gender first when the
-/// category has gender-specific steps and no choice has been made yet.
-Future<void> openCategory(BuildContext context, GuidanceCategory category) async {
-  final settings = AppScope.read(context);
-  if (settings.content.hasGenderVariants(category) && settings.gender == null) {
-    final chosen = await showGenderSelectionSheet(context, current: null);
-    if (chosen == null || !context.mounted) return;
-    settings.setGender(chosen);
-  }
-  if (!context.mounted) return;
-  await Navigator.of(context).push(
-    MaterialPageRoute<void>(builder: (_) => CategoryOverviewScreen(category: category)),
-  );
 }

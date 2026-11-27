@@ -141,6 +141,60 @@ class StepRow extends StatelessWidget {
   }
 }
 
+/// A link to another place in the app (a related dua, the next stage, the
+/// references): icon, text label and chevron, so the action never relies on
+/// the icon alone. Same proportions as [StepRow]; used inside an [AppGroup].
+class LinkRow extends StatelessWidget {
+  const LinkRow({super.key, required this.icon, required this.title, this.subtitle, required this.onTap});
+
+  final IconData icon;
+  final String title;
+  final String? subtitle;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final t = Theme.of(context).textTheme;
+    final scheme = Theme.of(context).colorScheme;
+    return MergeSemantics(
+      child: Semantics(
+        button: true,
+        child: InkWell(
+          onTap: onTap,
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(minHeight: 56),
+            child: Padding(
+              padding: const EdgeInsets.symmetric(horizontal: AppSpacing.lg, vertical: AppSpacing.md),
+              child: Row(
+                children: [
+                  Container(
+                    width: 32,
+                    height: 32,
+                    decoration: BoxDecoration(color: scheme.primaryContainer, shape: BoxShape.circle),
+                    child: Icon(icon, size: AppIconSize.sm, color: scheme.onPrimaryContainer),
+                  ),
+                  const SizedBox(width: AppSpacing.lg),
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(title, style: t.bodyLarge?.copyWith(height: 1.35)),
+                        if (subtitle != null) Text(subtitle!, style: t.bodySmall),
+                      ],
+                    ),
+                  ),
+                  const SizedBox(width: AppSpacing.sm),
+                  Icon(Icons.chevron_right_rounded, size: AppIconSize.md, color: scheme.onSurfaceVariant),
+                ],
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
 /// One of the two equal-size options in the male/female selection.
 class GenderOptionCard extends StatelessWidget {
   const GenderOptionCard({

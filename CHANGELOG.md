@@ -4,6 +4,15 @@ All notable changes. Versions follow `pubspec.yaml` (app) and `assets/content/ma
 
 ## [1.0.0+1] — unreleased (release candidate, NOT approved for publishing)
 
+### Navigation and user-journey optimization (2026-11-27)
+- **Next stage:** the last step of a stage links straight to the first step of the next stage (Back: that stage's list → Home).
+- **Finish** on the last step returns to Home instead of the step list just read.
+- **Related duas:** steps and stage lists link to the dua narrated in the same hadith (derived from existing references; no data change), opening the single authoritative dua card.
+- **References** moved from Settings to Home (one entry point).
+- **System Back** on the Duas or Settings tab returns to the Guide tab instead of closing the app.
+- Finish button shows the full word on narrow phones (icon removed).
+- **Tests:** 122 passing (10 new navigation tests).
+
 ### Somali language refinement (2026-11-27)
 - **UI text:** clearer Somali labels (Hagaha, Ducooyinka, Dejinta, Kafanidda meydka, Aasidda meydka, Kii hore, Midabka shaashadda, Taleefanka); shorter, plainer sync, privacy, disclaimer and review-banner messages; fixed a doubled word ("ah ah") in the privacy policy.
 - **Content (Somali fields only):** grammar, spelling (`ka dib`, `dembi`) and terminology fixes in 15 steps and 3 dua translations; Arabic, English, references and statuses unchanged. Content version `2026.11.27-1`.

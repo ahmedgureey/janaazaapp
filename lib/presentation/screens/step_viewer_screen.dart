@@ -10,8 +10,12 @@ import '../components/content_widgets.dart';
 import '../components/page_body.dart';
 import '../components/step_progress_indicator.dart';
 import '../labels.dart';
-import 'category_overview_screen.dart';
+import '../components/app_card.dart';
 import '../components/religious_widgets.dart';
+import '../components/selection_cards.dart';
+import '../navigation.dart';
+import 'category_overview_screen.dart';
+import 'duas_screen.dart';
 
 /// One step per page: illustration, title, instruction, optional Arabic text,
 /// note and references. Swipe or use Previous / Next.
@@ -73,7 +77,10 @@ class _StepViewerScreenState extends State<StepViewerScreen> {
               controller: _pager,
               itemCount: steps.length,
               onPageChanged: (i) => setState(() => _index = i),
-              itemBuilder: (_, i) => _StepPage(step: steps[i]),
+              itemBuilder: (_, i) => _StepPage(
+                step: steps[i],
+                next: i == steps.length - 1 ? nextStage(widget.category) : null,
+              ),
             ),
           ),
         ],
@@ -104,9 +111,13 @@ class _StepViewerScreenState extends State<StepViewerScreen> {
                   Expanded(
                     child: AppButton(
                       label: isLast ? l.finish : l.next,
-                      icon: isLast ? Icons.check_rounded : Icons.arrow_forward_rounded,
+                      // No icon on the last step so the full word fits on
+                      // narrow phones (it was cut to "Dhamm…" at 375 px).
+                      icon: isLast ? null : Icons.arrow_forward_rounded,
                       iconAfter: true,
-                      onPressed: isLast ? () => Navigator.pop(context) : () => _go(index + 1),
+                      // Finishing a stage returns to Home, where the whole
+                      // journey is visible, instead of the step list just read.
+                      onPressed: isLast ? () => backToHome(context) : () => _go(index + 1),
                     ),
                   ),
                 ],
@@ -120,13 +131,18 @@ class _StepViewerScreenState extends State<StepViewerScreen> {
 }
 
 class _StepPage extends StatelessWidget {
-  const _StepPage({required this.step});
+  const _StepPage({required this.step, this.next});
 
   final GuidanceStep step;
 
+  /// On the last step of a stage: the stage that follows, offered as a link.
+  final GuidanceCategory? next;
+
   @override
   Widget build(BuildContext context) {
+    final l = context.l10n;
     final lang = AppScope.of(context).language.code;
+    final related = AppScope.of(context).content.relatedDuas(step);
     final t = Theme.of(context).textTheme;
 
     return PageBody(
@@ -159,9 +175,39 @@ class _StepPage extends StatelessWidget {
             const SizedBox(height: AppSpacing.xl),
             DifferencesPanel(differences: step.differences!),
           ],
+          // The dua from the same hadith: one tap to its full text, Arabic and
+          // meaning in the Duas section, instead of repeating it here.
+          if (related.isNotEmpty) ...[
+            const SizedBox(height: AppSpacing.xl),
+            SectionHeader(l.relatedDuas),
+            AppGroup(
+              children: [
+                for (final d in related)
+                  LinkRow(
+                    icon: Icons.menu_book_outlined,
+                    title: d.title.resolve(lang),
+                    onTap: () => DuasScreen.open(context, [d]),
+                  ),
+              ],
+            ),
+          ],
           if (step.sourceRefs.isNotEmpty) ...[
             const SizedBox(height: AppSpacing.xl),
             SourceList(refs: step.sourceRefs),
+          ],
+          if (next case final n?) ...[
+            const SizedBox(height: AppSpacing.xl),
+            SectionHeader(l.nextStage),
+            AppGroup(
+              children: [
+                LinkRow(
+                  icon: n.icon,
+                  title: n.title(l),
+                  subtitle: n.subtitle(l),
+                  onTap: () => openCategory(context, n, continueJourney: true),
+                ),
+              ],
+            ),
           ],
         ],
       ),

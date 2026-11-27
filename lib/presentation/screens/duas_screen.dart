@@ -13,32 +13,46 @@ import '../components/religious_widgets.dart';
 
 /// Duas grouped by context. Each dua is shown in full inline (Arabic first,
 /// then meaning and source), so no separate detail screen is needed.
+///
+/// With [only], the same authoritative cards are shown for a subset (the duas
+/// a guidance step links to) as a pushed page with a back button, so the text
+/// lives in one place and steps link to it instead of repeating it.
 class DuasScreen extends StatelessWidget {
-  const DuasScreen({super.key});
+  const DuasScreen({super.key, this.only, this.title});
+
+  final List<Dua>? only;
+  final String? title;
+
+  /// Opens the given duas as a page on top of the current screen.
+  static Future<void> open(BuildContext context, List<Dua> duas, {String? title}) =>
+      Navigator.of(context).push(
+        MaterialPageRoute<void>(builder: (_) => DuasScreen(only: duas, title: title)),
+      );
 
   @override
   Widget build(BuildContext context) {
     final l = context.l10n;
     final settings = AppScope.of(context);
-    final duas = settings.content.duas();
+    final duas = only ?? settings.content.duas();
+    final pushed = only != null;
 
     final grouped = <DuaContext, List<Dua>>{
       for (final c in DuaContext.values)
         if (duas.any((d) => d.context == c)) c: duas.where((d) => d.context == c).toList(),
     };
 
-    return PageBody(
+    final list = PageBody(
       child: ListView(
-        padding: const EdgeInsets.fromLTRB(
-          AppSpacing.gutter, AppSpacing.xl, AppSpacing.gutter, AppSpacing.xxl,
+        padding: EdgeInsets.fromLTRB(
+          AppSpacing.gutter, pushed ? AppSpacing.sm : AppSpacing.xl, AppSpacing.gutter, AppSpacing.xxl,
         ),
         children: [
-          PageHeader(title: l.duasTitle, subtitle: l.duasIntro),
+          if (!pushed) PageHeader(title: l.duasTitle, subtitle: l.duasIntro),
           if (settings.content.showsUnapproved) ...[
-            const SizedBox(height: AppSpacing.xl),
+            if (!pushed) const SizedBox(height: AppSpacing.xl),
             const ReviewBanner(),
           ],
-          const SizedBox(height: AppSpacing.xxl),
+          SizedBox(height: pushed ? AppSpacing.xl : AppSpacing.xxl),
           if (grouped.isEmpty)
             EmptyState(
               icon: Icons.menu_book_outlined,
@@ -56,6 +70,8 @@ class DuasScreen extends StatelessWidget {
         ],
       ),
     );
+    if (!pushed) return list;
+    return Scaffold(appBar: AppTopBar(title: title ?? l.duasTitle), body: list);
   }
 }
 

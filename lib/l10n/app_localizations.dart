@@ -759,6 +759,24 @@ abstract class AppLocalizations {
   /// In so, this message translates to:
   /// **'Hagidda Janaasada xog shakhsi ah ma ururiso, ma keydiso, mana la wadaagto.\n\n• Ma jiro is-diiwaangelin, koonto, xayeysiis, raadraac ama falanqeyn.\n• Luqadda, midabka shaashadda, cabbirka qoraalka iyo doorashada nin/haweeney waxaa lagu keydiyaa taleefankaaga oo kaliya.\n• Nuxurka oo dhan wuxuu ku jiraa app-ka, internet la\'aanna wuu shaqeeyaa.\n• Haddii cusboonaysiinta online la shido, app-ku wuxuu soo dejiyaa faylal nuxur ah oo guud. Codsiyadaas kuma jiraan xog shakhsi ah; sida codsi kasta oo internet ah, adeegga martigeliyaha wuxuu arki karaa ciwaanka IP-ga.\n\nSu\'aalo: la xiriir horumariyaha adigoo isticmaalaya macluumaadka bogga dukaanka.'**
   String get privacyPolicyBody;
+
+  /// Heading/link on a step or category to duas that come from the same hadith
+  ///
+  /// In so, this message translates to:
+  /// **'Ducooyinka la xiriira'**
+  String get relatedDuas;
+
+  /// Link at the end of a category to the next stage of the funeral
+  ///
+  /// In so, this message translates to:
+  /// **'Qaybta xigta'**
+  String get nextStage;
+
+  /// Subtitle of the References entry on the Home screen
+  ///
+  /// In so, this message translates to:
+  /// **'Kutubta iyo xadiisyada laga soo xigtay'**
+  String get referencesSubtitle;
 }
 
 class _AppLocalizationsDelegate

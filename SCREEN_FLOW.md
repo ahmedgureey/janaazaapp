@@ -7,6 +7,7 @@
 > - **Gender choice:** remembered across restarts, not just for the session. It can be changed from the category overview, not from inside the step viewer.
 > - **Navigation:** a bottom navigation bar with Guide, Duas and Settings.
 > - **Settings:** added a content-updates section and a privacy policy entry.
+> - **Navigation update (2026-11-27):** References open from Home (removed from Settings); a step and its stage list link to the dua from the same hadith; the last step offers the next stage and "Finish" returns to Home; system Back on Duas/Settings returns to the Guide tab. See NAVIGATION_OPTIMIZATION_REPORT.md.
 > - **Splash:** a short Dart animation (about 1.05 s).
 
 

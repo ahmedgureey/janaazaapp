@@ -364,4 +364,13 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get privacyPolicyBody =>
       'Hagidda Janaasada does not collect, store or share any personal data.\n\n• No registration, accounts, advertising, tracking or analytics.\n• Your language, theme, text size and male/female choice are stored only on your device.\n• All guidance is built into the app and works offline.\n• If online updates are enabled, the app downloads public content files. These requests contain no personal data; as with any internet request, the hosting service can see your IP address.\n\nQuestions: contact the developer using the details on the store page.';
+
+  @override
+  String get relatedDuas => 'Related duas';
+
+  @override
+  String get nextStage => 'Next stage';
+
+  @override
+  String get referencesSubtitle => 'Books and hadiths cited';
 }

@@ -11,7 +11,6 @@ import '../components/content_updates_card.dart';
 import '../components/content_widgets.dart';
 import '../components/language_selector.dart';
 import '../components/page_body.dart';
-import 'references_screen.dart';
 
 /// Settings: Language · Appearance · Information. No account options.
 class SettingsScreen extends StatelessWidget {
@@ -99,15 +98,6 @@ class SettingsScreen extends StatelessWidget {
             padding: EdgeInsets.zero,
             child: Column(
               children: [
-                ListTile(
-                  leading: const Icon(Icons.menu_book_outlined),
-                  title: Text(l.references),
-                  trailing: const Icon(Icons.chevron_right_rounded),
-                  onTap: () => Navigator.of(context).push(
-                    MaterialPageRoute<void>(builder: (_) => const ReferencesScreen()),
-                  ),
-                ),
-                const Divider(indent: 56),
                 ListTile(
                   leading: const Icon(Icons.info_outline_rounded),
                   title: Text(l.about),
