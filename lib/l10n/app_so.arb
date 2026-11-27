@@ -74,7 +74,7 @@
   "aboutBody": "Hagaha Janaasada waa hage bilaash ah oo qoysaska iyo mutadawiciinta ku caawiya diyaarinta janaasada, tallaabo-tallaabo.",
   "disclaimerTitle": "Ogeysiis",
   "disclaimerBody": "App-kani waa hage guud. Haddii xaaladdu gaar tahay, la tasho sheekh ama imaam aad ku kalsoon tahay.",
-  "privacyNote": "Xog lagama ururiyo. Uma baahnid internet ama is-diiwaangelin.",
+  "privacyNote": "Internet iyo internet la'aan wuu ku shaqeeyaa.",
   "appVersion": "Nooca {version}",
   "@appVersion": {
     "placeholders": {
@@ -155,5 +155,34 @@
   },
   "@duasGenderWomen": {
     "description": "Duas tab: show the wording for a female deceased"
+  },
+  "ifWoman": "Haddii ay haweeney tahay",
+  "ifMan": "Haddii uu nin yahay",
+  "genderDifferencesTitle": "Farqiga ragga iyo dumarka",
+  "genderDifferencesCount": "{count, plural, =1{1 meel} other{{count} meelood}}",
+  "genderOnlyWomen": "Ma jiro (dumarka oo keliya)",
+  "genderOnlyMen": "Ma jiro (ragga oo keliya)",
+  "@ifWoman": {
+    "description": "Heading of the box on a step that shows the woman's version"
+  },
+  "@ifMan": {
+    "description": "Heading of the box on a step that shows the man's version"
+  },
+  "@genderDifferencesTitle": {
+    "description": "Card on a stage list listing where men and women differ"
+  },
+  "@genderDifferencesCount": {
+    "description": "Number of differences",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@genderOnlyWomen": {
+    "description": "Man column when a step exists only for women"
+  },
+  "@genderOnlyMen": {
+    "description": "Woman column when a step exists only for men"
   }
 }

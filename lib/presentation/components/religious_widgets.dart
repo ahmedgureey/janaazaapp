@@ -141,6 +141,110 @@ class DifferencesPanel extends StatelessWidget {
   }
 }
 
+/// The other gender's version of a step, shown under the instruction so the
+/// difference is clear without switching (e.g. on "Who washes a man?" it shows
+/// who washes a woman).
+class OtherGenderBlock extends StatelessWidget {
+  const OtherGenderBlock({super.key, required this.step});
+
+  /// The counterpart step (the other gender).
+  final GuidanceStep step;
+
+  @override
+  Widget build(BuildContext context) {
+    final l = context.l10n;
+    final lang = AppScope.of(context).language.code;
+    final t = Theme.of(context).textTheme;
+    final scheme = Theme.of(context).colorScheme;
+    final female = step.gender == Gender.female;
+    return Container(
+      width: double.infinity,
+      padding: AppSpacing.card,
+      decoration: BoxDecoration(
+        color: scheme.surfaceContainerLow,
+        borderRadius: AppRadii.mdAll,
+        border: Border.all(color: scheme.outlineVariant),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(
+            children: [
+              Icon(female ? Icons.woman_rounded : Icons.man_rounded, size: AppIconSize.md, color: scheme.primary),
+              const SizedBox(width: AppSpacing.sm),
+              Expanded(
+                child: Semantics(
+                  header: true,
+                  child: Text(female ? l.ifWoman : l.ifMan, style: t.labelLarge?.copyWith(color: scheme.primary)),
+                ),
+              ),
+            ],
+          ),
+          const SizedBox(height: AppSpacing.sm),
+          Text(step.title.resolve(lang), style: t.titleSmall),
+          const SizedBox(height: AppSpacing.xs),
+          Text(step.description.resolve(lang), style: t.bodyMedium),
+          if (step.originalText != null) ...[
+            const SizedBox(height: AppSpacing.md),
+            ArabicText(step.originalText!, fontSize: 20),
+          ],
+        ],
+      ),
+    );
+  }
+}
+
+/// All men/women differences of a stage, side by side ("Nin" / "Haweeney"),
+/// on the stage's step list. Collapsed by default.
+class GenderDifferencesCard extends StatelessWidget {
+  const GenderDifferencesCard({super.key, required this.differences});
+
+  final List<(GuidanceStep?, GuidanceStep?)> differences;
+
+  @override
+  Widget build(BuildContext context) {
+    final l = context.l10n;
+    final lang = AppScope.of(context).language.code;
+    final t = Theme.of(context).textTheme;
+    final scheme = Theme.of(context).colorScheme;
+    Widget side(String who, GuidanceStep? s, String onlyOther) => Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text(who, style: t.labelLarge?.copyWith(color: scheme.primary)),
+            const SizedBox(height: AppSpacing.xxs),
+            if (s == null)
+              Text(onlyOther, style: t.bodyMedium?.copyWith(color: scheme.onSurfaceVariant))
+            else ...[
+              Text(s.title.resolve(lang), style: t.titleSmall),
+              const SizedBox(height: AppSpacing.xxs),
+              Text(s.description.resolve(lang), style: t.bodyMedium),
+            ],
+          ],
+        );
+    return AppCard(
+      padding: EdgeInsets.zero,
+      child: Theme(
+        data: Theme.of(context).copyWith(dividerColor: Colors.transparent),
+        child: ExpansionTile(
+          leading: const Icon(Icons.wc_rounded),
+          title: Text(l.genderDifferencesTitle, style: t.titleSmall),
+          subtitle: Text(l.genderDifferencesCount(differences.length), style: t.bodySmall),
+          childrenPadding: const EdgeInsets.fromLTRB(AppSpacing.lg, 0, AppSpacing.lg, AppSpacing.lg),
+          expandedCrossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            for (var i = 0; i < differences.length; i++) ...[
+              if (i > 0) const Divider(height: AppSpacing.xxl),
+              side(l.genderMale, differences[i].$1, l.genderOnlyWomen),
+              const SizedBox(height: AppSpacing.md),
+              side(l.genderFemale, differences[i].$2, l.genderOnlyMen),
+            ],
+          ],
+        ),
+      ),
+    );
+  }
+}
+
 /// Labelled block for original Arabic wording.
 class OriginalTextBlock extends StatelessWidget {
   const OriginalTextBlock({super.key, required this.text, this.fontSize = 24});

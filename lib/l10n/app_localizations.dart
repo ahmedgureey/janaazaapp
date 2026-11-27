@@ -445,7 +445,7 @@ abstract class AppLocalizations {
   /// No description provided for @privacyNote.
   ///
   /// In so, this message translates to:
-  /// **'Xog lagama ururiyo. Uma baahnid internet ama is-diiwaangelin.'**
+  /// **'Internet iyo internet la\'aan wuu ku shaqeeyaa.'**
   String get privacyNote;
 
   /// No description provided for @appVersion.
@@ -759,6 +759,42 @@ abstract class AppLocalizations {
   /// In so, this message translates to:
   /// **'Dumar'**
   String get duasGenderWomen;
+
+  /// Heading of the box on a step that shows the woman's version
+  ///
+  /// In so, this message translates to:
+  /// **'Haddii ay haweeney tahay'**
+  String get ifWoman;
+
+  /// Heading of the box on a step that shows the man's version
+  ///
+  /// In so, this message translates to:
+  /// **'Haddii uu nin yahay'**
+  String get ifMan;
+
+  /// Card on a stage list listing where men and women differ
+  ///
+  /// In so, this message translates to:
+  /// **'Farqiga ragga iyo dumarka'**
+  String get genderDifferencesTitle;
+
+  /// Number of differences
+  ///
+  /// In so, this message translates to:
+  /// **'{count, plural, =1{1 meel} other{{count} meelood}}'**
+  String genderDifferencesCount(int count);
+
+  /// Man column when a step exists only for women
+  ///
+  /// In so, this message translates to:
+  /// **'Ma jiro (dumarka oo keliya)'**
+  String get genderOnlyWomen;
+
+  /// Woman column when a step exists only for men
+  ///
+  /// In so, this message translates to:
+  /// **'Ma jiro (ragga oo keliya)'**
+  String get genderOnlyMen;
 }
 
 class _AppLocalizationsDelegate

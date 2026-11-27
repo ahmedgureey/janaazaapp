@@ -57,7 +57,7 @@
   "aboutBody": "Hagaha Janaasada is a free guide that helps families and volunteers prepare a funeral, step by step.",
   "disclaimerTitle": "Disclaimer",
   "disclaimerBody": "This app is a general guide. For specific situations, consult a scholar or imam you trust.",
-  "privacyNote": "No data is collected. No internet or sign-up needed.",
+  "privacyNote": "Works with or without internet.",
   "appVersion": "Version {version}",
   "categoryPreparationTitle": "At the time of death",
   "categoryPreparationSubtitle": "What to do first",
@@ -109,5 +109,11 @@
   "nextStage": "Next stage",
   "referencesSubtitle": "Books and hadiths cited",
   "duasGenderMen": "Man",
-  "duasGenderWomen": "Woman"
+  "duasGenderWomen": "Woman",
+  "ifWoman": "If the deceased is a woman",
+  "ifMan": "If the deceased is a man",
+  "genderDifferencesTitle": "Differences for men and women",
+  "genderDifferencesCount": "{count, plural, =1{1 difference} other{{count} differences}}",
+  "genderOnlyWomen": "None (women only)",
+  "genderOnlyMen": "None (men only)"
 }

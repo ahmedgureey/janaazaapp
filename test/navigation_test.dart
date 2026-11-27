@@ -227,4 +227,43 @@ void main() {
     expect(find.text('Siyaasadda asturnaanta'), findsNothing);
     expect(find.text('Ku saabsan'), findsOneWidget);
   });
+
+  test('men/women differences come straight from the gender-specific steps', () {
+    final repo = loadPack(showUnapproved: true);
+    GuidanceStep step(String id) => repo.allSteps.firstWhere((x) => x.id == id);
+    expect(repo.counterpart(step('ghusl.who_washes.male'))?.id, 'ghusl.who_washes.female');
+    expect(repo.counterpart(step('kafan.female'))?.id, 'kafan.male');
+    expect(repo.counterpart(step('janazah.position.male'))?.id, 'janazah.position.female');
+    expect(repo.counterpart(step('ghusl.ruling')), isNull); // same for both
+    final ghusl = repo.genderDifferences(GuidanceCategory.ghusl);
+    expect(ghusl.length, 2); // who washes; hair (women only)
+    expect(ghusl[1].$1, isNull);
+    expect(ghusl[1].$2!.id, 'ghusl.female_hair');
+    expect(repo.genderDifferences(GuidanceCategory.preparation), isEmpty);
+  });
+
+  testWidgets('step "who washes a man" also shows who washes a woman', (tester) async {
+    final s = await _settings(prefs: {'lastGender': 'male'});
+    await _pump(tester, s);
+    await _tap(tester, find.text('Maydhidda meydka'));
+    await tester.tap(find.text('Bilow'));
+    await tester.pumpAndSettle();
+    await _next(tester, 1);
+    expect(find.text('Yaa maydha ninka?'), findsOneWidget);
+    await _scrollTo(tester, find.text('Haddii ay haweeney tahay'));
+    expect(find.text('Yaa maydha haweeneyda?'), findsOneWidget);
+  });
+
+  testWidgets('stage list shows where men and women differ, side by side', (tester) async {
+    final s = await _settings(prefs: {'lastGender': 'male'});
+    await _pump(tester, s);
+    await _tap(tester, find.text('Kafanidda meydka'));
+    await _tap(tester, find.text('Farqiga ragga iyo dumarka'));
+    expect(find.text('Kafanka ninka: saddex maro'), findsWidgets);
+    expect(find.text('Kafanka haweeneyda: shan maro'), findsOneWidget);
+    await tester.pageBack();
+    await tester.pumpAndSettle();
+    await _tap(tester, find.text(_home));
+    expect(find.text('Farqiga ragga iyo dumarka'), findsNothing); // no differences here
+  });
 }

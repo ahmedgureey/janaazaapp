@@ -135,6 +135,33 @@ class ContentRepository {
     return List.unmodifiable(list);
   }
 
+  /// The other gender's version of a gender-specific [step] (same stage and
+  /// position), or null when the step is the same for both.
+  GuidanceStep? counterpart(GuidanceStep step) {
+    if (step.gender == Gender.both) return null;
+    final other = step.gender == Gender.male ? Gender.female : Gender.male;
+    for (final s in _steps) {
+      if (s.category == step.category && s.stepNumber == step.stepNumber && s.gender == other && _visible(s.status)) {
+        return s;
+      }
+    }
+    return null;
+  }
+
+  /// Every place where [category] differs for men and women, in step order:
+  /// (man's step, woman's step); one side is null when only one has it
+  /// (e.g. braiding a woman's hair).
+  List<(GuidanceStep?, GuidanceStep?)> genderDifferences(GuidanceCategory category) {
+    final byNumber = <int, (GuidanceStep?, GuidanceStep?)>{};
+    for (final s in _steps) {
+      if (s.category != category || s.gender == Gender.both || !_visible(s.status)) continue;
+      final cur = byNumber[s.stepNumber] ?? (null, null);
+      byNumber[s.stepNumber] = s.gender == Gender.male ? (s, cur.$2) : (cur.$1, s);
+    }
+    final keys = byNumber.keys.toList()..sort();
+    return [for (final k in keys) byNumber[k]!];
+  }
+
   /// True when the visible steps of [category] differ for men and women.
   bool hasGenderVariants(GuidanceCategory category) =>
       _steps.any((s) => s.category == category && s.gender != Gender.both && _visible(s.status));

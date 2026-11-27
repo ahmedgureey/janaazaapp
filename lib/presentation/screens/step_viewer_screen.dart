@@ -58,7 +58,6 @@ class _StepViewerScreenState extends State<StepViewerScreen> {
     return Scaffold(
       appBar: AppTopBar(
         title: widget.category.title(l),
-        subtitle: settings.content.hasGenderVariants(widget.category) ? gender.label(l) : null,
       ),
       body: Column(
         children: [
@@ -176,6 +175,11 @@ class _StepPage extends StatelessWidget {
           if (step.note != null) ...[
             const SizedBox(height: AppSpacing.xl),
             NoteBox(text: step.note!.resolve(lang)),
+          ],
+          // Men and women differ here: show the other version too.
+          if (AppScope.of(context).content.counterpart(step) case final other?) ...[
+            const SizedBox(height: AppSpacing.xl),
+            OtherGenderBlock(step: other),
           ],
           if (step.differences != null) ...[
             const SizedBox(height: AppSpacing.xl),

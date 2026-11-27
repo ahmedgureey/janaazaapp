@@ -10,6 +10,7 @@ import '../components/app_top_bar.dart';
 import '../components/selection_cards.dart';
 import '../components/content_widgets.dart';
 import '../components/page_body.dart';
+import '../components/religious_widgets.dart';
 import '../labels.dart';
 import 'gender_selection_sheet.dart';
 import 'step_viewer_screen.dart';
@@ -31,12 +32,12 @@ class CategoryOverviewScreen extends StatelessWidget {
     final gender = effectiveGender(settings);
     final steps = settings.content.stepsFor(category, gender);
     final lang = settings.language.code;
+    final differences = settings.content.genderDifferences(category);
     final t = Theme.of(context).textTheme;
 
     return Scaffold(
       appBar: AppTopBar(
         title: category.title(l),
-        subtitle: settings.content.hasGenderVariants(category) ? gender.label(l) : null,
         actions: [
           if (settings.content.hasGenderVariants(category))
             TextButton(
@@ -82,6 +83,10 @@ class CategoryOverviewScreen extends StatelessWidget {
                         ),
                     ],
                   ),
+                  if (differences.isNotEmpty) ...[
+                    const SizedBox(height: AppSpacing.xl),
+                    GenderDifferencesCard(differences: differences),
+                  ],
                 ],
               ),
             ),

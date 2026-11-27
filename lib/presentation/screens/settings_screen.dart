@@ -164,7 +164,7 @@ class SettingsScreen extends StatelessWidget {
             const SizedBox(height: AppSpacing.lg),
             Row(
               children: [
-                Icon(Icons.lock_outline_rounded, size: 18, color: Theme.of(context).colorScheme.onSurfaceVariant),
+                Icon(Icons.wifi_off_rounded, size: 18, color: Theme.of(context).colorScheme.onSurfaceVariant),
                 const SizedBox(width: AppSpacing.sm),
                 Expanded(child: Text(l.privacyNote, style: t.bodySmall)),
               ],

@@ -57,7 +57,7 @@
   "aboutBody": "تطبيق Hagaha Janaasada دليل مجاني يساعد الأسر والمتطوعين على تجهيز الجنازة خطوة بخطوة.",
   "disclaimerTitle": "تنبيه",
   "disclaimerBody": "هذا التطبيق دليل عام. في الحالات الخاصة، استشر عالمًا أو إمامًا تثق به.",
-  "privacyNote": "لا نجمع أي بيانات. لا يتطلب إنترنت أو تسجيلًا.",
+  "privacyNote": "يعمل مع الإنترنت وبدونه.",
   "appVersion": "الإصدار {version}",
   "categoryPreparationTitle": "عند الاحتضار والوفاة",
   "categoryPreparationSubtitle": "ما يُفعل أولًا",
@@ -109,5 +109,11 @@
   "nextStage": "المرحلة التالية",
   "referencesSubtitle": "الكتب والأحاديث المستشهد بها",
   "duasGenderMen": "رجل",
-  "duasGenderWomen": "امرأة"
+  "duasGenderWomen": "امرأة",
+  "ifWoman": "إن كانت امرأة",
+  "ifMan": "إن كان رجلاً",
+  "genderDifferencesTitle": "الفرق بين الرجل والمرأة",
+  "genderDifferencesCount": "{count, plural, =1{موضع واحد} =2{موضعان} few{{count} مواضع} other{{count} موضعًا}}",
+  "genderOnlyWomen": "لا يوجد (للنساء فقط)",
+  "genderOnlyMen": "لا يوجد (للرجال فقط)"
 }

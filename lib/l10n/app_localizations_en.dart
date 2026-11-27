@@ -195,8 +195,7 @@ class AppLocalizationsEn extends AppLocalizations {
       'This app is a general guide. For specific situations, consult a scholar or imam you trust.';
 
   @override
-  String get privacyNote =>
-      'No data is collected. No internet or sign-up needed.';
+  String get privacyNote => 'Works with or without internet.';
 
   @override
   String appVersion(String version) {
@@ -362,4 +361,30 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get duasGenderWomen => 'Woman';
+
+  @override
+  String get ifWoman => 'If the deceased is a woman';
+
+  @override
+  String get ifMan => 'If the deceased is a man';
+
+  @override
+  String get genderDifferencesTitle => 'Differences for men and women';
+
+  @override
+  String genderDifferencesCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count differences',
+      one: '1 difference',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get genderOnlyWomen => 'None (women only)';
+
+  @override
+  String get genderOnlyMen => 'None (men only)';
 }

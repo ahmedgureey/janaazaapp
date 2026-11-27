@@ -190,8 +190,7 @@ class AppLocalizationsSo extends AppLocalizations {
       'App-kani waa hage guud. Haddii xaaladdu gaar tahay, la tasho sheekh ama imaam aad ku kalsoon tahay.';
 
   @override
-  String get privacyNote =>
-      'Xog lagama ururiyo. Uma baahnid internet ama is-diiwaangelin.';
+  String get privacyNote => 'Internet iyo internet la\'aan wuu ku shaqeeyaa.';
 
   @override
   String appVersion(String version) {
@@ -360,4 +359,30 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get duasGenderWomen => 'Dumar';
+
+  @override
+  String get ifWoman => 'Haddii ay haweeney tahay';
+
+  @override
+  String get ifMan => 'Haddii uu nin yahay';
+
+  @override
+  String get genderDifferencesTitle => 'Farqiga ragga iyo dumarka';
+
+  @override
+  String genderDifferencesCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count meelood',
+      one: '1 meel',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get genderOnlyWomen => 'Ma jiro (dumarka oo keliya)';
+
+  @override
+  String get genderOnlyMen => 'Ma jiro (ragga oo keliya)';
 }
