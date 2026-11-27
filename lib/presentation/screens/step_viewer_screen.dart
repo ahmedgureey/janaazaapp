@@ -135,11 +135,13 @@ class _StepPage extends StatelessWidget {
           AppSpacing.gutter, AppSpacing.sm, AppSpacing.gutter, AppSpacing.xxl,
         ),
         children: [
-          IllustrationFrame(
-            fallbackIcon: step.category.icon,
-            illustration: AppScope.of(context).content.illustrationFor(step),
-          ),
-          const SizedBox(height: AppSpacing.xl),
+          // Show the illustration when the step has one; otherwise no empty
+          // placeholder box — the instruction starts at the top.
+          if (AppScope.of(context).content.illustrationFor(step) case final ill?) ...[
+            IllustrationFrame(fallbackIcon: step.category.icon, illustration: ill),
+            const SizedBox(height: AppSpacing.xl),
+          ] else
+            const SizedBox(height: AppSpacing.sm),
           ContentTags(status: step.status, classification: step.classification),
           const SizedBox(height: AppSpacing.md),
           Text(step.title.resolve(lang), style: t.headlineSmall),

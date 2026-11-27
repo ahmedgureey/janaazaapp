@@ -280,7 +280,7 @@ const takbirText = [
   [L('Takbiirta 1aad: Faatixada.', 'التكبيرة الأولى: الفاتحة.', '1st takbir: al-Fatihah.'), 'takbir1'],
   [L('Takbiirta 2aad: salawaadka Nebiga (scw).', 'التكبيرة الثانية: الصلاة على النبي ﷺ.', '2nd takbir: blessings on the Prophet ﷺ.'), 'takbir2'],
   [L('Takbiirta 3aad: ducada meydka.', 'التكبيرة الثالثة: الدعاء للميت.', '3rd takbir: supplication for the deceased.'), 'takbir3'],
-  [L('Takbiirta 4aad kadibna salaanta.', 'التكبيرة الرابعة ثم التسليم.', '4th takbir, then the taslim.'), 'takbir4'],
+  [L('Takbiirta 4aad ka dibna salaanta.', 'التكبيرة الرابعة ثم التسليم.', '4th takbir, then the taslim.'), 'takbir4'],
 ];
 takbirText.forEach(([cap, key], i) => add({
   id: `janazah_${key}`, folder: 'prayer', steps: [`janazah.${key}`],

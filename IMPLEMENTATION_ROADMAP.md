@@ -30,13 +30,13 @@ Goal: a running, localized, RTL-capable app with the new visual identity.
 - [x] `flutter analyze`: no issues. `flutter test`: 23/23 pass. Visual check of every screen in Somali, Arabic (RTL) and English, light and dark, via a web build.
 
 **Deferred / not done in Phase 2**
-- [ ] `git init` — still awaiting owner approval.
+- [x] `git init` — done after Phase 3 (GitHub `ahmedgureey/janaazaapp`).
 - [ ] Application ID still `com.example.hagahajanazada` — awaiting decision.
 - [ ] Bundled Arabic font (Amiri / Noto Naskh Arabic) — needs a font file download approval; system Arabic fonts used meanwhile.
 - [ ] Removal of `web/` and `windows/` — awaiting decision (web was useful for visual review).
 - [ ] Android/iOS native builds not verified in Phase 2 (correction: an Android SDK does exist at `D:\android-toolchain\sdk`; Android builds were attempted in Phase 6. iOS needs macOS).
-- [ ] App launcher icons still the Flutter default (Phase 7).
-- [ ] "Continue where you left off" (moved to Phase 3 with progress persistence).
+- [x] App launcher icons — generated from the logo in Phase 6.
+- [ ] "Continue where you left off" — **never implemented** (deferred in Phases 3, 5 and 6; listed as P3 in `RELEASE_BLOCKERS.md`).
 - [ ] Reference design and existing brand colours were not provided; a calm green/sand palette was chosen and can be swapped in `app_colors.dart`.
 
 **Exit:** app launches, language switch works live, Arabic mirrors correctly. ✅ (verified on web build + widget tests)
@@ -73,7 +73,7 @@ Goal: structured, sourced, trilingual content with a verification workflow, conn
 - [ ] 8 items remain `draft` (see `CONTENT_VERIFICATION_REPORT.md` §2).
 - [ ] Missing topics that need scholar input: tayammum, damaged bodies, infants, prayer in absentia, night or sea burial, transport abroad, mourning.
 - [ ] The 6 dorar.net references need to be read in full.
-- [ ] Progress persistence ("Continue where you left off") — moved to Phase 6.
+- [ ] Progress persistence ("Continue where you left off") — **not implemented** (see `RELEASE_BLOCKERS.md`).
 - [ ] Spreadsheet → JSON tool for content authors (optional).
 
 **Exit:** content is structured, sourced and connected; nothing unapproved reaches store users. ✅
@@ -123,7 +123,7 @@ Goal: keep everything offline and add a safe, optional update channel.
   - automatic updates (on/off), Check now, content version and origin, last successful update, status, clear status;
   - automatic check at most once per 24 h, after the first frame;
   - automatic updates apply on next launch, manual checks apply immediately.
-- [x] `tool/publish/build_pack.js`: builds an upload-ready pack and **refuses** anything not scholar-approved (verified: it currently refuses all 72 items).
+- [x] `tool/publish/build_pack.js`: builds an upload-ready pack and **refuses** anything not scholar-approved (verified: it currently reports 72 problems: all 66 items are unapproved, plus 6 unchecked Dorar references).
 - [x] Supabase design (`backend/supabase/schema.sql`, RLS roles editor/scholar/publisher) — **not deployed**.
 - [x] New dependencies: `http`, `crypto`, `path_provider`. Android `INTERNET` permission added (optional updates only).
 - [x] Docs: `OFFLINE_ARCHITECTURE.md`, `DATABASE_SCHEMA.md`, `BACKEND_ARCHITECTURE.md`, `CONTENT_SYNC.md`, `SECURITY_GUIDELINES.md`, `OFFLINE_TEST_REPORT.md`.
@@ -131,7 +131,7 @@ Goal: keep everything offline and add a safe, optional update channel.
 
 **Not done / needs approval**
 - [ ] Choose and set up a host (Supabase or GitHub Pages) — no URL is compiled in, so updates show "not set up".
-- [ ] Device tests (real airplane mode, slow network, iOS) — no device or SDK on this machine.
+- [ ] Device tests (real airplane mode, slow network, iOS) — no phone, emulator image or Mac on this machine (an Android SDK does exist; Android release builds were made in Phase 6).
 - [ ] Optional manifest signing (Ed25519) for defence against a compromised publisher account.
 - [ ] Nothing can be published until scholars approve the content.
 
@@ -169,6 +169,7 @@ Goal: keep everything offline and add a safe, optional update channel.
 | 4 Illustrations | ✅ 22 SVGs | ❌ 0 approved (each needs its step approved first) |
 | 5 Offline & sync | ✅ | Host not chosen; nothing deployed |
 | 6 QA & release prep | ✅ builds produced (debug-signed) | ❌ Blockers above → **NOT READY FOR RELEASE** |
+| Independent audit | ✅ 15 code defects fixed with tests (112 tests); docs corrected | ❌ **NO GO**, 5 P0 blockers (`RELEASE_BLOCKERS.md`); score 63/100 (`PRODUCTION_READINESS_SCORECARD.md`) |
 
 ---
 
@@ -178,12 +179,12 @@ Goal: keep everything offline and add a safe, optional update channel.
 |---|---|---|
 | Unverified or incorrect religious content shipped | **Critical** — harms users' worship and trust | Approval status + release gate + named reviewer; I never author rulings. |
 | Somali not supported by `flutter_localizations` | Crash or mixed-language widgets | Fallback delegate (Phase 2), tested. |
-| Arabic diacritics render poorly on some devices | Misreading of duas | Bundled Arabic font; device testing (Phase 4). |
+| Arabic diacritics render poorly on some devices | Misreading of duas | Bundle an Arabic font and test on devices — **still open** (system fonts used). |
 | Translation inconsistency across 3 languages | Confusing guidance | Single record holds all 3 translations; validator flags gaps. |
 | Tampered online content | Altered religious text | Checksums, optional signature, bundled fallback, updates opt-in. |
 | Scope creep (accounts, analytics, Q&A) | Delay, privacy issues | Explicitly out of scope in `REQUIREMENTS.md`. |
-| No version control | Lost work | `git init` first step of Phase 2. |
-| App-store rejection (com.example ID, missing privacy policy) | Release delay | Fixed in Phase 2 / 7. |
+| No version control | Lost work | Resolved: git + GitHub since Phase 3. |
+| App-store rejection (com.example ID, missing privacy policy) | Release delay | Privacy policy fixed in Phase 6; **the `com.example` ID is still open (P0)**. |
 
 ## 7. Decisions needed before Phase 2
 1. Official app name spelling + application/bundle ID (e.g. `so.<org>.hagiddajanaasada`).

@@ -324,11 +324,6 @@ class GuidanceStep {
   VerificationStatus get status => verification.status;
   bool appliesTo(Gender g) => gender == Gender.both || gender == g;
   bool get isApproved => status == VerificationStatus.approved;
-
-  // Compatibility with Phase 2 widgets.
-  LocalizedText get body => description;
-  LocalizedText? get notes => note;
-  String? get arabicText => originalText;
 }
 
 @immutable

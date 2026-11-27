@@ -2,9 +2,10 @@ import 'package:flutter/material.dart';
 
 import '../../core/theme/app_spacing.dart';
 import 'app_card.dart';
-import 'content_widgets.dart';
 
-/// Row tile for a guidance category on Home.
+/// One stage of the funeral journey on Home, drawn as a node on a vertical
+/// timeline so the order of the procedure (death → washing → shrouding →
+/// prayer → burial) is visible at a glance. Used inside an [AppGroup].
 class CategoryTile extends StatelessWidget {
   const CategoryTile({
     super.key,
@@ -13,6 +14,8 @@ class CategoryTile extends StatelessWidget {
     required this.subtitle,
     required this.onTap,
     this.trailingLabel,
+    this.isFirst = false,
+    this.isLast = false,
   });
 
   final IconData icon;
@@ -21,36 +24,118 @@ class CategoryTile extends StatelessWidget {
   final String? trailingLabel;
   final VoidCallback onTap;
 
+  /// Hide the connector above the first node / below the last node.
+  final bool isFirst;
+  final bool isLast;
+
+  static const double _node = 40;
+
   @override
   Widget build(BuildContext context) {
     final t = Theme.of(context).textTheme;
     final scheme = Theme.of(context).colorScheme;
-    return AppCard(
-      onTap: onTap,
-      child: Row(
-        children: [
-          IconBadge(icon: icon),
-          const SizedBox(width: AppSpacing.lg),
-          Expanded(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(title, style: t.titleMedium),
-                const SizedBox(height: AppSpacing.xxs),
-                Text(subtitle, style: t.bodySmall),
-                if (trailingLabel != null) ...[
-                  const SizedBox(height: AppSpacing.xs),
-                  Text(
-                    trailingLabel!,
-                    style: t.labelSmall?.copyWith(color: scheme.primary),
+    Widget line(bool visible) => Expanded(
+          child: Center(
+            child: Container(width: 2, color: visible ? scheme.primaryContainer : Colors.transparent),
+          ),
+        );
+
+    return MergeSemantics(
+      child: Semantics(
+        button: true,
+        child: InkWell(
+          onTap: onTap,
+          child: Padding(
+            padding: const EdgeInsets.symmetric(horizontal: AppSpacing.lg),
+            child: IntrinsicHeight(
+              child: Row(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  SizedBox(
+                    width: _node,
+                    child: Column(
+                      children: [
+                        line(!isFirst),
+                        Container(
+                          width: _node,
+                          height: _node,
+                          decoration: BoxDecoration(color: scheme.primaryContainer, shape: BoxShape.circle),
+                          child: Icon(icon, size: AppIconSize.md, color: scheme.onPrimaryContainer),
+                        ),
+                        line(!isLast),
+                      ],
+                    ),
                   ),
+                  const SizedBox(width: AppSpacing.lg),
+                  Expanded(
+                    child: Padding(
+                      padding: const EdgeInsets.symmetric(vertical: AppSpacing.lg),
+                      child: Column(
+                        mainAxisAlignment: MainAxisAlignment.center,
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Text(title, style: t.titleMedium),
+                          const SizedBox(height: AppSpacing.xxs),
+                          Text(subtitle, style: t.bodySmall),
+                          if (trailingLabel != null) ...[
+                            const SizedBox(height: AppSpacing.xs),
+                            Text(trailingLabel!, style: t.labelSmall?.copyWith(color: scheme.primary)),
+                          ],
+                        ],
+                      ),
+                    ),
+                  ),
+                  const SizedBox(width: AppSpacing.sm),
+                  Icon(Icons.chevron_right_rounded, size: AppIconSize.md, color: scheme.onSurfaceVariant),
                 ],
-              ],
+              ),
             ),
           ),
-          const SizedBox(width: AppSpacing.sm),
-          Icon(Icons.chevron_right_rounded, color: scheme.onSurfaceVariant),
-        ],
+        ),
+      ),
+    );
+  }
+}
+
+/// A numbered step row (category overview). Used inside an [AppGroup].
+class StepRow extends StatelessWidget {
+  const StepRow({super.key, required this.number, required this.title, required this.onTap});
+
+  final int number;
+  final String title;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final t = Theme.of(context).textTheme;
+    final scheme = Theme.of(context).colorScheme;
+    return MergeSemantics(
+      child: Semantics(
+        button: true,
+        child: InkWell(
+          onTap: onTap,
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(minHeight: 56),
+            child: Padding(
+              padding: const EdgeInsets.symmetric(horizontal: AppSpacing.lg, vertical: AppSpacing.md),
+              child: Row(
+                children: [
+                  Container(
+                    width: 32,
+                    height: 32,
+                    alignment: Alignment.center,
+                    decoration: BoxDecoration(color: scheme.primaryContainer, shape: BoxShape.circle),
+                    child: Text('$number', style: t.labelLarge?.copyWith(color: scheme.onPrimaryContainer)),
+                  ),
+                  const SizedBox(width: AppSpacing.lg),
+                  Expanded(child: Text(title, style: t.bodyLarge?.copyWith(height: 1.35))),
+                  const SizedBox(width: AppSpacing.sm),
+                  Icon(Icons.chevron_right_rounded, size: AppIconSize.md, color: scheme.onSurfaceVariant),
+                ],
+              ),
+            ),
+          ),
+        ),
       ),
     );
   }

@@ -16,6 +16,15 @@ val hasReleaseKey = keystorePropertiesFile.exists()
 if (hasReleaseKey) {
     keystoreProperties.load(FileInputStream(keystorePropertiesFile))
 }
+// The App Bundle is the Google Play upload artifact: never let it be built
+// with the debug key by accident. (A debug-signed APK is still allowed for
+// local testing.)
+if (!hasReleaseKey && gradle.startParameter.taskNames.any { it.contains("bundleRelease", ignoreCase = true) }) {
+    throw GradleException(
+        "Release App Bundle requires android/key.properties (see ANDROID_RELEASE_GUIDE.md). " +
+            "Refusing to produce a debug-signed bundle.",
+    )
+}
 
 android {
     // RELEASE BLOCKER: replace com.example with the final ID (ANDROID_RELEASE_GUIDE.md).

@@ -6,7 +6,7 @@ import '../components/app_logo.dart';
 import 'root_shell.dart';
 
 /// Clean splash: centred logo, app name, short fade/scale entrance,
-/// then a fade into the main shell. Total ≈ 1.4 s.
+/// then a fade into the main shell. Total ≈ 1.05 s.
 class SplashScreen extends StatefulWidget {
   const SplashScreen({super.key, this.skip = false});
 
@@ -33,7 +33,8 @@ class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderSt
       return;
     }
     _c.forward().then((_) async {
-      await Future<void>.delayed(const Duration(milliseconds: 500));
+      // Short hold only: users may urgently need guidance.
+      await Future<void>.delayed(const Duration(milliseconds: 150));
       _goHome();
     });
   }

@@ -134,7 +134,8 @@ void main() {
         timeout: const Duration(milliseconds: 300),
       );
 
-  const bundledVersion = '2026.11.26-1';
+  // Read from the bundled manifest so content-version bumps don't break tests.
+  final bundledVersion = (jsonDecode(File('assets/content/manifest.json').readAsStringSync()) as Map)['content_version'] as String;
 
   Future<bool> noStaging() async => !(await Directory('${tmp.path}/content_packs').exists()) ||
       !(await Directory('${tmp.path}/content_packs').list().any((e) => e.path.contains('staging-')));
@@ -362,5 +363,90 @@ void main() {
     expect(compareContentVersions('2026.11.26-1', '2026.11.26-1'), 0);
     expect(compareAppVersions('1.0.0', '1.2.0'), lessThan(0));
     expect(Gender.both, isNotNull); // models import used
+    // Absurdly long numbers must not throw.
+    expect(compareContentVersions('2026.12.10-${'9' * 40}', '2026.11.26-1'), greaterThan(0));
   });
+
+  group('independent audit regressions', () {
+    test('newer bundled content (app update) beats an older downloaded pack', () async {
+      await svc(FakeRemote(version: '2026.12.10-1').client()).checkAndUpdate(currentVersion: bundledVersion);
+      final newer = _ManifestOverrideBundle('2027.01.15-1');
+      final loaded = await ContentLoader.load(store: store, bundle: newer);
+      expect(loaded.origin, ContentOrigin.bundled);
+      expect(loaded.repository.manifest.contentVersion, '2027.01.15-1');
+      expect(await store.readPointer(), isNull, reason: 'outdated packs removed');
+    });
+
+    test('malformed manifest values end as rejected, never throw', () async {
+      for (final o in <Map<String, dynamic>>[
+        {'content_version': '2026.12.10-${'9' * 40}'},
+        {'content_version': '2026.12.10-1234567'},
+        {'min_app_version': '1.${'9' * 40}'},
+        {'min_app_version': 7},
+      ]) {
+        final r = await svc((FakeRemote()..manifestOverrides = o).client()).checkAndUpdate(currentVersion: bundledVersion);
+        expect(r.status, SyncStatus.rejected, reason: '$o → ${r.detail}');
+      }
+    });
+
+    test('oversized response is aborted while streaming', () async {
+      final huge = MockClient.streaming((req, _) async => http.StreamedResponse(
+            Stream.fromIterable(List.generate(400, (_) => List<int>.filled(1024, 32))),
+            200,
+          ));
+      final r = await svc(huge).checkAndUpdate(currentVersion: bundledVersion);
+      expect(r.status, SyncStatus.rejected);
+      expect(r.detail, contains('exceeds'));
+    });
+
+    test('url_path with odd characters is rejected', () async {
+      final remote = FakeRemote();
+      final b = utf8.encode('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"/>');
+      remote.assets.add({
+        'path': 'assets/illustrations/burial/burial_soil.svg',
+        'url_path': '${remote.version}/assets/%2e%2e/x.svg?y',
+        'sha256': sha256.convert(b).toString(),
+        'size': b.length,
+      });
+      final r = await svc(remote.client()).checkAndUpdate(currentVersion: bundledVersion);
+      expect(r.status, SyncStatus.rejected);
+    });
+
+    test('assets differing only by letter case are rejected', () async {
+      final b = utf8.encode('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"/>');
+      final remote = FakeRemote()
+        ..addAsset('assets/illustrations/burial/a.svg', b)
+        ..addAsset('assets/illustrations/burial/A.svg', b);
+      final r = await svc(remote.client()).checkAndUpdate(currentVersion: bundledVersion);
+      expect(r.status, SyncStatus.rejected);
+      expect(r.detail, contains('duplicate'));
+    });
+
+    test('a tampered downloaded illustration invalidates the pack at startup', () async {
+      final remote = FakeRemote();
+      final svg = utf8.encode('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"><rect width="1" height="1"/></svg>');
+      remote.addAsset('assets/illustrations/burial/burial_soil.svg', svg);
+      expect((await svc(remote.client()).checkAndUpdate(currentVersion: bundledVersion)).status, SyncStatus.updated);
+      File('${store.packDir(remote.version).path}/assets/illustrations/burial/burial_soil.svg')
+          .writeAsStringSync('<svg>tampered</svg>');
+      final loaded = await ContentLoader.load(store: store, bundle: bundle);
+      expect(loaded.origin, ContentOrigin.bundled);
+    });
+  });
+}
+
+/// Serves real assets, but reports a newer bundled content_version.
+class _ManifestOverrideBundle extends DiskBundle {
+  _ManifestOverrideBundle(this.version);
+  final String version;
+
+  @override
+  Future<String> loadString(String key, {bool cache = true}) async {
+    if (key == 'assets/content/manifest.json') {
+      final m = jsonDecode(File(key).readAsStringSync()) as Map<String, dynamic>;
+      m['content_version'] = version;
+      return jsonEncode(m);
+    }
+    return super.loadString(key, cache: cache);
+  }
 }

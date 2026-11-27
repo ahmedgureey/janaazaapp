@@ -1,5 +1,15 @@
 # Hagidda Janaasada — Screen Flow
 
+> **Implementation status (independent audit, 2026-11-27).** This is the original Phase 1 plan. Differences in the built app:
+> - **Language:** there is no first-launch language screen (Somali default); the language is changed in Settings.
+> - **Home:** there is no "Continue" card.
+> - **Duas:** shown as full inline cards; there is no separate Dua Detail screen.
+> - **Gender choice:** remembered across restarts, not just for the session. It can be changed from the category overview, not from inside the step viewer.
+> - **Navigation:** a bottom navigation bar with Guide, Duas and Settings.
+> - **Settings:** added a content-updates section and a privacy policy entry.
+> - **Splash:** a short Dart animation (about 1.05 s).
+
+
 > Phase 1 deliverable. Status: **Draft for approval**.
 > **Existing screens: none** — the project contains only the Flutter counter demo page (`MyHomePage`), which will be replaced. Every screen below is **[PROPOSED]**.
 

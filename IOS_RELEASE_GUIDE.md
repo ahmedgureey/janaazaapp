@@ -26,7 +26,7 @@
 ## 3. Build steps (on macOS)
 ```bash
 flutter pub get
-flutter test                       # must pass (currently 101 tests)
+flutter test                       # must pass (currently 112 tests)
 open ios/Runner.xcworkspace        # set Team, final bundle ID, Signing → Automatic
 flutter build ipa --release        # (add --dart-define=CONTENT_BASE_URL=... if updates are approved)
 ```

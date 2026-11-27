@@ -1,5 +1,8 @@
 # Final Audit Report — Hagidda Janaasada 1.0.0
 
+> **Superseded in part (2026-11-27):** the independent audit fixed further defects, raised the suite to **112 passing tests**, and removed the debug-signed AAB; the App Bundle now refuses to build without a release key. Current status: `FINAL_INDEPENDENT_AUDIT.md`, `RELEASE_BLOCKERS.md`, `PRODUCTION_READINESS_SCORECARD.md`.
+
+
 > Phase 6 · 2026-11-27
 
 ## Release status: **NOT READY FOR RELEASE**

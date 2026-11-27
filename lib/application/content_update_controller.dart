@@ -86,9 +86,25 @@ class ContentUpdateController extends ChangeNotifier {
     _checking = true;
     notifyListeners();
     try {
-      final result = await svc.checkAndUpdate(
-        currentVersion: _activeVersion(),
-      );
+      // The pointer on disk is the truth; a stale "pending" flag (e.g. after a
+      // rollback) must not block future updates.
+      final onDisk = (await store?.readPointer())?.version;
+      if (_prefs.getString(_kPending) != onDisk) await _prefs.remove(_kPending);
+      final inMemory = settings.content.manifest.contentVersion;
+      final current =
+          onDisk != null && compareContentVersions(onDisk, inMemory) > 0 ? onDisk : inMemory;
+
+      SyncResult result;
+      try {
+        result = await svc.checkAndUpdate(currentVersion: current);
+      } catch (e) {
+        result = SyncResult(SyncStatus.rejected, detail: 'unexpected: $e');
+      }
+      // "Check now" also applies a pack that an automatic check already
+      // downloaded but that is not yet in memory.
+      if (result.status == SyncStatus.upToDate && applyNow && current != inMemory) {
+        result = SyncResult(SyncStatus.updated, version: current);
+      }
       await _prefs.setString(_kLastCheck, _clock().toIso8601String());
       await _prefs.setString(_kLastStatus, result.status.name);
       if (result.status == SyncStatus.updated || result.status == SyncStatus.upToDate) {
@@ -110,9 +126,6 @@ class ContentUpdateController extends ChangeNotifier {
       notifyListeners();
     }
   }
-
-  /// Newest version on disk (may be newer than in memory after an auto update).
-  String _activeVersion() => pendingVersion ?? settings.content.manifest.contentVersion;
 
   DateTime? _date(String key) {
     final v = _prefs.getString(key);

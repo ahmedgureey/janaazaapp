@@ -7,6 +7,7 @@ import '../../domain/models.dart';
 import '../components/app_button.dart';
 import '../components/app_card.dart';
 import '../components/app_top_bar.dart';
+import '../components/selection_cards.dart';
 import '../components/content_widgets.dart';
 import '../components/page_body.dart';
 import '../labels.dart';
@@ -30,7 +31,6 @@ class CategoryOverviewScreen extends StatelessWidget {
     final gender = effectiveGender(settings);
     final steps = settings.content.stepsFor(category, gender);
     final t = Theme.of(context).textTheme;
-    final scheme = Theme.of(context).colorScheme;
 
     return Scaffold(
       appBar: AppTopBar(
@@ -64,50 +64,22 @@ class CategoryOverviewScreen extends StatelessWidget {
                   AppSpacing.gutter, AppSpacing.sm, AppSpacing.gutter, AppSpacing.xl,
                 ),
                 children: [
-                  Row(
+                  // Short intro line + count; the category name is already in
+                  // the app bar, so no repeated icon or title here.
+                  Text(category.subtitle(l), style: t.titleMedium),
+                  const SizedBox(height: AppSpacing.xxs),
+                  Text(l.stepsCount(steps.length), style: t.bodySmall),
+                  const SizedBox(height: AppSpacing.lg),
+                  AppGroup(
+                    dividerIndent: AppSpacing.lg + 32 + AppSpacing.lg,
                     children: [
-                      IconBadge(icon: category.icon, size: 52),
-                      const SizedBox(width: AppSpacing.lg),
-                      Expanded(
-                        child: Column(
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          children: [
-                            Text(category.subtitle(l), style: t.titleMedium),
-                            const SizedBox(height: AppSpacing.xxs),
-                            Text(l.stepsCount(steps.length), style: t.bodySmall),
-                          ],
+                      for (var i = 0; i < steps.length; i++)
+                        StepRow(
+                          number: i + 1,
+                          title: steps[i].title.resolve(settings.language.code),
+                          onTap: () => _open(context, category, i),
                         ),
-                      ),
                     ],
-                  ),
-                  const SizedBox(height: AppSpacing.xl),
-                  AppCard(
-                    padding: EdgeInsets.zero,
-                    child: Column(
-                      children: [
-                        for (var i = 0; i < steps.length; i++) ...[
-                          if (i > 0) const Divider(indent: 64),
-                          ListTile(
-                            onTap: () => _open(context, category, i),
-                            leading: CircleAvatar(
-                              radius: 16,
-                              backgroundColor: scheme.primaryContainer,
-                              foregroundColor: scheme.onPrimaryContainer,
-                              child: Text('${i + 1}', style: t.labelLarge),
-                            ),
-                            title: Text(
-                              steps[i].title.resolve(settings.language.code),
-                              maxLines: 2,
-                              overflow: TextOverflow.ellipsis,
-                            ),
-                            trailing: steps[i].isApproved
-                                ? null
-                                : Icon(Icons.edit_note_rounded,
-                                    color: scheme.onSurfaceVariant, size: 20),
-                          ),
-                        ],
-                      ],
-                    ),
                   ),
                 ],
               ),

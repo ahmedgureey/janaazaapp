@@ -20,21 +20,35 @@ class PreferencesRepository {
   static const _kTextScale = 'textScale';
   static const _kGender = 'lastGender';
 
-  String? get localeCode => _prefs.getString(_kLocale);
+  /// Reads a value, treating a wrong stored type (TypeError) as "not set".
+  static T? _read<T>(T? Function() read) {
+    try {
+      return read();
+    } catch (_) {
+      return null;
+    }
+  }
+
+  String? get localeCode => _read(() => _prefs.getString(_kLocale));
   Future<void> setLocaleCode(String code) => _prefs.setString(_kLocale, code);
 
-  ThemeMode get themeMode => ThemeMode.values.firstWhere(
-        (m) => m.name == _prefs.getString(_kTheme),
-        orElse: () => ThemeMode.system,
-      );
+  ThemeMode get themeMode {
+    final v = _read(() => _prefs.getString(_kTheme));
+    return ThemeMode.values.firstWhere((m) => m.name == v, orElse: () => ThemeMode.system);
+  }
+
   Future<void> setThemeMode(ThemeMode m) => _prefs.setString(_kTheme, m.name);
 
-  double get textScale => _prefs.getDouble(_kTextScale) ?? 1.0;
+  double get textScale => _read(() => _prefs.getDouble(_kTextScale)) ?? 1.0;
   Future<void> setTextScale(double v) => _prefs.setDouble(_kTextScale, v);
 
   Gender? get lastGender {
-    final v = _prefs.getString(_kGender);
-    return v == null ? null : Gender.values.firstWhere((g) => g.name == v);
+    // A corrupted or outdated stored value must never crash startup.
+    final v = _read(() => _prefs.getString(_kGender));
+    for (final g in Gender.values) {
+      if (g.name == v) return g;
+    }
+    return null;
   }
 
   Future<void> setLastGender(Gender g) => _prefs.setString(_kGender, g.name);

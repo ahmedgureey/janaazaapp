@@ -34,9 +34,12 @@ class ContentTags extends StatelessWidget {
 
 /// Tappable list of references, each with its authenticity grade.
 class SourceList extends StatelessWidget {
-  const SourceList({super.key, required this.refs});
+  const SourceList({super.key, required this.refs, this.flat = false});
 
   final List<SourceRef> refs;
+
+  /// Inside a card: no extra filled container (avoids nested boxes).
+  final bool flat;
 
   @override
   Widget build(BuildContext context) {
@@ -44,26 +47,75 @@ class SourceList extends StatelessWidget {
     final l = context.l10n;
     final settings = AppScope.of(context);
     final lang = settings.language.code;
+    // A readable list (full-width rows that wrap) instead of cramped pills.
+    final scheme = Theme.of(context).colorScheme;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         SectionHeader(l.references),
-        Wrap(
-          spacing: AppSpacing.sm,
-          runSpacing: AppSpacing.sm,
-          children: [
-            for (final ref in refs)
-              SourceChip(
-                label: sourceRefLabel(l, settings.content.sourceById(ref.sourceId), ref, lang),
-                onTap: () => Navigator.of(context).push(
-                  MaterialPageRoute<void>(
-                    builder: (_) => ReferencesScreen(highlightId: ref.sourceId),
+        Container(
+          decoration: flat ? null : BoxDecoration(color: scheme.surfaceContainerLow, borderRadius: AppRadii.mdAll),
+          clipBehavior: flat ? Clip.none : Clip.antiAlias,
+          child: Column(
+            children: [
+              for (var i = 0; i < refs.length; i++) ...[
+                if (i > 0)
+                  Divider(
+                    indent: (flat ? 0 : AppSpacing.lg) + AppIconSize.sm + AppSpacing.md,
+                    color: flat ? null : scheme.surface,
+                  ),
+                _ReferenceRow(
+                  flat: flat,
+                  label: sourceRefLabel(l, settings.content.sourceById(refs[i].sourceId), refs[i], lang),
+                  onTap: () => Navigator.of(context).push(
+                    MaterialPageRoute<void>(
+                      builder: (_) => ReferencesScreen(highlightId: refs[i].sourceId),
+                    ),
                   ),
                 ),
-              ),
-          ],
+              ],
+            ],
+          ),
         ),
       ],
+    );
+  }
+}
+
+class _ReferenceRow extends StatelessWidget {
+  const _ReferenceRow({required this.label, required this.onTap, this.flat = false});
+
+  final String label;
+  final bool flat;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    final t = Theme.of(context).textTheme;
+    return MergeSemantics(
+      child: Semantics(
+        button: true,
+        child: InkWell(
+          onTap: onTap,
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(minHeight: AppSizes.minTouchTarget),
+            child: Padding(
+              padding: EdgeInsets.symmetric(horizontal: flat ? 0 : AppSpacing.lg, vertical: AppSpacing.md),
+              child: Row(
+                children: [
+                  Icon(Icons.menu_book_outlined, size: AppIconSize.sm, color: scheme.primary),
+                  const SizedBox(width: AppSpacing.md),
+                  Expanded(
+                    child: Text(label, style: t.bodyMedium?.copyWith(color: scheme.primary, height: 1.35)),
+                  ),
+                  Icon(Icons.chevron_right_rounded, size: AppIconSize.sm, color: scheme.onSurfaceVariant),
+                ],
+              ),
+            ),
+          ),
+        ),
+      ),
     );
   }
 }

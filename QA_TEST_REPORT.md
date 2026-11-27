@@ -1,5 +1,8 @@
 # QA Test Report — Phase 6
 
+> **Superseded in part (2026-11-27):** the independent audit fixed further defects, raised the suite to **112 passing tests**, and removed the debug-signed AAB; the App Bundle now refuses to build without a release key. Current status: `FINAL_INDEPENDENT_AUDIT.md`, `RELEASE_BLOCKERS.md`, `PRODUCTION_READINESS_SCORECARD.md`.
+
+
 > 2026-11-27 · Flutter 3.47.7 · Windows 11 · Android SDK 36 (`D:\android-toolchain\sdk`) · no phone, no emulator image, no macOS
 
 ## 1. Summary

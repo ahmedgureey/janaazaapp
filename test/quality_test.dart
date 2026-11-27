@@ -8,6 +8,8 @@ import 'package:hagahajanazada/application/app_settings.dart';
 import 'package:hagahajanazada/core/constants.dart';
 import 'package:hagahajanazada/core/l10n/l10n.dart';
 import 'package:hagahajanazada/data/preferences_repository.dart';
+import 'package:hagahajanazada/domain/models.dart';
+import 'package:hagahajanazada/presentation/components/selection_cards.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'helpers.dart';
@@ -104,6 +106,38 @@ void main() {
     }
   });
 
+  group('Home step counts', () {
+    testWidgets('no misleading count before the man/woman choice', (tester) async {
+      final s = await _settings();
+      await _pump(tester, s);
+      final female = s.content.stepsFor(GuidanceCategory.ghusl, Gender.female).length;
+      final male = s.content.stepsFor(GuidanceCategory.ghusl, Gender.male).length;
+      expect(male == female, isFalse, reason: 'precondition: counts differ');
+      CategoryTile tile(String title) =>
+          tester.widget<CategoryTile>(find.widgetWithText(CategoryTile, title));
+      // Ghusl has gender variants → no count yet; preparation has none → count shown.
+      expect(tile('Maydhidda meydka').trailingLabel, isNull);
+      expect(tile('Marka qofku dhinto').trailingLabel, isNotNull);
+      s.setGender(Gender.female);
+      await tester.pumpAndSettle();
+      expect(tile('Maydhidda meydka').trailingLabel, '$female tallaabo');
+    });
+  });
+
+  group('Robustness', () {
+    test('corrupted stored preferences never crash startup', () async {
+      SharedPreferences.setMockInitialValues({
+        'lastGender': 'unknown-value',
+        'themeMode': 'neon',
+        'locale': 'xx',
+      });
+      final s = AppSettings(await PreferencesRepository.create(), loadPack(showUnapproved: true));
+      expect(s.gender, isNull);
+      expect(s.themeMode, ThemeMode.system);
+      expect(s.language, AppLanguage.somali);
+    });
+  });
+
   group('Release configuration', () {
     test('app version constant matches pubspec.yaml', () {
       final pub = File('pubspec.yaml').readAsStringSync();
@@ -145,7 +179,7 @@ void main() {
     testWidgets('step viewer and gender sheet', (tester) async {
       final s = await _settings();
       await _pump(tester, s);
-      await tester.tap(find.text('Kafan-gelinta'));
+      await tester.tap(find.text('Kafanidda meydka'));
       await tester.pumpAndSettle();
       await _expectA11y(tester); // gender sheet
       await tester.tap(find.text('Nin'));

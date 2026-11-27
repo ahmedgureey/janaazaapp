@@ -3,6 +3,13 @@
 <plist version="1.0">
 <dict>
 	<!-- Only standard HTTPS (exempt) is used: see IOS_RELEASE_GUIDE.md -->
+	<!-- Languages the app is localized into (shown on the App Store page) -->
+	<key>CFBundleLocalizations</key>
+	<array>
+		<string>so</string>
+		<string>ar</string>
+		<string>en</string>
+	</array>
 	<key>ITSAppUsesNonExemptEncryption</key>
 	<false/>
 	<key>CADisableMinimumFrameDurationOnPhone</key>

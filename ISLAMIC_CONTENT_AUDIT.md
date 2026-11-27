@@ -26,7 +26,7 @@ Because no religious content existed, there was nothing to correct, deduplicate 
 | Burial (`burial`) | 8 / 8 | 1 | 8 |
 | **Steps total** | **36 records** | **7** | **29** |
 | Duas | 8 | 1 | 7 |
-| Sources | 13 (7 hadith/Qur'an collections, 6 fiqh references) | — | — |
+| Sources | 13 (8 Qur'an/hadith sources incl. Bulugh al-Maram, 5 fiqh references) | — | — |
 | Distinct references cited | 97 | — | — |
 
 Files: `assets/content/manifest.json`, `steps.json`, `duas.json`, `sources.json`.
@@ -53,7 +53,7 @@ Every step and dua has at least one reference (the validator enforces this). How
 
 ### 3.3 Duplicated instructions
 - **Shared steps are stored once** (`gender: both`) and appear in both the male and female views. A test confirms the shared steps appear in the same order in both views.
-- Duas are stored once in `duas.json`. Steps link to the Duas section instead of repeating the wording. The one exception is `janazah.takbir2`, which shows the salah wording because no separate dua record exists for it.
+- Duas are stored once in `duas.json`. Steps refer to the Duas section in their text ("see Duas") instead of repeating the wording; there is no clickable link from a step to a dua. The one exception is `janazah.takbir2`, which shows the salah wording because no separate dua record exists for it.
 
 ### 3.4 Missing procedural steps (not yet covered)
 These need scholar input before they can be written:

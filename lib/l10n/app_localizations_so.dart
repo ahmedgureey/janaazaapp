@@ -16,13 +16,13 @@ class AppLocalizationsSo extends AppLocalizations {
   String get appTagline => 'Hagaha diyaarinta janaasada';
 
   @override
-  String get navGuide => 'Hage';
+  String get navGuide => 'Hagaha';
 
   @override
-  String get navDuas => 'Ducooyin';
+  String get navDuas => 'Ducooyinka';
 
   @override
-  String get navSettings => 'Dejin';
+  String get navSettings => 'Dejinta';
 
   @override
   String get homeGreeting => 'Assalaamu calaykum';
@@ -40,7 +40,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get categoryGhuslSubtitle => 'Sida meydka loo maydho';
 
   @override
-  String get categoryKafanTitle => 'Kafan-gelinta';
+  String get categoryKafanTitle => 'Kafanidda meydka';
 
   @override
   String get categoryKafanSubtitle => 'Sida meydka loo kafanto';
@@ -52,7 +52,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get categoryJanazahSubtitle => 'Sida loogu tukado meydka';
 
   @override
-  String get categoryBurialTitle => 'Aasidda';
+  String get categoryBurialTitle => 'Aasidda meydka';
 
   @override
   String get categoryBurialSubtitle => 'Sida meydka loo aaso';
@@ -90,7 +90,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get next => 'Xiga';
 
   @override
-  String get previous => 'Hore';
+  String get previous => 'Kii hore';
 
   @override
   String get finish => 'Dhammee';
@@ -106,14 +106,14 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get referencesEmpty =>
-      'Tixraacyada waa la soo gelin doonaa marka nuxurka la ansixiyo.';
+      'Tixraacyadu waxay soo bixi doonaan marka nuxurka la ansixiyo.';
 
   @override
   String get contentPendingTitle => 'Nuxurka waa la hubinayaa';
 
   @override
   String get contentPendingBody =>
-      'Tilmaamaha qaybtan waa la soo gelin doonaa marka culimadu ansixiyaan.';
+      'Tilmaamaha qaybtan waxaa lagu dari doonaa marka ay culimadu ansixiyaan.';
 
   @override
   String get draftBadge => 'Qabyo · lama ansixin';
@@ -137,7 +137,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get duaContextBurial => 'Aaska';
 
   @override
-  String get duaContextAfterBurial => 'Aaska kadib';
+  String get duaContextAfterBurial => 'Aaska ka dib';
 
   @override
   String get duaContextCondolence => 'Tacsida qoyska';
@@ -155,7 +155,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get settingsAppearance => 'Muuqaalka';
 
   @override
-  String get settingsTheme => 'Midabka';
+  String get settingsTheme => 'Midabka shaashadda';
 
   @override
   String get themeSystem => 'Taleefanka';
@@ -187,7 +187,7 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get disclaimerBody =>
-      'App-kani waa hage guud. Xaaladaha gaarka ah, la tasho sheekh ama imaam aad ku kalsoon tahay.';
+      'App-kani waa hage guud. Haddii xaaladdu gaar tahay, la tasho sheekh ama imaam aad ku kalsoon tahay.';
 
   @override
   String get privacyNote =>
@@ -222,7 +222,7 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get reviewBanner =>
-      'Nooca dib-u-eegista: nuxurkan culimo wali ma ansixin. Ha u qaadan xukun diini ah oo rasmi ah.';
+      'Nooca dib-u-eegista: culimadu weli ma ansixin nuxurkan. Ha u qaadan xukun diini ah oo rasmi ah.';
 
   @override
   String get classFardKifayah => 'Fard kifaayo';
@@ -306,7 +306,7 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get updatesAutoHint =>
-      'Marka internet jiro, maalintii hal mar ayaa la hubiyaa.';
+      'Marka internet-ku jiro, maalintii hal mar ayaa la hubiyaa.';
 
   @override
   String get updatesCheck => 'Hubi hadda';
@@ -342,7 +342,7 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get syncOffline =>
-      'Internet lama helin. Nuxurka hadda jira ayaa weli la isticmaalayaa.';
+      'Internet lama helin. Nuxurka hadda jira ayaa la isticmaalayaa.';
 
   @override
   String get syncServerError =>
@@ -350,16 +350,16 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get syncRejected =>
-      'Cusboonaysiinta hubintu way ku guuldareysatay, lamana dhaqangelin. Nuxurkaagu isma beddelin.';
+      'Cusboonaysiintu kama gudbin hubinta, lamana dhaqangelin. Nuxurkaagu isma beddelin.';
 
   @override
   String get syncNotConfigured =>
-      'Cusboonaysiinta online lama habeyn. Nuxurka oo dhan wuxuu ku jiraa app-ka, internet la\'aanna wuu shaqeeyaa.';
+      'Cusboonaysiinta internet-ka weli lama diyaarin. Nuxurka oo dhan app-ka ayuu ku jiraa, internet la\'aanna wuu shaqeeyaa.';
 
   @override
   String get privacyPolicyTitle => 'Siyaasadda asturnaanta';
 
   @override
   String get privacyPolicyBody =>
-      'Hagidda Janaasada xog shakhsi ah ma ururiso, ma keydiso, mana la wadaagto.\n\n• Ma jiro is-diiwaangelin, koonto, xayeysiis, raadraac ama falanqeyn.\n• Luqadda, midabka, cabbirka qoraalka iyo doorashada nin/haweeney waxaa lagu keydiyaa taleefankaaga oo kaliya.\n• Nuxurka oo dhan wuxuu ku jiraa app-ka, internet la\'aanna wuu shaqeeyaa.\n• Haddii cusboonaysiinta online la shido, app-ku wuxuu soo dejiyaa faylal nuxur ah oo guud. Codsigaas wax xog shakhsi ah ah kuma jiraan; sida codsi kasta oo internet ah, adeegga martigeliyaha wuxuu arki karaa ciwaanka IP-ga.\n\nSu\'aalo: la xiriir horumariyaha adigoo isticmaalaya macluumaadka bogga dukaanka.';
+      'Hagidda Janaasada xog shakhsi ah ma ururiso, ma keydiso, mana la wadaagto.\n\n• Ma jiro is-diiwaangelin, koonto, xayeysiis, raadraac ama falanqeyn.\n• Luqadda, midabka shaashadda, cabbirka qoraalka iyo doorashada nin/haweeney waxaa lagu keydiyaa taleefankaaga oo kaliya.\n• Nuxurka oo dhan wuxuu ku jiraa app-ka, internet la\'aanna wuu shaqeeyaa.\n• Haddii cusboonaysiinta online la shido, app-ku wuxuu soo dejiyaa faylal nuxur ah oo guud. Codsiyadaas kuma jiraan xog shakhsi ah; sida codsi kasta oo internet ah, adeegga martigeliyaha wuxuu arki karaa ciwaanka IP-ga.\n\nSu\'aalo: la xiriir horumariyaha adigoo isticmaalaya macluumaadka bogga dukaanka.';
 }

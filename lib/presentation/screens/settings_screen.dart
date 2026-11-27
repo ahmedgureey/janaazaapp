@@ -68,9 +68,11 @@ class SettingsScreen extends StatelessWidget {
                 Text(l.settingsTextSize, style: t.titleSmall),
                 Row(
                   children: [
-                    Text('A', style: t.bodySmall),
+                    ExcludeSemantics(child: Text('A', style: t.bodySmall)),
                     Expanded(
                       child: Slider(
+                        semanticFormatterCallback: (v) =>
+                            '${l.settingsTextSize}: ${(v * 100).round()}%',
                         value: settings.textScale,
                         min: AppConstants.minTextScale,
                         max: AppConstants.maxTextScale,
@@ -79,7 +81,7 @@ class SettingsScreen extends StatelessWidget {
                         onChanged: settings.setTextScale,
                       ),
                     ),
-                    Text('A', style: t.titleLarge),
+                    ExcludeSemantics(child: Text('A', style: t.titleLarge)),
                   ],
                 ),
                 Text(l.textSizePreview, style: t.bodyMedium),

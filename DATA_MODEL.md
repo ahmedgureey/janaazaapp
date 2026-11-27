@@ -1,5 +1,14 @@
 # Hagidda Janaasada — Data Model
 
+> **Implementation status (independent audit, 2026-11-27).** The body below is the Phase 1 plan; the implemented schema is version 2 (see the Phase 3 note and `DATABASE_SCHEMA.md`).
+> - **IDs:** descriptive, e.g. `ghusl.who_washes.male`, not `ghusl.m.003`.
+> - **Categories:** an enum in code; there is no `categories.json`.
+> - **Illustrations:** SVG, not WebP; no fonts are bundled.
+> - **Preferences:** `locale`, `themeMode`, `textScale`, `lastGender` and `updates.*`; there is no `lastPosition` or `onboardingDone`.
+> - **Step numbers:** ordering keys, and gaps are allowed.
+> - **Reviewers:** recorded as `{name, role, date}`.
+
+
 > **Phase 3 update (2026-11-26):** implemented as schema version 2 in `assets/content/*.json` and `lib/domain/models.dart`. Changes from the plan below: statuses are now `draft · pending_verification · verified · approved · rejected`; `body`→`description`, `arabicText`→`original_text`, `locator`→`reference`; added per-reference `url`, `authenticity`, `grader`, `checked_online`; added `differences {summary, opinions[school, opinion], sources}`, `reviewers[]`, `content_version`, `last_updated`; added category `preparation`; `step_number` is an ordering key (unique per gender view, gaps allowed). See CONTENT_VERIFICATION_REPORT.md §3 for the field map.
 
 > Phase 1 deliverable. Status: **Draft for approval**.

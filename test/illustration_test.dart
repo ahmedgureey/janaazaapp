@@ -2,6 +2,7 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
+import 'package:hagahajanazada/data/content_validator.dart';
 import 'package:hagahajanazada/domain/models.dart';
 
 import 'helpers.dart';
@@ -78,5 +79,24 @@ void main() {
     final full = jsonDecode(File('ASSET_MANIFEST.json').readAsStringSync()) as Map<String, dynamic>;
     final ids = {for (final i in full['illustrations'] as List) (i as Map)['id']};
     expect(ids, ills.map((i) => i.id).toSet());
+  });
+
+  test('validator rejects broken illustration links and early approval', () {
+    final bad = [
+      Illustration(
+        id: 'x', file: 'assets/illustrations/burial/x.svg', stepIds: const ['no.such.step'],
+        caption: ills.first.caption, alt: ills.first.alt, status: VerificationStatus.draft,
+      ),
+      Illustration(
+        id: 'y', file: ills.first.file, stepIds: ills.first.stepIds,
+        caption: ills.first.caption, alt: ills.first.alt, status: VerificationStatus.approved,
+      ),
+    ];
+    final issues = ContentValidator.validate(repo.withIllustrations(bad))
+        .where((i) => i.level == IssueLevel.error)
+        .map((i) => i.message)
+        .join('\n');
+    expect(issues, contains('unknown step no.such.step'));
+    expect(issues, contains('approved before its step'));
   });
 }

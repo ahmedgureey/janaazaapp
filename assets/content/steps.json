@@ -37,8 +37,8 @@
     },
     {
       "illustration_id": "preparation_close_eyes",
-      "content_version": 1,
-      "last_updated": "2026-11-26",
+      "content_version": 2,
+      "last_updated": "2026-11-27",
       "id": "preparation.close_eyes",
       "category": "preparation",
       "step_number": 2,
@@ -49,7 +49,7 @@
         "en": "Close the eyes and pray for the deceased"
       },
       "description": {
-        "so": "Marka uu dhinto, indhaha isku qabo. Joogayaashu waxay ku hadlaan oo kaliya wax khayr ah, waayo malaa'igtu \"aamiin\" ayay ku dhahaan waxa la yiraahdo. Ugu duceey denbi dhaaf iyo naxariis.",
+        "so": "Marka uu dhinto, indhaha isku qabo. Joogayaashu waa inay ku hadlaan wax khayr ah oo kaliya, waayo malaa'igtu \"aamiin\" ayay ku dhahaan waxa la yiraahdo. Ugu duceey dembi dhaaf iyo naxariis.",
         "ar": "إذا مات أُغمضت عيناه، ولا يقول الحاضرون إلا خيرًا فإن الملائكة يؤمّنون على ما يقولون، ويُدعى له بالمغفرة والرحمة.",
         "en": "When death occurs, close the eyes. Those present should say only good words, since the angels say \"amin\" to what is said, and pray for the deceased's forgiveness and mercy."
       },
@@ -153,8 +153,8 @@
     },
     {
       "illustration_id": "preparation_hasten",
-      "content_version": 1,
-      "last_updated": "2026-11-26",
+      "content_version": 2,
+      "last_updated": "2026-11-27",
       "id": "preparation.hasten",
       "category": "preparation",
       "step_number": 5,
@@ -165,7 +165,7 @@
         "en": "Hasten the funeral"
       },
       "description": {
-        "so": "Waxaa la dedejiyaa diyaarinta iyo qaadista janaasada, iyadoo aan lagu degdegin si dhib leh.",
+        "so": "Waxaa la dedejiyaa diyaarinta iyo qaadista janaasada, laakiin degdeg waxyeello leh lama sameeyo.",
         "ar": "يُسرَع بتجهيز الجنازة وحملها، من غير عجلة تضرّ.",
         "en": "Hasten the preparation and carrying of the funeral, without harmful haste."
       },
@@ -239,8 +239,8 @@
     },
     {
       "illustration_id": "ghusl_ruling",
-      "content_version": 1,
-      "last_updated": "2026-11-26",
+      "content_version": 2,
+      "last_updated": "2026-11-27",
       "id": "ghusl.ruling",
       "category": "ghusl",
       "step_number": 1,
@@ -251,7 +251,7 @@
         "en": "The ruling on washing the deceased"
       },
       "description": {
-        "so": "Maydhidda meydka muslimka ah waa waajib bulsheed (fard kifaayo) sida ay qabaan inta badan culimada: haddii qaar sameeyaan, kuwa kale dembi kama saarna. Shahiidka dagaalka ku dhinta lama maydho.",
+        "so": "Maydhidda meydka muslimka ah waa waajib bulsheed (fard kifaayo) sida ay qabaan inta badan culimada. Haddii qaar sameeyaan, kuwa kale dembi kama saarna. Shahiidka dagaalka ku dhinta lama maydho.",
         "ar": "غسل الميت المسلم فرض كفاية عند جمهور العلماء، إذا قام به بعضهم سقط الإثم عن الباقين. والشهيد في المعركة لا يُغسَّل.",
         "en": "Washing a deceased Muslim is a communal obligation (fard kifayah) according to the majority of scholars: if some fulfil it, the rest are free of sin. A martyr killed in battle is not washed."
       },
@@ -378,8 +378,8 @@
     },
     {
       "illustration_id": "ghusl_who_washes_female",
-      "content_version": 1,
-      "last_updated": "2026-11-26",
+      "content_version": 2,
+      "last_updated": "2026-11-27",
       "id": "ghusl.who_washes.female",
       "category": "ghusl",
       "step_number": 2,
@@ -390,7 +390,7 @@
         "en": "Who washes a woman?"
       },
       "description": {
-        "so": "Haweeneyda waxaa maydha dumar. Nebigu (scw) wuxuu dumarka u sheegay sida loo maydho gabadhiisa. In ninku maydho xaaskiisa culimadu way ku kala duwan yihiin.",
+        "so": "Haweeneyda waxaa maydha dumar. Nebigu (scw) wuxuu dumarka u sheegay sida loo maydho gabadhiisa. Culimadu way ku kala duwan yihiin in ninku maydhi karo xaaskiisa.",
         "ar": "تغسّل المرأةَ النساءُ، وقد علّم النبي ﷺ النساء كيف يغسّلن ابنته. واختلف العلماء في تغسيل الزوج زوجته.",
         "en": "A woman is washed by women; the Prophet ﷺ instructed women how to wash his daughter. Scholars differ on whether a husband may wash his wife."
       },
@@ -578,8 +578,8 @@
     },
     {
       "illustration_id": "ghusl_odd_washes",
-      "content_version": 1,
-      "last_updated": "2026-11-26",
+      "content_version": 2,
+      "last_updated": "2026-11-27",
       "id": "ghusl.odd_washes",
       "category": "ghusl",
       "step_number": 5,
@@ -590,7 +590,7 @@
         "en": "Wash an odd number of times with water and sidr"
       },
       "description": {
-        "so": "Hal maydhid oo jidhka oo dhan gaarta ayaa waajib ah. Waxaa la jecel yahay in la maydho saddex, shan ama in ka badan haddii loo baahdo, tiro kisi ah, biyo iyo sidir (caleen gob), maydhidda u dambeysana kaafuur lagu daro.",
+        "so": "Hal maydhid oo jidhka oo dhan gaarta ayaa waajib ah. Waxaa la jecel yahay in la maydho tiro kisi ah: saddex, shan ama in ka badan haddii loo baahdo. Waxaa la isticmaalaa biyo iyo sidir (caleen gob), maydhidda u dambeysana kaafuur ayaa lagu daraa.",
         "ar": "الواجب غسلة واحدة تعمّ البدن، ويُستحب الغسل وترًا ثلاثًا أو خمسًا أو أكثر عند الحاجة، بماء وسدر، ويُجعل في الأخيرة كافور.",
         "en": "One wash covering the whole body is obligatory. It is recommended to wash an odd number of times — three, five or more if needed — with water and sidr (lote leaves), adding camphor to the last wash."
       },
@@ -750,8 +750,8 @@
     },
     {
       "illustration_id": "kafan_minimum",
-      "content_version": 1,
-      "last_updated": "2026-11-26",
+      "content_version": 2,
+      "last_updated": "2026-11-27",
       "id": "kafan.minimum",
       "category": "kafan",
       "step_number": 1,
@@ -762,7 +762,7 @@
         "en": "The ruling and the minimum shroud"
       },
       "description": {
-        "so": "Kafan-gelintu waa fard kifaayo. Ugu yaraan waa maro hal ah oo jidhka oo dhan qarisa. Kafanka si wanaagsan ha loo sameeyo. Haddii marada ay gaaban tahay, madaxa ayaa la daboolaa, cagahana waxaa la saaraa caws (idhkhir).",
+        "so": "Kafanidda meydku waa fard kifaayo. Ugu yaraan waa maro hal ah oo jidhka oo dhan qarisa. Kafanka si wanaagsan ha loo sameeyo. Haddii marada ay gaaban tahay, madaxa ayaa la daboolaa, cagahana waxaa la saaraa caws (idhkhir).",
         "ar": "تكفين الميت فرض كفاية، وأقله ثوب واحد يستر جميع البدن، ويُحسَّن الكفن. فإن ضاق الثوب غُطّي الرأس وجُعل على الرجلين إذخر.",
         "en": "Shrouding is a communal obligation. The minimum is one garment covering the whole body, and the shroud should be made good. If the cloth is too short, cover the head and place grass (idhkhir) over the feet."
       },
@@ -1423,8 +1423,8 @@
     },
     {
       "illustration_id": "janazah_takbir1",
-      "content_version": 1,
-      "last_updated": "2026-11-26",
+      "content_version": 2,
+      "last_updated": "2026-11-27",
       "id": "janazah.takbir1",
       "category": "janazah",
       "step_number": 3,
@@ -1435,7 +1435,7 @@
         "en": "1st takbir: al-Fatihah"
       },
       "description": {
-        "so": "Salaadda janaasadu waxay leedahay afar takbiir, rukuuc iyo sujuud ma leh. Takbiirta koowaad kadib waxaa si hoose loo akhriyaa Suuratul-Faatixa.",
+        "so": "Salaadda janaasadu waxay leedahay afar takbiir, rukuuc iyo sujuud ma leh. Takbiirta koowaad ka dib waxaa si hoose loo akhriyaa Faatixada.",
         "ar": "صلاة الجنازة أربع تكبيرات بلا ركوع ولا سجود، ويُقرأ بعد التكبيرة الأولى بفاتحة الكتاب سرًّا.",
         "en": "The funeral prayer has four takbirs, with no bowing or prostration. After the first takbir, al-Fatihah is recited quietly."
       },
@@ -1498,7 +1498,7 @@
           {
             "school": "hanafi",
             "opinion": {
-              "so": "Akhris lama qorin; haddii loo akhriyo nimad ducadeed ama ammaan waa bannaan. Gacmaha waxaa la qaadaa takbiirta koowaad oo kaliya (aragtida dhaqanka).",
+              "so": "Akhris gaar ah looma sharciyeyn; haddii loo akhriyo niyad duco ama ammaan ah, waa bannaan. Gacmaha waxaa la qaadaa takbiirta koowaad oo kaliya (riwaayadda caanka ah ee madhabka).",
               "ar": "لا قراءة مقررة، ولا بأس بقراءتها بنية الدعاء أو الثناء. وترفع اليدان في الأولى فقط (ظاهر الرواية).",
               "en": "No recitation is prescribed; reciting it as supplication or praise is acceptable. Hands raised at the first takbir only (zahir al-riwayah)."
             }
@@ -1547,8 +1547,8 @@
     },
     {
       "illustration_id": "janazah_takbir2",
-      "content_version": 1,
-      "last_updated": "2026-11-26",
+      "content_version": 2,
+      "last_updated": "2026-11-27",
       "id": "janazah.takbir2",
       "category": "janazah",
       "step_number": 4,
@@ -1559,7 +1559,7 @@
         "en": "2nd takbir: blessings on the Prophet ﷺ"
       },
       "description": {
-        "so": "Takbiirta labaad kadib waxaa la yiraahdaa salaadda Nebiga (salawaadka Ibraahiimiyada).",
+        "so": "Takbiirta labaad ka dib waxaa la yiraahdaa salaadda Nebiga (salawaadka Ibraahiimiyada).",
         "ar": "يُصلّى على النبي ﷺ بعد التكبيرة الثانية (الصلاة الإبراهيمية).",
         "en": "After the second takbir, send blessings on the Prophet ﷺ (the Ibrahimiyyah wording)."
       },
@@ -1582,8 +1582,8 @@
     },
     {
       "illustration_id": "janazah_takbir3",
-      "content_version": 1,
-      "last_updated": "2026-11-26",
+      "content_version": 2,
+      "last_updated": "2026-11-27",
       "id": "janazah.takbir3",
       "category": "janazah",
       "step_number": 5,
@@ -1594,7 +1594,7 @@
         "en": "3rd takbir: pray for the deceased"
       },
       "description": {
-        "so": "Takbiirta saddexaad kadib waxaa loo duceeyaa meydka, si daacad ah. Ducooyinka Nebiga (scw) laga soo weriyay waxaa laga helayaa qaybta Ducooyinka.",
+        "so": "Takbiirta saddexaad ka dib waxaa loo duceeyaa meydka, si daacad ah. Ducooyinka Nebiga (scw) laga soo weriyay waxaa laga helayaa qaybta Ducooyinka.",
         "ar": "يُدعى للميت بعد التكبيرة الثالثة بإخلاص، والأدعية المأثورة في قسم الأدعية.",
         "en": "After the third takbir, pray sincerely for the deceased. The supplications reported from the Prophet ﷺ are in the Duas section."
       },
@@ -1632,8 +1632,8 @@
     },
     {
       "illustration_id": "janazah_takbir4",
-      "content_version": 1,
-      "last_updated": "2026-11-26",
+      "content_version": 2,
+      "last_updated": "2026-11-27",
       "id": "janazah.takbir4",
       "category": "janazah",
       "step_number": 6,
@@ -1644,7 +1644,7 @@
         "en": "4th takbir and the taslim"
       },
       "description": {
-        "so": "Takbiirta afraad kadib waa la salaamaa. Hal salaan oo midig ah waa ansax sida ay culimadu isku raaceen.",
+        "so": "Takbiirta afraad ka dib waa la salaamaa. Hal salaan oo midig ah waa ansax sida ay culimadu isku raaceen.",
         "ar": "بعد التكبيرة الرابعة يُسلَّم، والتسليمة الواحدة تجزئ بالإجماع.",
         "en": "After the fourth takbir, give the taslim. One taslim to the right is valid by consensus."
       },
@@ -1867,8 +1867,8 @@
     },
     {
       "illustration_id": "burial_grave",
-      "content_version": 1,
-      "last_updated": "2026-11-26",
+      "content_version": 2,
+      "last_updated": "2026-11-27",
       "id": "burial.grave",
       "category": "burial",
       "step_number": 2,
@@ -1879,7 +1879,7 @@
         "en": "Digging the grave and the lahd"
       },
       "description": {
-        "so": "Qabriga waa la qotomiyaa, waa la ballaariyaa, si wanaagsanna waa loo qodaa. Lalaxda (god dhinaca qibladda laga qodo) ayaa ka fiican shaqqa (god dhexda laga qodo) haddii carradu oggolaato.",
+        "so": "Qabriga waxaa loo qodaa si qoto dheer, ballaaran oo wanaagsan. Lalaxda (god dhinaca qibladda laga qodo) ayaa ka fiican shaqqa (god dhexda laga qodo) haddii carradu oggolaato.",
         "ar": "يُحفر القبر ويُعمَّق ويُوسَّع ويُحسَّن، واللحد أفضل من الشق إذا كانت الأرض صلبة.",
         "en": "The grave is dug deep, wide and well. A lahd (a niche dug into the qiblah side) is better than a shaqq (a trench in the middle) where the soil allows."
       },
@@ -2065,8 +2065,8 @@
     },
     {
       "illustration_id": "burial_placing",
-      "content_version": 1,
-      "last_updated": "2026-11-26",
+      "content_version": 2,
+      "last_updated": "2026-11-27",
       "id": "burial.placing",
       "category": "burial",
       "step_number": 4,
@@ -2077,7 +2077,7 @@
         "en": "Placing the deceased and what to say"
       },
       "description": {
-        "so": "Marka meydka la dhigayo waxaa la yiraahdaa: \"Bismillaahi wa calaa sunnati rasuulillaah\". Meydka waxaa la dhigaa dhinaciisa midig isagoo qibladda u jeeda, kadibna lalaxda waxaa lagu xiraa leben.",
+        "so": "Marka meydka la dhigayo waxaa la yiraahdaa: \"Bismillaahi wa calaa sunnati rasuulillaah\". Meydka waxaa la dhigaa dhinaciisa midig isagoo qibladda u jeeda, ka dibna lalaxda waxaa lagu xiraa leben.",
         "ar": "يقول من يضع الميت: «بسم الله وعلى سنة رسول الله»، ويوضع على جنبه الأيمن مستقبل القبلة، ثم يُنصب عليه اللبن.",
         "en": "When placing the deceased, say \"Bismillahi wa 'ala sunnati rasulillah\". The deceased is laid on the right side facing the qiblah, then the lahd is closed with unbaked bricks."
       },
@@ -2215,8 +2215,8 @@
     },
     {
       "illustration_id": "burial_grave_shape",
-      "content_version": 1,
-      "last_updated": "2026-11-26",
+      "content_version": 2,
+      "last_updated": "2026-11-27",
       "id": "burial.grave_shape",
       "category": "burial",
       "step_number": 6,
@@ -2227,7 +2227,7 @@
         "en": "The shape of the grave"
       },
       "description": {
-        "so": "Qabriga waxaa laga kor qaadaa dhulka qiyaas taako (shibir), lama dhiso, lama sibideeyo, lagumana fadhiisto. Qabriyada aadka u sarreeya waa la siman jiray.",
+        "so": "Qabriga waxaa laga kor qaadaa dhulka qiyaas taako (shibir), lama dhiso, lama sibideeyo, lagumana fadhiisto. Qabriyada aadka u sarreeya waa la simi jiray.",
         "ar": "يُرفع القبر عن الأرض قدر شبر، ولا يُبنى عليه ولا يُجصَّص ولا يُقعد عليه، وكانت القبور المشرفة تُسوّى.",
         "en": "The grave is raised about a hand-span above the ground. It is not built over, plastered or sat on; graves raised high were levelled."
       },
@@ -2311,19 +2311,19 @@
     },
     {
       "illustration_id": "burial_after",
-      "content_version": 1,
-      "last_updated": "2026-11-26",
+      "content_version": 2,
+      "last_updated": "2026-11-27",
       "id": "burial.after",
       "category": "burial",
       "step_number": 7,
       "gender": "both",
       "title": {
-        "so": "Aaska kadib: u duceey",
+        "so": "Aaska ka dib: u duceey",
         "ar": "بعد الدفن: الدعاء للميت",
         "en": "After burial: pray for the deceased"
       },
       "description": {
-        "so": "Marka la dhammeeyo aaska, qabriga agtiisa ha la istaago, waxaana loo duceeyaa meydka denbi dhaaf iyo in Alle sugo (tathbiit), waayo hadda ayaa la weydiinayaa.",
+        "so": "Marka la dhammeeyo aaska, qabriga agtiisa ha la istaago, waxaana loo duceeyaa meydka dembi dhaaf iyo in Alle ku xasiliyo jawaabta (tathbiit), waayo hadda ayaa la weydiinayaa.",
         "ar": "إذا فُرغ من الدفن وُقف على القبر ودُعي للميت بالمغفرة والتثبيت، فإنه الآن يُسأل.",
         "en": "When the burial is complete, stand by the grave and ask Allah to forgive the deceased and keep them firm, for they are now being questioned."
       },
@@ -2341,7 +2341,7 @@
       ],
       "differences": {
         "summary": {
-          "so": "Talqiinta meydka aaska kadib waa arrin lagu kala duwan yahay.",
+          "so": "Talqiinta meydka aaska ka dib waa arrin lagu kala duwan yahay.",
           "ar": "تلقين الميت بعد الدفن مسألة خلافية.",
           "en": "Prompting (talqin) the deceased after burial is disputed."
         },

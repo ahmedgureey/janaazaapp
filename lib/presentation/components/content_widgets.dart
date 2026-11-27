@@ -72,50 +72,6 @@ class SectionHeader extends StatelessWidget {
   }
 }
 
-/// Tappable pill showing a reference ("Source: …").
-class SourceChip extends StatelessWidget {
-  const SourceChip({super.key, required this.label, required this.onTap});
-
-  final String label;
-  final VoidCallback onTap;
-
-  @override
-  Widget build(BuildContext context) {
-    final scheme = Theme.of(context).colorScheme;
-    final t = Theme.of(context).textTheme;
-    return Material(
-      color: scheme.surfaceContainerLow,
-      shape: const StadiumBorder(),
-      child: InkWell(
-        onTap: onTap,
-        customBorder: const StadiumBorder(),
-        child: ConstrainedBox(
-          constraints: const BoxConstraints(minHeight: AppSizes.minTouchTarget),
-          child: Padding(
-            padding: const EdgeInsets.symmetric(
-              horizontal: AppSpacing.md,
-              vertical: AppSpacing.sm,
-            ),
-            child: Row(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                Icon(Icons.menu_book_outlined, size: 16, color: scheme.primary),
-                const SizedBox(width: AppSpacing.sm),
-                Flexible(
-                  child: Text(
-                    label,
-                    style: t.labelMedium?.copyWith(color: scheme.primary),
-                  ),
-                ),
-              ],
-            ),
-          ),
-        ),
-      ),
-    );
-  }
-}
-
 /// Small rounded label. [warning] uses the amber status colours.
 class InfoTag extends StatelessWidget {
   const InfoTag({super.key, required this.label, this.warning = false});
@@ -152,7 +108,7 @@ class ReviewBanner extends StatelessWidget {
     final fg = dark ? AppColors.warningContainer : AppColors.warning;
     return Container(
       width: double.infinity,
-      padding: AppSpacing.card,
+      padding: const EdgeInsets.all(AppSpacing.md),
       decoration: BoxDecoration(
         color: dark ? AppColors.warning.withValues(alpha: 0.2) : AppColors.warningContainer,
         borderRadius: AppRadii.mdAll,
@@ -181,28 +137,24 @@ class NoteBox extends StatelessWidget {
   final String text;
   final IconData icon;
 
+  /// A light callout: a thin accent bar on the reading side (flips in RTL)
+  /// instead of a filled box, so notes don't compete with the instruction.
   @override
   Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
     return Container(
       width: double.infinity,
-      padding: AppSpacing.card,
+      padding: const EdgeInsetsDirectional.fromSTEB(AppSpacing.lg, AppSpacing.sm, 0, AppSpacing.sm),
       decoration: BoxDecoration(
-        color: scheme.secondaryContainer.withValues(alpha: 0.6),
-        borderRadius: AppRadii.mdAll,
+        border: BorderDirectional(start: BorderSide(color: scheme.secondary, width: 3)),
       ),
       child: Row(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Icon(icon, size: 20, color: scheme.onSecondaryContainer),
+          Icon(icon, size: AppIconSize.sm, color: scheme.secondary),
           const SizedBox(width: AppSpacing.md),
           Expanded(
-            child: Text(
-              text,
-              style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                    color: scheme.onSecondaryContainer,
-                  ),
-            ),
+            child: Text(text, style: Theme.of(context).textTheme.bodyMedium?.copyWith(color: scheme.onSurfaceVariant)),
           ),
         ],
       ),

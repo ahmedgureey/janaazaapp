@@ -300,7 +300,7 @@ clean minimal educational flat vector illustration, soft neutral mint background
 ```
 
 **Captions**
-- SO: Takbiirta 4aad kadibna salaanta.
+- SO: Takbiirta 4aad ka dibna salaanta.
 - AR: التكبيرة الرابعة ثم التسليم.
 - EN: 4th takbir, then the taslim.
 

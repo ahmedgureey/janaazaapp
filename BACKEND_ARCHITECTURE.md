@@ -40,7 +40,7 @@ flowchart LR
   - editors may create drafts;
   - only **scholars** may approve;
   - only **publishers** may publish or upload.
-  - A database constraint blocks `published` without `approved_by` and `approved_at`.
+  - A database constraint blocks `published` without `approved_by` and `approved_at`. **Limitation:** the constraint only checks that these columns are filled; the design does not stop a publisher from filling them. Enforce approval with a trigger or column privileges (or keep the publisher and scholar roles with different trusted people) before deploying.
 - **Schema and policies:** `backend/supabase/schema.sql`. This is a design only and has not been applied.
 - **Service-role key:** used only by the owner in the dashboard or CLI, **never** in the app or in the repository.
 

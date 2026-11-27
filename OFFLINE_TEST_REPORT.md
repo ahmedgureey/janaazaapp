@@ -8,7 +8,7 @@
 |---|---|---|
 | `test/content_sync_test.dart` | 27 | Offline startup, every sync success and failure path, recovery |
 | `test/content_update_controller_test.dart` | 5 | Automatic and manual checks, 24 h limit, next-launch apply, clearing status |
-| `test/widget_test.dart` | 32 | All screens, 3 languages × 4 screen sizes, Settings update section (3 languages) |
+| `test/widget_test.dart` | 31 | All screens, 3 languages × 4 screen sizes, Settings update section (3 languages) |
 | `test/content_validation_test.dart` | 15 | Content integrity (Phase 3) |
 | `test/illustration_test.dart` | 9 | Illustration assets (Phase 4) |
 

@@ -1,5 +1,23 @@
 # Hagidda Janaasada — Requirements
 
+> **Implementation status (independent audit, 2026-11-27).** This document is the original Phase 1 plan. What was actually built:
+> - **Implemented:** FR-1, FR-2, FR-3, FR-5, FR-6, FR-7, FR-8, FR-10, FR-11, FR-13; NFR-1, NFR-7, NFR-9, NFR-10.
+> - **Partial:**
+>   - FR-4: no transliteration; the meaning is hidden in the Arabic UI.
+>   - FR-9: no first-launch language chooser; Somali is the default by the owner's request.
+>   - FR-12: next, previous and progress work; **no "continue where you left off"**.
+>   - FR-14: built but dormant, since no update URL is set; once a URL is set, auto-check defaults to on.
+>   - FR-15: the disclaimer appears only in Settings → About.
+>   - NFR-2: minSdk is 24, not 21.
+>   - NFR-3: the splash is a 1.05 s Dart animation, not the native screen only.
+>   - NFR-4: the universal APK is 52.5 MB; per-device APKs are about 17–21 MB.
+>   - NFR-5: guideline tests exist; there has been no real TalkBack or VoiceOver test.
+>   - NFR-6: `INTERNET` is always declared.
+>   - NFR-8: sources are complete; **0 items scholar-approved**.
+> - **Decisions taken since:** no state-management package (`ChangeNotifier` + `InheritedNotifier`); git and GitHub are in use; Somali default; a `preparation` category was added; no transliteration; no Arabic font bundled yet.
+> - **Current status:** `FINAL_INDEPENDENT_AUDIT.md` and `RELEASE_BLOCKERS.md`.
+
+
 > Phase 1 deliverable. Status: **Draft for approval**. Date: 2026-11-26.
 > Legend: **[EXISTING]** = present in the codebase today · **[PROPOSED]** = to be built · **[DECISION]** = needs owner approval.
 

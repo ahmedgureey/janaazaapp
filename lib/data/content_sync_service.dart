@@ -1,6 +1,7 @@
 import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
+import 'dart:typed_data';
 
 import 'package:crypto/crypto.dart';
 import 'package:flutter/foundation.dart';
@@ -10,6 +11,9 @@ import 'package:http/http.dart' as http;
 import 'content_repository.dart';
 import 'content_store.dart';
 import 'content_validator.dart';
+import 'versions.dart';
+
+export 'versions.dart';
 
 enum SyncStatus {
   /// No update URL compiled into this build — updates are switched off.
@@ -105,22 +109,28 @@ class ContentSyncService {
       return SyncResult(SyncStatus.offline, detail: e.reason);
     } on _HttpError catch (e) {
       return SyncResult(SyncStatus.serverError, detail: e.reason);
+    } on _Reject catch (e) {
+      return SyncResult(SyncStatus.rejected, detail: e.reason);
     } catch (e) {
       return SyncResult(SyncStatus.rejected, detail: 'manifest unreadable: $e');
     }
 
+    // Any malformed value must end as `rejected`, never as an exception.
     final String version;
+    final Directory staging;
     try {
       version = _checkManifest(manifest);
+      if (compareContentVersions(version, currentVersion) <= 0) {
+        return SyncResult(SyncStatus.upToDate, version: currentVersion);
+      }
+      staging = store.stagingDir(version);
     } on _Reject catch (e) {
       return SyncResult(SyncStatus.rejected, detail: e.reason);
-    }
-    if (compareContentVersions(version, currentVersion) <= 0) {
-      return SyncResult(SyncStatus.upToDate, version: currentVersion);
+    } catch (e) {
+      return SyncResult(SyncStatus.rejected, detail: 'invalid manifest: $e');
     }
 
     // 2. Download into staging, verify, activate.
-    final staging = store.stagingDir(version);
     try {
       if (await staging.exists()) await staging.delete(recursive: true);
       await staging.create(recursive: true);
@@ -173,10 +183,13 @@ class ContentSyncService {
     }
     if (m['published'] != true) throw _Reject('manifest is not marked published');
     final version = m['content_version'];
-    if (version is! String || !RegExp(r'^\d{4}\.\d{2}\.\d{2}-\d+$').hasMatch(version)) {
+    if (version is! String || !RegExp(r'^\d{4}\.\d{2}\.\d{2}-\d{1,6}$').hasMatch(version)) {
       throw _Reject('bad content_version $version');
     }
     final minApp = m['min_app_version'];
+    if (minApp != null && (minApp is! String || !RegExp(r'^\d{1,4}(\.\d{1,4}){0,3}$').hasMatch(minApp))) {
+      throw _Reject('bad min_app_version $minApp');
+    }
     if (minApp is String && compareAppVersions(appVersion, minApp) < 0) {
       throw _Reject('requires app $minApp (have $appVersion)');
     }
@@ -206,13 +219,15 @@ class ContentSyncService {
     final assets = (manifest['assets'] as List?) ?? const [];
     if (assets.length > maxAssets) throw _Reject('too many assets');
     final listed = <String>{};
+    final lowered = <String>{};
     for (final a in assets) {
       final meta = _fileMeta(a, '');
       final path = meta.path;
       if (!path.startsWith('assets/illustrations/') || path.contains('..') || path.contains('\\')) {
         throw _Reject('illegal asset path $path');
       }
-      if (!listed.add(path)) throw _Reject('duplicate asset $path');
+      // Case-insensitive: iOS/APFS and Windows would map both to one file.
+      if (!listed.add(path) || !lowered.add(path.toLowerCase())) throw _Reject('duplicate asset $path');
       // Unchanged bundled illustration → keep using the bundled copy.
       if (await _bundledMatches(path, meta.sha256)) continue;
       final bytes = await _fetchVerified(meta, reuse: reuse, localName: path);
@@ -250,10 +265,17 @@ class ContentSyncService {
     final uri = Uri.parse(base).resolve(relative);
     if (uri.scheme != 'https') throw _Reject('non-https URL $uri');
     try {
-      final res = await _client.get(uri).timeout(timeout);
+      // Stream with a running byte count so an oversized or endless response
+      // is aborted early instead of being buffered in memory.
+      final res = await _client.send(http.Request('GET', uri)).timeout(timeout);
       if (res.statusCode != 200) throw _HttpError('HTTP ${res.statusCode} for $relative');
-      if (res.bodyBytes.length > maxBytes) throw _Reject('$relative exceeds $maxBytes bytes');
-      return res.bodyBytes;
+      if ((res.contentLength ?? 0) > maxBytes) throw _Reject('$relative exceeds $maxBytes bytes');
+      final out = BytesBuilder(copy: false);
+      await for (final chunk in res.stream.timeout(timeout)) {
+        out.add(chunk);
+        if (out.length > maxBytes) throw _Reject('$relative exceeds $maxBytes bytes');
+      }
+      return out.takeBytes();
     } on TimeoutException {
       throw _Offline('timeout fetching $relative');
     } on SocketException catch (e) {
@@ -279,7 +301,7 @@ class ContentSyncService {
         !RegExp(r'^[0-9a-f]{64}$').hasMatch(sha)) {
       throw _Reject('bad metadata for ${path ?? 'asset'}');
     }
-    if (url.contains('..') || url.startsWith('/') || url.contains('://')) {
+    if (url.contains('..') || url.startsWith('/') || !RegExp(r'^[A-Za-z0-9._/-]+$').hasMatch(url)) {
       throw _Reject('illegal url_path $url');
     }
     return _FileMeta(path: path, urlPath: url, sha256: sha, size: size);
@@ -335,20 +357,4 @@ class _Offline implements Exception {
 class _HttpError implements Exception {
   _HttpError(this.reason);
   final String reason;
-}
-
-/// Compares `YYYY.MM.DD-N` content versions. Returns <0, 0, >0.
-int compareContentVersions(String a, String b) => _compareNums(a, b);
-
-/// Compares dotted app versions like `1.2.0`.
-int compareAppVersions(String a, String b) => _compareNums(a, b);
-
-int _compareNums(String a, String b) {
-  List<int> parts(String v) => RegExp(r'\d+').allMatches(v).map((m) => int.parse(m[0]!)).toList();
-  final pa = parts(a), pb = parts(b);
-  for (var i = 0; i < pa.length || i < pb.length; i++) {
-    final x = i < pa.length ? pa[i] : 0, y = i < pb.length ? pb[i] : 0;
-    if (x != y) return x.compareTo(y);
-  }
-  return 0;
 }

@@ -94,7 +94,7 @@ Duas use the same keys plus `context`, `arabic_text` and `translation`.
   1. bump `content_version` on the item and `manifest.content_version`;
   2. update `last_updated`;
   3. copy the previous JSON files to `content_history/<version>/`.
-- **The project is still not under git.** Initialising git remains the strongest backup and is awaiting approval.
+- The project is under git (GitHub `ahmedgureey/janaazaapp`); every content change is tracked in history (corrected 2026-11-27 by the independent audit).
 
 ## 5. How to approve an item (for the content owner)
 1. The scholar reviews the item using `SCHOLAR_REVIEW_CHECKLIST.md`.

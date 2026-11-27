@@ -32,7 +32,7 @@ class ContentUpdatesCard extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           _row(t, l.contentVersion(version), origin),
-          const SizedBox(height: AppSpacing.xs),
+          const SizedBox(height: AppSpacing.md),
           _row(t, l.updatesLastSuccess, _formatDate(ctrl?.lastSuccess) ?? l.updatesNever),
           if (configured) ...[
             const SizedBox(height: AppSpacing.md),
@@ -92,12 +92,14 @@ class ContentUpdatesCard extends StatelessWidget {
     );
   }
 
-  Widget _row(TextTheme t, String label, String value) => Row(
+  /// Small label above its value —
+  /// stacks cleanly in every language instead of wrapping in two columns.
+  Widget _row(TextTheme t, String label, String value) => Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Expanded(child: Text(label, style: t.titleSmall)),
-          const SizedBox(width: AppSpacing.md),
-          Flexible(child: Text(value, style: t.bodySmall, textAlign: TextAlign.end)),
+          Text(label, style: t.labelMedium),
+          const SizedBox(height: AppSpacing.xxs),
+          Text(value, style: t.bodyMedium),
         ],
       );
 

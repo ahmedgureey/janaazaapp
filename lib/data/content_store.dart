@@ -86,6 +86,14 @@ class ContentStore {
         if (sha256.convert(bytes).toString() != meta['sha256']) return null;
         docs[name] = utf8.decode(bytes);
       }
+      // Downloaded illustrations are re-verified too. (Assets that matched the
+      // bundled copy were never downloaded and are served from the bundle.)
+      for (final a in (manifest['assets'] as List? ?? const [])) {
+        final meta = a as Map<String, dynamic>;
+        final f = File('${dir.path}/${meta['path']}');
+        if (!await f.exists()) continue;
+        if (sha256.convert(await f.readAsBytes()).toString() != meta['sha256']) return null;
+      }
       return StoredPack(version: version, dir: dir, manifestJson: manifestJson, docs: docs);
     } catch (e) {
       debugPrint('ContentStore: pack $version unreadable ($e)');
@@ -104,13 +112,22 @@ class ContentStore {
     final old = await readPointer();
     await _writePointer(ActivePointer(version: version, previous: old?.version));
 
-    // Housekeeping: keep active + previous only.
+    // Housekeeping: keep active + previous only. Best-effort: the new pack is
+    // already active, so a locked folder must not turn success into failure.
     final keep = {_safe(version), if (old != null) _safe(old.version)};
-    await for (final e in _packs.list()) {
-      final name = _name(e);
-      if (e is Directory && !keep.contains(name)) {
-        await e.delete(recursive: true);
+    try {
+      await for (final e in _packs.list()) {
+        final name = _name(e);
+        if (e is Directory && !keep.contains(name)) {
+          try {
+            await e.delete(recursive: true);
+          } catch (err) {
+            debugPrint('ContentStore: could not remove old pack $name ($err)');
+          }
+        }
       }
+    } catch (err) {
+      debugPrint('ContentStore: housekeeping skipped ($err)');
     }
   }
 

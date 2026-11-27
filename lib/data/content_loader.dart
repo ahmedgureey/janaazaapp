@@ -7,6 +7,7 @@ import '../domain/models.dart';
 import 'content_repository.dart';
 import 'content_store.dart';
 import 'content_validator.dart';
+import 'versions.dart';
 
 /// Where the content in memory came from.
 enum ContentOrigin { bundled, downloaded }
@@ -19,20 +20,30 @@ class LoadedContent {
 
 /// Startup loader (offline-first).
 ///
-/// 1. If a downloaded pack is active and passes integrity + validation, use it.
-/// 2. If it is damaged, roll back to the previous pack and try once more.
-/// 3. Otherwise use the content bundled in the app — always available, even on
+/// 1. If a downloaded pack is active, is NEWER than the bundled content, and
+///    passes integrity + validation, use it.
+/// 2. If the bundled content is the same or newer (e.g. after an app update),
+///    use the bundled content and remove the outdated downloads.
+/// 3. If the pack is damaged, roll back to the previous pack and try once more.
+/// 4. Otherwise use the content bundled in the app — always available, even on
 ///    first launch without internet.
 ///
 /// No network access happens here.
 abstract final class ContentLoader {
   static Future<LoadedContent> load({ContentStore? store, AssetBundle? bundle}) async {
+    final bundled = await ContentRepository.loadBundled(bundle);
     if (store != null) {
       try {
         await store.cleanStaging();
         for (var attempt = 0; attempt < 2; attempt++) {
           final pointer = await store.readPointer();
           if (pointer == null) break;
+          if (compareContentVersions(bundled.manifest.contentVersion, pointer.version) >= 0) {
+            debugPrint('ContentLoader: bundled ${bundled.manifest.contentVersion} '
+                '>= downloaded ${pointer.version} — using bundled content');
+            await store.resetToBundled();
+            break;
+          }
           final repo = await _fromStore(store, pointer.version);
           if (repo != null) return LoadedContent(repo, ContentOrigin.downloaded);
           debugPrint('ContentLoader: pack ${pointer.version} damaged — rolling back');
@@ -42,7 +53,7 @@ abstract final class ContentLoader {
         debugPrint('ContentLoader: store unavailable ($e) — using bundled content');
       }
     }
-    return LoadedContent(await ContentRepository.loadBundled(bundle), ContentOrigin.bundled);
+    return LoadedContent(bundled, ContentOrigin.bundled);
   }
 
   static Future<ContentRepository?> _fromStore(ContentStore store, String version) async {

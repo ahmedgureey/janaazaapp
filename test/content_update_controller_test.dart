@@ -1,3 +1,4 @@
+import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
@@ -10,6 +11,8 @@ import 'package:hagahajanazada/data/preferences_repository.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'content_sync_test.dart' show DiskBundle, FakeRemote, base;
+
+final bundled = (jsonDecode(File('assets/content/manifest.json').readAsStringSync()) as Map)['content_version'] as String;
 
 void main() {
   late Directory tmp;
@@ -73,11 +76,29 @@ void main() {
   test('automatic update is applied on next launch, not mid-session', () async {
     final (ctrl, settings, _) = await make();
     await ctrl.check(applyNow: false);
-    expect(settings.content.manifest.contentVersion, '2026.11.26-1');
+    expect(settings.content.manifest.contentVersion, bundled);
     expect(ctrl.pendingVersion, '2026.12.10-1');
     // Next launch:
     final loaded = await ContentLoader.load(store: ContentStore(tmp), bundle: DiskBundle());
     expect(loaded.repository.manifest.contentVersion, '2026.12.10-1');
+  });
+
+  test('a stale pending flag (pack rolled back) does not block updates', () async {
+    final (ctrl, settings, _) = await make(prefs: {'updates.pendingVersion': '2026.12.10-1'});
+    // No pack on disk: the flag is stale. The check must still download.
+    final r = await ctrl.check(applyNow: true);
+    expect(r!.status, SyncStatus.updated, reason: r.detail);
+    expect(settings.content.manifest.contentVersion, '2026.12.10-1');
+    expect(ctrl.pendingVersion, isNull);
+  });
+
+  test('"Check now" applies a pack an automatic check already downloaded', () async {
+    final (ctrl, settings, _) = await make();
+    await ctrl.check(applyNow: false);
+    expect(settings.content.manifest.contentVersion, bundled);
+    final r = await ctrl.check(applyNow: true);
+    expect(r!.status, SyncStatus.updated);
+    expect(settings.content.manifest.contentVersion, '2026.12.10-1');
   });
 
   test('clear status removes the last result', () async {

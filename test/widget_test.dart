@@ -62,7 +62,7 @@ void main() {
     testWidgets('switching language in Settings updates live', (tester) async {
       final s = await _settings();
       await _pump(tester, s, _sizes[2]);
-      await tester.tap(find.text('Dejin'));
+      await tester.tap(find.text('Dejinta'));
       await tester.pumpAndSettle();
       await tester.tap(find.text('English'));
       await tester.pumpAndSettle();
@@ -108,7 +108,7 @@ void main() {
       tester.platformDispatcher.textScaleFactorTestValue = 1.4;
       addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
       await _pump(tester, s, _sizes[0]);
-      await _tapScrolled(tester, 'Kafan-gelinta');
+      await _tapScrolled(tester, 'Kafanidda meydka');
       await tester.pumpAndSettle();
       await tester.ensureVisible(find.text('Nin'));
       await tester.pumpAndSettle();
@@ -173,7 +173,7 @@ void main() {
     testWidgets('duas show Arabic RTL, meaning and review banner', (tester) async {
       final s = await _settings();
       await _pump(tester, s, _sizes[1]);
-      await tester.tap(find.text('Ducooyin'));
+      await tester.tap(find.text('Ducooyinka'));
       await tester.pumpAndSettle();
       expect(find.byType(ReviewBanner), findsOneWidget);
       expect(find.text('Ducada musiibada'), findsOneWidget);
@@ -224,9 +224,11 @@ void main() {
       await tester.pumpAndSettle();
       await tester.tap(find.text('Bilow'));
       await tester.pumpAndSettle();
-      // preparation.talqin has no illustration → category icon placeholder.
+      // preparation.talqin has no illustration → no image and no empty box;
+      // the instruction itself is shown at the top.
       expect(find.byType(SvgPicture), findsNothing);
-      expect(find.byIcon(GuidanceCategory.preparation.icon), findsWidgets);
+      expect(find.byType(IllustrationFrame), findsNothing);
+      expect(find.text('Ku xusuusi kalimada shahaadada'), findsOneWidget);
       expect(tester.takeException(), isNull);
     });
 
@@ -241,7 +243,7 @@ void main() {
     testWidgets('last step shows Finish and returns', (tester) async {
       final s = await _settings(extra: {'lastGender': 'male'});
       await _pump(tester, s, _sizes[1]);
-      await _tapScrolled(tester, 'Aasidda');
+      await _tapScrolled(tester, 'Aasidda meydka');
       await tester.pumpAndSettle();
       await tester.tap(find.text('Bilow'));
       await tester.pumpAndSettle();

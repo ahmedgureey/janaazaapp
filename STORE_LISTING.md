@@ -11,8 +11,8 @@
 
 ## 2. Short description (Google Play, ≤ 80 characters)
 - **SO:** Hage tallaabo-tallaabo ah: maydhidda, kafanka, salaadda iyo aaska meydka. (73)
-- **EN:** Step-by-step Islamic funeral guide: washing, shrouding, prayer and burial. (75)
-- **AR:** دليل خطوة بخطوة لتجهيز الجنازة: الغسل والتكفين والصلاة والدفن. (59)
+- **EN:** Step-by-step Islamic funeral guide: washing, shrouding, prayer and burial. (74)
+- **AR:** دليل خطوة بخطوة لتجهيز الجنازة: الغسل والتكفين والصلاة والدفن. (62)
 
 ## 3. Full description
 

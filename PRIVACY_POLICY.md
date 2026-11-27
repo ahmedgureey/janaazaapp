@@ -18,7 +18,8 @@ To remember your preferences, the app saves the following **on your device only*
 - the selected language (Somali, Arabic or English);
 - the theme and text size;
 - your last choice of "man" or "woman" for the guidance;
-- the status of content updates: whether automatic updates are on, and when the last check was.
+- the status of content updates: whether automatic updates are on, when the last check and the last successful update were, the last result, and any downloaded update waiting to be used;
+- downloaded content packs (public religious content files), if online updates are enabled.
 
 It never leaves your device. Uninstalling the app deletes it.
 

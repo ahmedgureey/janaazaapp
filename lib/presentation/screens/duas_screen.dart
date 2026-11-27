@@ -76,10 +76,11 @@ class _DuaCard extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          ContentTags(status: dua.status, classification: dua.classification),
-          const SizedBox(height: AppSpacing.md),
+          // Title first, then its status: clear hierarchy.
           Text(dua.title.resolve(lang), style: t.titleMedium),
-          const SizedBox(height: AppSpacing.lg),
+          const SizedBox(height: AppSpacing.sm),
+          ContentTags(status: dua.status, classification: dua.classification),
+          const SizedBox(height: AppSpacing.xl),
           ArabicText(dua.arabicText, fontSize: 26),
           if (showMeaning) ...[
             const SizedBox(height: AppSpacing.lg),
@@ -95,7 +96,7 @@ class _DuaCard extends StatelessWidget {
           ],
           if (dua.sourceRefs.isNotEmpty) ...[
             const SizedBox(height: AppSpacing.lg),
-            SourceList(refs: dua.sourceRefs),
+            SourceList(refs: dua.sourceRefs, flat: true),
           ],
         ],
       ),

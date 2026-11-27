@@ -41,8 +41,8 @@
       }
     },
     {
-      "content_version": 1,
-      "last_updated": "2026-11-26",
+      "content_version": 2,
+      "last_updated": "2026-11-27",
       "gender": "both",
       "id": "dua.abu_salamah",
       "context": "at_death",
@@ -53,7 +53,7 @@
       },
       "arabic_text": "اللَّهُمَّ اغْفِرْ لأَبِي سَلَمَةَ وَارْفَعْ دَرَجَتَهُ فِي الْمَهْدِيِّينَ وَاخْلُفْهُ فِي عَقِبِهِ فِي الْغَابِرِينَ وَاغْفِرْ لَنَا وَلَهُ يَا رَبَّ الْعَالَمِينَ وَافْسَحْ لَهُ فِي قَبْرِهِ . وَنَوِّرْ لَهُ فِيهِ",
       "translation": {
-        "so": "Alloow u denbi dhaaf Abuu Salama, darajadiisana kor ugu qaad kuwa hanuunsan, ubadkiisa uga dambee kuwa haray, annaga iyo isagaba noo denbi dhaaf, Rabbiga caalamiintoow, qabrigiisana u ballaari una nuuree.",
+        "so": "Alloow u dembi dhaaf Abuu Salama, darajadiisana kor ugu qaad kuwa hanuunsan, ubadkiisa uga dambee kuwa haray, annaga iyo isagaba noo dembi dhaaf, Rabbiga caalamiintoow, qabrigiisana u ballaari una nuuree.",
         "ar": "اللهم اغفر لأبي سلمة وارفع درجته في المهديين، واخلفه في عقبه في الغابرين، واغفر لنا وله يا رب العالمين، وافسح له في قبره ونوّر له فيه.",
         "en": "O Allah, forgive Abu Salamah, raise his rank among the rightly guided, be his successor for those he left behind, forgive us and him, O Lord of the worlds, widen his grave and give him light in it."
       },
@@ -78,8 +78,8 @@
       }
     },
     {
-      "content_version": 1,
-      "last_updated": "2026-11-26",
+      "content_version": 2,
+      "last_updated": "2026-11-27",
       "gender": "both",
       "id": "dua.janazah_awf",
       "context": "janazah_prayer",
@@ -90,7 +90,7 @@
       },
       "arabic_text": "اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ وَعَافِهِ وَاعْفُ عَنْهُ وَأَكْرِمْ نُزُلَهُ وَوَسِّعْ مُدْخَلَهُ وَاغْسِلْهُ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ وَنَقِّهِ مِنَ الْخَطَايَا كَمَا نَقَّيْتَ الثَّوْبَ الأَبْيَضَ مِنَ الدَّنَسِ وَأَبْدِلْهُ دَارًا خَيْرًا مِنْ دَارِهِ وَأَهْلاً خَيْرًا مِنْ أَهْلِهِ وَزَوْجًا خَيْرًا مِنْ زَوْجِهِ وَأَدْخِلْهُ الْجَنَّةَ وَأَعِذْهُ مِنْ عَذَابِ الْقَبْرِ أَوْ مِنْ عَذَابِ النَّارِ",
       "translation": {
-        "so": "Alloow u denbi dhaaf, u naxariiso, caafimaad sii, cafi; sharaf u yeel martiqaadkiisa, ballaari meesha uu galayo; ku maydh biyo, baraf iyo roob-dhagax; denbiyada uga nadiifi sida maro cad wasakhda looga nadiifiyo; ugu beddel guri ka khayr badan gurigiisii, qoys ka khayr badan qoyskiisii iyo xaas ka khayr badan xaaskiisii; Jannada geli, kana magangeli cadaabka qabriga ama cadaabka naarta.",
+        "so": "Alloow u dembi dhaaf, u naxariiso, caafimaad sii, cafi; sharaf u yeel martiqaadkiisa, ballaari meesha uu galayo; ku maydh biyo, baraf iyo roob-dhagax; dembiyada uga nadiifi sida maro cad wasakhda looga nadiifiyo; ugu beddel guri ka khayr badan gurigiisii, qoys ka khayr badan qoyskiisii iyo xaas ka khayr badan xaaskiisii; Jannada geli, kana magangeli cadaabka qabriga ama cadaabka naarta.",
         "ar": "اللهم اغفر له وارحمه وعافه واعف عنه، وأكرم نزله ووسّع مدخله، واغسله بالماء والثلج والبرد، ونقّه من الخطايا كما نقّيت الثوب الأبيض من الدنس، وأبدله دارًا خيرًا من داره وأهلًا خيرًا من أهله وزوجًا خيرًا من زوجه، وأدخله الجنة وأعذه من عذاب القبر أو من عذاب النار.",
         "en": "O Allah, forgive him, have mercy on him, keep him safe and pardon him; honour his reception and widen his entry; wash him with water, snow and hail; cleanse him of sins as a white garment is cleansed of dirt; give him a home better than his home, a family better than his family and a spouse better than his spouse; admit him to Paradise and protect him from the punishment of the grave — or from the punishment of the Fire."
       },
@@ -115,8 +115,8 @@
       }
     },
     {
-      "content_version": 1,
-      "last_updated": "2026-11-26",
+      "content_version": 2,
+      "last_updated": "2026-11-27",
       "gender": "both",
       "id": "dua.janazah_general",
       "context": "janazah_prayer",
@@ -127,7 +127,7 @@
       },
       "arabic_text": "اللَّهُمَّ اغْفِرْ لِحَيِّنَا وَمَيِّتِنَا وَشَاهِدِنَا وَغَائِبِنَا وَصَغِيرِنَا وَكَبِيرِنَا وَذَكَرِنَا وَأُنْثَانَا اللَّهُمَّ مَنْ أَحْيَيْتَهُ مِنَّا فَأَحْيِهِ عَلَى الإِسْلاَمِ وَمَنْ تَوَفَّيْتَهُ مِنَّا فَتَوَفَّهُ عَلَى الإِيمَانِ اللَّهُمَّ لاَ تَحْرِمْنَا أَجْرَهُ وَلاَ تُضِلَّنَا بَعْدَهُ",
       "translation": {
-        "so": "Alloow u denbi dhaaf kuweenna nool iyo kuweenna dhintay, kuweenna jooga iyo kuweenna maqan, yaraheenna iyo waaweyneenna, raggeenna iyo dumarkeenna. Alloow qofkii aad nooleyso Islaam ku nooleey, qofkii aad oofsatana iimaan ku oofso. Alloow ha naga reebin ajarkiisa, hana na lumin isaga kadib.",
+        "so": "Alloow u dembi dhaaf kuweenna nool iyo kuweenna dhintay, kuweenna jooga iyo kuweenna maqan, yaraheenna iyo waaweyneenna, raggeenna iyo dumarkeenna. Alloow qofkii aad nooleyso Islaam ku nooleey, qofkii aad oofsatana iimaan ku oofso. Alloow ha naga reebin ajarkiisa, hana na lumin isaga ka dib.",
         "ar": "اللهم اغفر لحيّنا وميّتنا وشاهدنا وغائبنا وصغيرنا وكبيرنا وذكرنا وأنثانا، اللهم من أحييته منا فأحيه على الإسلام ومن توفيته منا فتوفه على الإيمان، اللهم لا تحرمنا أجره ولا تضلنا بعده.",
         "en": "O Allah, forgive our living and our dead, those present and those absent, our young and our old, our males and our females. O Allah, whoever of us You keep alive, keep alive upon Islam, and whoever of us You take, take upon faith. O Allah, do not deprive us of his reward and do not let us go astray after him."
       },

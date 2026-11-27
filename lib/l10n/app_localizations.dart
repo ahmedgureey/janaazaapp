@@ -115,19 +115,19 @@ abstract class AppLocalizations {
   /// No description provided for @navGuide.
   ///
   /// In so, this message translates to:
-  /// **'Hage'**
+  /// **'Hagaha'**
   String get navGuide;
 
   /// No description provided for @navDuas.
   ///
   /// In so, this message translates to:
-  /// **'Ducooyin'**
+  /// **'Ducooyinka'**
   String get navDuas;
 
   /// No description provided for @navSettings.
   ///
   /// In so, this message translates to:
-  /// **'Dejin'**
+  /// **'Dejinta'**
   String get navSettings;
 
   /// No description provided for @homeGreeting.
@@ -163,7 +163,7 @@ abstract class AppLocalizations {
   /// No description provided for @categoryKafanTitle.
   ///
   /// In so, this message translates to:
-  /// **'Kafan-gelinta'**
+  /// **'Kafanidda meydka'**
   String get categoryKafanTitle;
 
   /// No description provided for @categoryKafanSubtitle.
@@ -187,7 +187,7 @@ abstract class AppLocalizations {
   /// No description provided for @categoryBurialTitle.
   ///
   /// In so, this message translates to:
-  /// **'Aasidda'**
+  /// **'Aasidda meydka'**
   String get categoryBurialTitle;
 
   /// No description provided for @categoryBurialSubtitle.
@@ -253,7 +253,7 @@ abstract class AppLocalizations {
   /// No description provided for @previous.
   ///
   /// In so, this message translates to:
-  /// **'Hore'**
+  /// **'Kii hore'**
   String get previous;
 
   /// No description provided for @finish.
@@ -283,7 +283,7 @@ abstract class AppLocalizations {
   /// No description provided for @referencesEmpty.
   ///
   /// In so, this message translates to:
-  /// **'Tixraacyada waa la soo gelin doonaa marka nuxurka la ansixiyo.'**
+  /// **'Tixraacyadu waxay soo bixi doonaan marka nuxurka la ansixiyo.'**
   String get referencesEmpty;
 
   /// No description provided for @contentPendingTitle.
@@ -295,7 +295,7 @@ abstract class AppLocalizations {
   /// No description provided for @contentPendingBody.
   ///
   /// In so, this message translates to:
-  /// **'Tilmaamaha qaybtan waa la soo gelin doonaa marka culimadu ansixiyaan.'**
+  /// **'Tilmaamaha qaybtan waxaa lagu dari doonaa marka ay culimadu ansixiyaan.'**
   String get contentPendingBody;
 
   /// No description provided for @draftBadge.
@@ -343,7 +343,7 @@ abstract class AppLocalizations {
   /// No description provided for @duaContextAfterBurial.
   ///
   /// In so, this message translates to:
-  /// **'Aaska kadib'**
+  /// **'Aaska ka dib'**
   String get duaContextAfterBurial;
 
   /// No description provided for @duaContextCondolence.
@@ -379,7 +379,7 @@ abstract class AppLocalizations {
   /// No description provided for @settingsTheme.
   ///
   /// In so, this message translates to:
-  /// **'Midabka'**
+  /// **'Midabka shaashadda'**
   String get settingsTheme;
 
   /// No description provided for @themeSystem.
@@ -439,7 +439,7 @@ abstract class AppLocalizations {
   /// No description provided for @disclaimerBody.
   ///
   /// In so, this message translates to:
-  /// **'App-kani waa hage guud. Xaaladaha gaarka ah, la tasho sheekh ama imaam aad ku kalsoon tahay.'**
+  /// **'App-kani waa hage guud. Haddii xaaladdu gaar tahay, la tasho sheekh ama imaam aad ku kalsoon tahay.'**
   String get disclaimerBody;
 
   /// No description provided for @privacyNote.
@@ -499,7 +499,7 @@ abstract class AppLocalizations {
   /// No description provided for @reviewBanner.
   ///
   /// In so, this message translates to:
-  /// **'Nooca dib-u-eegista: nuxurkan culimo wali ma ansixin. Ha u qaadan xukun diini ah oo rasmi ah.'**
+  /// **'Nooca dib-u-eegista: culimadu weli ma ansixin nuxurkan. Ha u qaadan xukun diini ah oo rasmi ah.'**
   String get reviewBanner;
 
   /// No description provided for @classFardKifayah.
@@ -661,7 +661,7 @@ abstract class AppLocalizations {
   /// No description provided for @updatesAutoHint.
   ///
   /// In so, this message translates to:
-  /// **'Marka internet jiro, maalintii hal mar ayaa la hubiyaa.'**
+  /// **'Marka internet-ku jiro, maalintii hal mar ayaa la hubiyaa.'**
   String get updatesAutoHint;
 
   /// No description provided for @updatesCheck.
@@ -727,7 +727,7 @@ abstract class AppLocalizations {
   /// No description provided for @syncOffline.
   ///
   /// In so, this message translates to:
-  /// **'Internet lama helin. Nuxurka hadda jira ayaa weli la isticmaalayaa.'**
+  /// **'Internet lama helin. Nuxurka hadda jira ayaa la isticmaalayaa.'**
   String get syncOffline;
 
   /// No description provided for @syncServerError.
@@ -739,13 +739,13 @@ abstract class AppLocalizations {
   /// No description provided for @syncRejected.
   ///
   /// In so, this message translates to:
-  /// **'Cusboonaysiinta hubintu way ku guuldareysatay, lamana dhaqangelin. Nuxurkaagu isma beddelin.'**
+  /// **'Cusboonaysiintu kama gudbin hubinta, lamana dhaqangelin. Nuxurkaagu isma beddelin.'**
   String get syncRejected;
 
   /// No description provided for @syncNotConfigured.
   ///
   /// In so, this message translates to:
-  /// **'Cusboonaysiinta online lama habeyn. Nuxurka oo dhan wuxuu ku jiraa app-ka, internet la\'aanna wuu shaqeeyaa.'**
+  /// **'Cusboonaysiinta internet-ka weli lama diyaarin. Nuxurka oo dhan app-ka ayuu ku jiraa, internet la\'aanna wuu shaqeeyaa.'**
   String get syncNotConfigured;
 
   /// No description provided for @privacyPolicyTitle.
@@ -757,7 +757,7 @@ abstract class AppLocalizations {
   /// No description provided for @privacyPolicyBody.
   ///
   /// In so, this message translates to:
-  /// **'Hagidda Janaasada xog shakhsi ah ma ururiso, ma keydiso, mana la wadaagto.\n\n• Ma jiro is-diiwaangelin, koonto, xayeysiis, raadraac ama falanqeyn.\n• Luqadda, midabka, cabbirka qoraalka iyo doorashada nin/haweeney waxaa lagu keydiyaa taleefankaaga oo kaliya.\n• Nuxurka oo dhan wuxuu ku jiraa app-ka, internet la\'aanna wuu shaqeeyaa.\n• Haddii cusboonaysiinta online la shido, app-ku wuxuu soo dejiyaa faylal nuxur ah oo guud. Codsigaas wax xog shakhsi ah ah kuma jiraan; sida codsi kasta oo internet ah, adeegga martigeliyaha wuxuu arki karaa ciwaanka IP-ga.\n\nSu\'aalo: la xiriir horumariyaha adigoo isticmaalaya macluumaadka bogga dukaanka.'**
+  /// **'Hagidda Janaasada xog shakhsi ah ma ururiso, ma keydiso, mana la wadaagto.\n\n• Ma jiro is-diiwaangelin, koonto, xayeysiis, raadraac ama falanqeyn.\n• Luqadda, midabka shaashadda, cabbirka qoraalka iyo doorashada nin/haweeney waxaa lagu keydiyaa taleefankaaga oo kaliya.\n• Nuxurka oo dhan wuxuu ku jiraa app-ka, internet la\'aanna wuu shaqeeyaa.\n• Haddii cusboonaysiinta online la shido, app-ku wuxuu soo dejiyaa faylal nuxur ah oo guud. Codsiyadaas kuma jiraan xog shakhsi ah; sida codsi kasta oo internet ah, adeegga martigeliyaha wuxuu arki karaa ciwaanka IP-ga.\n\nSu\'aalo: la xiriir horumariyaha adigoo isticmaalaya macluumaadka bogga dukaanka.'**
   String get privacyPolicyBody;
 }
 

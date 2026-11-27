@@ -118,6 +118,28 @@ abstract final class ContentValidator {
       checkVerification(d.id, d.verification, d.sourceRefs);
     }
 
+    // Illustrations
+    final stepIds = {for (final s in repo.allSteps) s.id};
+    final illIds = <String>{};
+    for (final i in repo.allIllustrations) {
+      if (!illIds.add(i.id)) err(i.id, 'duplicate illustration id');
+      if (!i.isLocalFile && !i.file.startsWith('assets/illustrations/')) {
+        err(i.id, 'illustration file must be under assets/illustrations/');
+      }
+      if (!RegExp(r'\.(svg|png|webp)$', caseSensitive: false).hasMatch(i.file)) {
+        err(i.id, 'unsupported illustration format ${i.file}');
+      }
+      if (i.stepIds.isEmpty) err(i.id, 'illustration linked to no step');
+      for (final sid in i.stepIds) {
+        if (!stepIds.contains(sid)) err(i.id, 'illustration linked to unknown step $sid');
+      }
+      if (!i.caption.isComplete) err(i.id, 'illustration caption missing a translation');
+      if (!i.alt.isComplete) err(i.id, 'illustration alt text missing a translation');
+      if (i.isApproved && i.stepIds.any((sid) => !repo.allSteps.firstWhere((s) => s.id == sid).isApproved)) {
+        err(i.id, 'illustration approved before its step');
+      }
+    }
+
     return issues;
   }
 }

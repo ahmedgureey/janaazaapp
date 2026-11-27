@@ -64,10 +64,22 @@ Add `--dart-define=CONTENT_BASE_URL=https://…` only after a content host has b
 
 | Artifact | Path | Size | SHA-256 (prefix) | Signed with |
 |---|---|---|---|---|
-| Release APK (universal, 3 ABIs) | `build\app\outputs\flutter-apk\app-release.apk` | 55,028,174 bytes (52.5 MB) | `d238d636f230a488…` | **Android Debug** certificate (verified with `apksigner`) |
-| Release App Bundle | `build\app\outputs\bundle\release\app-release.aab` | 53,650,921 bytes (51.2 MB) | `58cb0fbc964560e0…` | Debug key (no `key.properties`) |
+| Release APK, store (universal, 3 ABIs) — rebuilt after the independent audit | `dist\apk\hagidda-janaasada-1.0.0-store-universal.apk` | 55,126,478 bytes (52.6 MB) | `c58f54ebeb47774c…` | **Android Debug** certificate |
+| Release App Bundle | **Not produced.** Since the independent audit, Gradle refuses `bundleRelease` without `key.properties` ("Refusing to produce a debug-signed bundle"). The earlier debug-signed AAB was deleted so it cannot be uploaded by mistake | — | — | — |
 
 - **Build times:** final rebuild 84 s (APK) and 34 s (AAB); the first cold build took 197 s.
 - **Store build content:** these artifacts were built **without** `SHOW_DRAFT_CONTENT`, so they show **no religious content** ("Content under review") until items are approved. This is intended.
 - **Size:** the universal APK contains three architectures. Google Play delivers per-device splits from the AAB; for a smaller test APK, use `flutter build apk --split-per-abi`. Each `libapp.so` is about 6.5–7.1 MB.
 - **Not done:** installing and running on a device. No phone is connected and no emulator image is installed.
+
+## 6. Review APKs (for scholars and testers only)
+
+Built with `--dart-define=SHOW_DRAFT_CONTENT=true`, so they **show unapproved content**, clearly labelled ("Sugaya hubin", review banner). **Never publish or share them publicly.** Each one contains a single CPU architecture:
+
+| File (in `dist\apk\`) | Size | SHA-256 (prefix) | Install on |
+|---|---|---|---|
+| `hagidda-janaasada-1.0.0-review-arm64-v8a.apk` | 19,284,844 B | `43eb5769a5095ab7…` | Most modern Android phones |
+| `hagidda-janaasada-1.0.0-review-armeabi-v7a.apk` | 16,791,864 B | `29d4e1ae18a6813f…` | Older 32-bit phones |
+| `hagidda-janaasada-1.0.0-review-x86_64.apk` | 20,768,616 B | `ad8758eacb0033f9…` | Emulators |
+
+All files in `dist/apk` pass `zipalign -c -P 16` and are debug-signed. `dist/` is git-ignored.

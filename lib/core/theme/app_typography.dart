@@ -16,11 +16,12 @@ abstract final class AppTypography {
 
   static TextTheme textTheme(Color ink, Color muted) {
     return TextTheme(
+      // Page titles: calm, not oversized.
       displaySmall: TextStyle(
-        fontSize: 30,
-        height: 1.2,
+        fontSize: 26,
+        height: 1.25,
         fontWeight: FontWeight.w600,
-        letterSpacing: -0.3,
+        letterSpacing: -0.2,
         color: ink,
       ),
       headlineSmall: TextStyle(

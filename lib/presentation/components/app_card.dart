@@ -41,3 +41,36 @@ class AppCard extends StatelessWidget {
     return onTap == null ? card : MergeSemantics(child: Semantics(button: true, child: card));
   }
 }
+
+/// One calm surface holding related rows, separated by hairline dividers —
+/// used instead of a stack of separately bordered cards.
+class AppGroup extends StatelessWidget {
+  const AppGroup({super.key, required this.children, this.dividerIndent = 0});
+
+  final List<Widget> children;
+
+  /// Start indent of the dividers (e.g. to align with row text).
+  final double dividerIndent;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    return Material(
+      color: scheme.surface,
+      shape: RoundedRectangleBorder(
+        borderRadius: AppRadii.lgAll,
+        side: BorderSide(color: scheme.outlineVariant),
+      ),
+      clipBehavior: Clip.antiAlias,
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          for (var i = 0; i < children.length; i++) ...[
+            if (i > 0) Divider(indent: dividerIndent),
+            children[i],
+          ],
+        ],
+      ),
+    );
+  }
+}

@@ -2,7 +2,7 @@
 
 A free, offline-first Flutter app that guides families and volunteers step by step through Islamic funeral procedures: washing, shrouding, the funeral prayer, duas and burial. It is in **Somali (default), Arabic (RTL) and English**, with separate male and female guidance where the procedures differ.
 
-> **Release status: NOT READY FOR RELEASE.** The religious content is researched and referenced, but **no item has been approved by a scholar yet**, so store builds intentionally show "Content under review". See `FINAL_AUDIT_REPORT.md` and `RELEASE_CHECKLIST.md`.
+> **Release status: NOT READY FOR RELEASE.** The religious content is researched and referenced, but **no item has been approved by a scholar yet**, so store builds intentionally show "Content under review". See `FINAL_INDEPENDENT_AUDIT.md`, `RELEASE_BLOCKERS.md` and `RELEASE_CHECKLIST.md`.
 
 ## Features
 - Guidance in 5 categories, with step-by-step navigation, progress and a male/female choice.
@@ -25,7 +25,7 @@ assets/content/        bundled content pack (JSON) — the source of truth
 assets/illustrations/  SVG diagrams + illustrations.json
 tool/                  illustration/icon generators, publish tool, perf script, web preview server
 backend/supabase/      optional backend design (not deployed)
-test/                  101 automated tests
+test/                  112 automated tests
 ```
 
 ## Common commands
@@ -65,6 +65,7 @@ Release builds are described in `ANDROID_RELEASE_GUIDE.md` and `IOS_RELEASE_GUID
 | Content | `ISLAMIC_CONTENT_AUDIT.md`, `ISLAMIC_SOURCES.md`, `CONTENT_VERIFICATION_REPORT.md`, `SCHOLAR_REVIEW_CHECKLIST.md` |
 | Illustrations | `ILLUSTRATION_GUIDELINES.md`, `ILLUSTRATION_PROMPTS.md`, `ASSET_MANIFEST.json`, `VISUAL_REVIEW_CHECKLIST.md` |
 | Architecture | `OFFLINE_ARCHITECTURE.md`, `DATABASE_SCHEMA.md`, `BACKEND_ARCHITECTURE.md`, `CONTENT_SYNC.md`, `SECURITY_GUIDELINES.md` |
+| Final audit | `FINAL_INDEPENDENT_AUDIT.md`, `PRODUCTION_READINESS_SCORECARD.md`, `RELEASE_BLOCKERS.md`, `POST_LAUNCH_MAINTENANCE.md` |
 | Release | `FINAL_AUDIT_REPORT.md`, `QA_TEST_REPORT.md`, `BUG_FIX_REPORT.md`, `PERFORMANCE_REPORT.md`, `SECURITY_AUDIT.md`, `PRIVACY_POLICY.md`, `ANDROID_RELEASE_GUIDE.md`, `IOS_RELEASE_GUIDE.md`, `STORE_LISTING.md`, `RELEASE_CHECKLIST.md`, `CHANGELOG.md` |
 
 ## Important rule

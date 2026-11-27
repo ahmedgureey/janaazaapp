@@ -43,6 +43,14 @@ abstract final class AppSizes {
   static const double minTouchTarget = 48;
 }
 
+/// Icon sizes — one scale for the whole app (all icons are Material
+/// "rounded/outlined" with the same stroke weight).
+abstract final class AppIconSize {
+  static const double sm = 18;
+  static const double md = 22;
+  static const double lg = 28;
+}
+
 /// Motion durations.
 abstract final class AppDurations {
   static const Duration fast = Duration(milliseconds: 150);
