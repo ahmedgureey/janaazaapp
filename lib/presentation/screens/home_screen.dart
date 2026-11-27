@@ -45,10 +45,6 @@ class HomeScreen extends StatelessWidget {
           Text(l.homeGreeting, style: t.displaySmall),
           const SizedBox(height: AppSpacing.xs),
           Text(l.homeIntro, style: t.bodyLarge?.copyWith(color: Theme.of(context).colorScheme.onSurfaceVariant)),
-          if (settings.content.showsUnapproved) ...[
-            const SizedBox(height: AppSpacing.lg),
-            const ReviewBanner(),
-          ],
           const SizedBox(height: AppSpacing.xl),
           SectionHeader(l.homeSections),
           AppGroup(

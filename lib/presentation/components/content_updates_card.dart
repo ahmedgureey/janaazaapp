@@ -26,7 +26,8 @@ class ContentUpdatesCard extends StatelessWidget {
 
     Widget body(BuildContext context) {
       final configured = ctrl?.isConfigured ?? false;
-      final status = !configured ? SyncStatus.notConfigured : ctrl!.lastStatus;
+      // When online updates are not set up, no message is shown.
+      final status = configured ? ctrl!.lastStatus : null;
       final pending = ctrl?.pendingVersion != null;
       return Column(
         crossAxisAlignment: CrossAxisAlignment.start,

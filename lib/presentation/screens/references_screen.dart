@@ -74,8 +74,6 @@ class _SourceCard extends StatelessWidget {
     final l = context.l10n;
     final lang = AppScope.of(context).language.code;
     final t = Theme.of(context).textTheme;
-    final scheme = Theme.of(context).colorScheme;
-
     return AppCard(
       selected: highlighted,
       child: Column(
@@ -101,23 +99,7 @@ class _SourceCard extends StatelessWidget {
           for (final r in refs)
             Padding(
               padding: const EdgeInsets.only(top: AppSpacing.md),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(
-                    sourceRefLabel(l, source, r, lang),
-                    style: t.bodyMedium?.copyWith(fontWeight: FontWeight.w600),
-                  ),
-                  if (r.url != null)
-                    SelectableText(
-                      r.url!,
-                      style: t.bodySmall?.copyWith(color: scheme.primary),
-                      textDirection: TextDirection.ltr,
-                    ),
-                  if (!r.checkedOnline)
-                    Text(l.notCheckedOnline, style: t.bodySmall),
-                ],
-              ),
+              child: Text(sourceRefLabel(l, source, r, lang), style: t.bodyMedium),
             ),
         ],
       ),

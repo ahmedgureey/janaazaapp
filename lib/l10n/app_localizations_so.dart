@@ -221,10 +221,6 @@ class AppLocalizationsSo extends AppLocalizations {
   String get statusRejected => 'La diiday';
 
   @override
-  String get reviewBanner =>
-      'Nooca dib-u-eegista: culimadu weli ma ansixin nuxurkan. Ha u qaadan xukun diini ah oo rasmi ah.';
-
-  @override
   String get classFardKifayah => 'Fard kifaayo';
 
   @override
@@ -288,15 +284,9 @@ class AppLocalizationsSo extends AppLocalizations {
   String get duaContextVisitingGraves => 'Booqashada qabuuraha';
 
   @override
-  String get notCheckedOnline => 'Lama hubin';
-
-  @override
   String contentVersion(String version) {
     return 'Nooca nuxurka $version';
   }
-
-  @override
-  String get illustrationPending => 'Sawir lama ansixin';
 
   @override
   String get updatesTitle => 'Cusboonaysiinta nuxurka';
@@ -357,13 +347,6 @@ class AppLocalizationsSo extends AppLocalizations {
       'Cusboonaysiinta internet-ka weli lama diyaarin. Nuxurka oo dhan app-ka ayuu ku jiraa, internet la\'aanna wuu shaqeeyaa.';
 
   @override
-  String get privacyPolicyTitle => 'Siyaasadda asturnaanta';
-
-  @override
-  String get privacyPolicyBody =>
-      'Hagidda Janaasada xog shakhsi ah ma ururiso, ma keydiso, mana la wadaagto.\n\n• Ma jiro is-diiwaangelin, koonto, xayeysiis, raadraac ama falanqeyn.\n• Luqadda, midabka shaashadda, cabbirka qoraalka iyo doorashada nin/haweeney waxaa lagu keydiyaa taleefankaaga oo kaliya.\n• Nuxurka oo dhan wuxuu ku jiraa app-ka, internet la\'aanna wuu shaqeeyaa.\n• Haddii cusboonaysiinta online la shido, app-ku wuxuu soo dejiyaa faylal nuxur ah oo guud. Codsiyadaas kuma jiraan xog shakhsi ah; sida codsi kasta oo internet ah, adeegga martigeliyaha wuxuu arki karaa ciwaanka IP-ga.\n\nSu\'aalo: la xiriir horumariyaha adigoo isticmaalaya macluumaadka bogga dukaanka.';
-
-  @override
   String get relatedDuas => 'Ducooyinka la xiriira';
 
   @override
@@ -371,4 +354,7 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get referencesSubtitle => 'Kutubta iyo xadiisyada laga soo xigtay';
+
+  @override
+  String get duaGenderTitle => 'Ragga iyo dumarka: farqiga';
 }

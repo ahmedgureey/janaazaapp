@@ -16,7 +16,6 @@ import '../components/religious_widgets.dart';
 import '../components/selection_cards.dart';
 import '../navigation.dart';
 import 'category_overview_screen.dart';
-import 'duas_screen.dart';
 
 /// One step per page: illustration, title, instruction, optional Arabic text,
 /// note and references. Swipe or use Previous / Next.
@@ -150,7 +149,6 @@ class _StepPage extends StatelessWidget {
   Widget build(BuildContext context) {
     final l = context.l10n;
     final lang = AppScope.of(context).language.code;
-    final related = AppScope.of(context).content.relatedDuas(step);
     final t = Theme.of(context).textTheme;
 
     return PageBody(
@@ -182,22 +180,6 @@ class _StepPage extends StatelessWidget {
           if (step.differences != null) ...[
             const SizedBox(height: AppSpacing.xl),
             DifferencesPanel(differences: step.differences!),
-          ],
-          // The dua from the same hadith: one tap to its full text, Arabic and
-          // meaning in the Duas section, instead of repeating it here.
-          if (related.isNotEmpty) ...[
-            const SizedBox(height: AppSpacing.xl),
-            SectionHeader(l.relatedDuas),
-            AppGroup(
-              children: [
-                for (final d in related)
-                  LinkRow(
-                    icon: Icons.menu_book_outlined,
-                    title: d.title.resolve(lang),
-                    onTap: () => DuasScreen.open(context, [d]),
-                  ),
-              ],
-            ),
           ],
           if (step.sourceRefs.isNotEmpty) ...[
             const SizedBox(height: AppSpacing.xl),

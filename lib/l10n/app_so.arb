@@ -90,7 +90,6 @@
   "statusVerified": "La hubiyay · lama ansixin",
   "statusApproved": "La ansixiyay",
   "statusRejected": "La diiday",
-  "reviewBanner": "Nooca dib-u-eegista: culimadu weli ma ansixin nuxurkan. Ha u qaadan xukun diini ah oo rasmi ah.",
   "classFardKifayah": "Fard kifaayo",
   "classWajib": "Waajib",
   "classSunnah": "Sunno",
@@ -112,7 +111,6 @@
   "schoolMajority": "Inta badan culimada",
   "schoolOther": "Aragti kale",
   "duaContextVisitingGraves": "Booqashada qabuuraha",
-  "notCheckedOnline": "Lama hubin",
   "contentVersion": "Nooca nuxurka {version}",
   "@contentVersion": {
     "placeholders": {
@@ -121,7 +119,6 @@
       }
     }
   },
-  "illustrationPending": "Sawir lama ansixin",
   "updatesTitle": "Cusboonaysiinta nuxurka",
   "updatesAuto": "Si toos ah u cusboonaysii",
   "updatesAutoHint": "Marka internet-ku jiro, maalintii hal mar ayaa la hubiyaa.",
@@ -139,8 +136,6 @@
   "syncServerError": "Adeegga cusboonaysiinta hadda lama heli karo. Mar dambe isku day.",
   "syncRejected": "Cusboonaysiintu kama gudbin hubinta, lamana dhaqangelin. Nuxurkaagu isma beddelin.",
   "syncNotConfigured": "Cusboonaysiinta internet-ka weli lama diyaarin. Nuxurka oo dhan app-ka ayuu ku jiraa, internet la'aanna wuu shaqeeyaa.",
-  "privacyPolicyTitle": "Siyaasadda asturnaanta",
-  "privacyPolicyBody": "Hagidda Janaasada xog shakhsi ah ma ururiso, ma keydiso, mana la wadaagto.\n\n• Ma jiro is-diiwaangelin, koonto, xayeysiis, raadraac ama falanqeyn.\n• Luqadda, midabka shaashadda, cabbirka qoraalka iyo doorashada nin/haweeney waxaa lagu keydiyaa taleefankaaga oo kaliya.\n• Nuxurka oo dhan wuxuu ku jiraa app-ka, internet la'aanna wuu shaqeeyaa.\n• Haddii cusboonaysiinta online la shido, app-ku wuxuu soo dejiyaa faylal nuxur ah oo guud. Codsiyadaas kuma jiraan xog shakhsi ah; sida codsi kasta oo internet ah, adeegga martigeliyaha wuxuu arki karaa ciwaanka IP-ga.\n\nSu'aalo: la xiriir horumariyaha adigoo isticmaalaya macluumaadka bogga dukaanka.",
   "relatedDuas": "Ducooyinka la xiriira",
   "@relatedDuas": {
     "description": "Heading/link on a step or category to duas that come from the same hadith"
@@ -152,5 +147,9 @@
   "referencesSubtitle": "Kutubta iyo xadiisyada laga soo xigtay",
   "@referencesSubtitle": {
     "description": "Subtitle of the References entry on the Home screen"
+  },
+  "duaGenderTitle": "Ragga iyo dumarka: farqiga",
+  "@duaGenderTitle": {
+    "description": "Title of the collapsible panel on a dua explaining how the wording differs for a male and a female deceased"
   }
 }

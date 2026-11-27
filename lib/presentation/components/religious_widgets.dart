@@ -5,7 +5,6 @@ import '../../core/l10n/l10n.dart';
 import '../../core/theme/app_spacing.dart';
 import '../../domain/models.dart';
 import '../labels.dart';
-import '../screens/references_screen.dart';
 import 'app_card.dart';
 import 'content_widgets.dart';
 
@@ -18,21 +17,19 @@ class ContentTags extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    // The review status is not displayed (store builds only show approved
+    // content anyway); the classification (e.g. "Sunnah") is.
     final l = context.l10n;
-    final approved = status == VerificationStatus.approved;
-    if (approved && classification == null) return const SizedBox.shrink();
+    if (classification == null) return const SizedBox.shrink();
     return Wrap(
       spacing: AppSpacing.sm,
       runSpacing: AppSpacing.sm,
-      children: [
-        if (!approved) InfoTag(label: status.label(l), warning: true),
-        if (classification != null) InfoTag(label: classification!.label(l)),
-      ],
+      children: [InfoTag(label: classification!.label(l))],
     );
   }
 }
 
-/// Tappable list of references, each with its authenticity grade.
+/// List of references: book and number only, as plain text (not tappable).
 class SourceList extends StatelessWidget {
   const SourceList({super.key, required this.refs, this.flat = false});
 
@@ -67,11 +64,6 @@ class SourceList extends StatelessWidget {
                 _ReferenceRow(
                   flat: flat,
                   label: sourceRefLabel(l, settings.content.sourceById(refs[i].sourceId), refs[i], lang),
-                  onTap: () => Navigator.of(context).push(
-                    MaterialPageRoute<void>(
-                      builder: (_) => ReferencesScreen(highlightId: refs[i].sourceId),
-                    ),
-                  ),
                 ),
               ],
             ],
@@ -83,38 +75,25 @@ class SourceList extends StatelessWidget {
 }
 
 class _ReferenceRow extends StatelessWidget {
-  const _ReferenceRow({required this.label, required this.onTap, this.flat = false});
+  const _ReferenceRow({required this.label, this.flat = false});
 
   final String label;
   final bool flat;
-  final VoidCallback onTap;
 
   @override
   Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
     final t = Theme.of(context).textTheme;
-    return MergeSemantics(
-      child: Semantics(
-        button: true,
-        child: InkWell(
-          onTap: onTap,
-          child: ConstrainedBox(
-            constraints: const BoxConstraints(minHeight: AppSizes.minTouchTarget),
-            child: Padding(
-              padding: EdgeInsets.symmetric(horizontal: flat ? 0 : AppSpacing.lg, vertical: AppSpacing.md),
-              child: Row(
-                children: [
-                  Icon(Icons.menu_book_outlined, size: AppIconSize.sm, color: scheme.primary),
-                  const SizedBox(width: AppSpacing.md),
-                  Expanded(
-                    child: Text(label, style: t.bodyMedium?.copyWith(color: scheme.primary, height: 1.35)),
-                  ),
-                  Icon(Icons.chevron_right_rounded, size: AppIconSize.sm, color: scheme.onSurfaceVariant),
-                ],
-              ),
-            ),
+    return Padding(
+      padding: EdgeInsets.symmetric(horizontal: flat ? 0 : AppSpacing.lg, vertical: AppSpacing.md),
+      child: Row(
+        children: [
+          Icon(Icons.menu_book_outlined, size: AppIconSize.sm, color: scheme.onSurfaceVariant),
+          const SizedBox(width: AppSpacing.md),
+          Expanded(
+            child: Text(label, style: t.bodyMedium?.copyWith(color: scheme.onSurface, height: 1.35)),
           ),
-        ),
+        ],
       ),
     );
   }
@@ -156,6 +135,32 @@ class DifferencesPanel extends StatelessWidget {
               SourceList(refs: differences.sourceRefs),
             ],
           ],
+        ),
+      ),
+    );
+  }
+}
+
+/// Collapsible "Men and women" panel for a dua whose wording differs for a
+/// male and a female deceased. Shows the content's own note, unchanged.
+class GenderDifferencePanel extends StatelessWidget {
+  const GenderDifferencePanel({super.key, required this.text});
+
+  final String text;
+
+  @override
+  Widget build(BuildContext context) {
+    final t = Theme.of(context).textTheme;
+    return AppCard(
+      padding: EdgeInsets.zero,
+      child: Theme(
+        data: Theme.of(context).copyWith(dividerColor: Colors.transparent),
+        child: ExpansionTile(
+          leading: const Icon(Icons.wc_rounded),
+          title: Text(context.l10n.duaGenderTitle, style: t.titleSmall),
+          childrenPadding: const EdgeInsets.fromLTRB(AppSpacing.lg, 0, AppSpacing.lg, AppSpacing.lg),
+          expandedCrossAxisAlignment: CrossAxisAlignment.start,
+          children: [Text(text, style: t.bodyMedium)],
         ),
       ),
     );

@@ -114,39 +114,6 @@ class InfoTag extends StatelessWidget {
   }
 }
 
-/// Banner shown in reviewer builds so unapproved content is never mistaken
-/// for authoritative guidance.
-class ReviewBanner extends StatelessWidget {
-  const ReviewBanner({super.key});
-
-  @override
-  Widget build(BuildContext context) {
-    final dark = Theme.of(context).brightness == Brightness.dark;
-    final fg = dark ? AppColors.warningContainer : AppColors.warning;
-    return Container(
-      width: double.infinity,
-      padding: const EdgeInsets.all(AppSpacing.md),
-      decoration: BoxDecoration(
-        color: dark ? AppColors.warning.withValues(alpha: 0.2) : AppColors.warningContainer,
-        borderRadius: AppRadii.mdAll,
-      ),
-      child: Row(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Icon(Icons.rate_review_outlined, size: 20, color: fg),
-          const SizedBox(width: AppSpacing.md),
-          Expanded(
-            child: Text(
-              context.l10n.reviewBanner,
-              style: Theme.of(context).textTheme.bodySmall?.copyWith(color: fg),
-            ),
-          ),
-        ],
-      ),
-    );
-  }
-}
-
 /// Note / caution box.
 class NoteBox extends StatelessWidget {
   const NoteBox({super.key, required this.text, this.icon = Icons.info_outline});
@@ -259,17 +226,7 @@ class IllustrationFrame extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Stack(
-            children: [
-              image,
-              if (ill != null && !ill.isApproved)
-                PositionedDirectional(
-                  top: AppSpacing.sm,
-                  start: AppSpacing.sm,
-                  child: InfoTag(label: l.illustrationPending, warning: true),
-                ),
-            ],
-          ),
+          image,
           if (ill != null) ...[
             const SizedBox(height: AppSpacing.sm),
             ExcludeSemantics(

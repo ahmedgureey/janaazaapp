@@ -94,7 +94,7 @@ Future<void> _visitEverything(WidgetTester tester, AppSettings s) async {
   await tester.tap(find.text(l.navSettings).last);
   await tester.pumpAndSettle();
   await _scrollAll(tester, 'settings');
-  for (final sheet in [l.about, l.privacyPolicyTitle]) {
+  for (final sheet in [l.about]) {
     await _tapInList(tester, sheet);
     await _scrollAll(tester, sheet);
     await tester.tapAt(const Offset(10, 10));

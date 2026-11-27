@@ -81,31 +81,6 @@ void main() {
     });
   });
 
-  group('Privacy policy in app (store requirement)', () {
-    for (final lang in AppLanguage.values) {
-      testWidgets('reachable from Settings (${lang.code})', (tester) async {
-        final s = await _settings(locale: lang.code);
-        await _pump(tester, s);
-        final l = AppLocalizations.of(tester.element(find.byType(Scaffold).first));
-        await tester.tap(find.text(l.navSettings));
-        await tester.pumpAndSettle();
-        final vertical = find.byWidgetPredicate((w) => w is Scrollable && w.axisDirection == AxisDirection.down);
-        await tester.scrollUntilVisible(find.text(l.privacyPolicyTitle), 150, scrollable: vertical.last);
-        // Scroll a little further so the tile is clear of the bottom navigation bar.
-        await tester.drag(vertical.last, const Offset(0, -200));
-        await tester.pumpAndSettle();
-        await tester.tap(find.text(l.privacyPolicyTitle));
-        await tester.pumpAndSettle();
-        expect(find.text(l.privacyPolicyBody), findsOneWidget);
-        // Tapping outside the sheet (on the dimmed barrier) closes it.
-        await tester.tapAt(const Offset(20, 20));
-        await tester.pumpAndSettle();
-        expect(find.text(l.privacyPolicyBody), findsNothing);
-        expect(tester.takeException(), isNull);
-      });
-    }
-  });
-
   group('Home step counts', () {
     testWidgets('no misleading count before the man/woman choice', (tester) async {
       final s = await _settings();

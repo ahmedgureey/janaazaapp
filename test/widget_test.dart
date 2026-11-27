@@ -144,7 +144,7 @@ void main() {
       await tester.tap(find.text('Bilow'));
       await tester.pumpAndSettle();
       expect(find.text('Xukunka maydhidda meydka'), findsOneWidget);
-      expect(find.text('Sugaya hubin'), findsOneWidget);
+      expect(find.text('Sugaya hubin'), findsNothing); // review status not shown
       expect(find.text('Fard kifaayo'), findsOneWidget);
       expect(tester.getSize(find.byType(FilledButton)).height, lessThan(80));
     });
@@ -164,18 +164,20 @@ void main() {
       await tester.tap(find.text('Kala duwanaanshaha culimada'));
       await tester.pumpAndSettle();
       expect(find.text('Inta badan culimada'), findsOneWidget);
-      await tester.scrollUntilVisible(find.text('Saxiix al-Bukhaari 1253 · Saxiix'), 120,
+      await tester.scrollUntilVisible(find.text('Saxiix al-Bukhaari 1253'), 120,
           scrollable: vertical.last);
-      expect(find.text('Saxiix al-Bukhaari 1253 · Saxiix'), findsWidgets);
+      // Book and number only (no grade).
+      expect(find.text('Saxiix al-Bukhaari 1253'), findsWidgets);
+      expect(find.textContaining('· Saxiix'), findsNothing);
       expect(tester.takeException(), isNull);
     });
 
-    testWidgets('duas show Arabic RTL, meaning and review banner', (tester) async {
+    testWidgets('duas show Arabic RTL and meaning, no review banner', (tester) async {
       final s = await _settings();
       await _pump(tester, s, _sizes[1]);
       await tester.tap(find.text('Ducooyinka'));
       await tester.pumpAndSettle();
-      expect(find.byType(ReviewBanner), findsOneWidget);
+      expect(find.textContaining('Nooca dib-u-eegista'), findsNothing);
       expect(find.text('Ducada musiibada'), findsOneWidget);
       final arabic = find.textContaining('إِنَّا لِلَّهِ');
       expect(arabic, findsOneWidget);
@@ -183,7 +185,7 @@ void main() {
     });
 
     for (final lang in AppLanguage.values) {
-      testWidgets('illustration shows with caption and review tag (${lang.code})', (tester) async {
+      testWidgets('illustration shows with caption, no review tag (${lang.code})', (tester) async {
         final s = await _settings(locale: lang.code, extra: {'lastGender': 'male'});
         await _pump(tester, s, _sizes[0]);
         final l = AppLocalizations.of(tester.element(find.byType(Scaffold).first));
@@ -195,7 +197,7 @@ void main() {
         final ill = s.content.illustrationFor(step)!;
         expect(find.byType(SvgPicture), findsOneWidget);
         expect(find.text(ill.caption.resolve(lang.code)), findsOneWidget);
-        expect(find.text(l.illustrationPending), findsOneWidget);
+        expect(find.text('Sawir lama ansixin'), findsNothing);
         expect(tester.takeException(), isNull);
       });
     }
@@ -209,7 +211,8 @@ void main() {
         await tester.pumpAndSettle();
         await _tapScrolledFind(tester, find.text(l.updatesTitle));
         expect(find.text(l.updatesTitle), findsOneWidget);
-        await _tapScrolledFind(tester, find.text(l.syncNotConfigured));
+        await _tapScrolledFind(tester, find.text(l.updatesNever));
+        expect(find.text(l.syncNotConfigured), findsNothing, reason: "message removed on request");
         expect(find.text(l.originBundled), findsOneWidget);
         expect(find.text(l.updatesNever), findsOneWidget);
         expect(find.text(l.updatesCheck), findsNothing, reason: 'no button when updates are off');

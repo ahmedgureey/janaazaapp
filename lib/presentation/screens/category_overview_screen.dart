@@ -11,7 +11,6 @@ import '../components/selection_cards.dart';
 import '../components/content_widgets.dart';
 import '../components/page_body.dart';
 import '../labels.dart';
-import 'duas_screen.dart';
 import 'gender_selection_sheet.dart';
 import 'step_viewer_screen.dart';
 
@@ -31,7 +30,6 @@ class CategoryOverviewScreen extends StatelessWidget {
     final settings = AppScope.of(context);
     final gender = effectiveGender(settings);
     final steps = settings.content.stepsFor(category, gender);
-    final related = settings.content.relatedDuasForCategory(category, gender);
     final lang = settings.language.code;
     final t = Theme.of(context).textTheme;
 
@@ -84,22 +82,6 @@ class CategoryOverviewScreen extends StatelessWidget {
                         ),
                     ],
                   ),
-                  // Duas of this stage, linked (not copied) from the Duas tab.
-                  if (related.isNotEmpty) ...[
-                    const SizedBox(height: AppSpacing.xl),
-                    SectionHeader(l.relatedDuas),
-                    AppGroup(
-                      dividerIndent: AppSpacing.lg + 32 + AppSpacing.lg,
-                      children: [
-                        for (final d in related)
-                          LinkRow(
-                            icon: Icons.menu_book_outlined,
-                            title: d.title.resolve(lang),
-                            onTap: () => DuasScreen.open(context, [d]),
-                          ),
-                      ],
-                    ),
-                  ],
                 ],
               ),
             ),

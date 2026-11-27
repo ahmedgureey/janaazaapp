@@ -13,46 +13,28 @@ import '../components/religious_widgets.dart';
 
 /// Duas grouped by context. Each dua is shown in full inline (Arabic first,
 /// then meaning and source), so no separate detail screen is needed.
-///
-/// With [only], the same authoritative cards are shown for a subset (the duas
-/// a guidance step links to) as a pushed page with a back button, so the text
-/// lives in one place and steps link to it instead of repeating it.
 class DuasScreen extends StatelessWidget {
-  const DuasScreen({super.key, this.only, this.title});
-
-  final List<Dua>? only;
-  final String? title;
-
-  /// Opens the given duas as a page on top of the current screen.
-  static Future<void> open(BuildContext context, List<Dua> duas, {String? title}) =>
-      Navigator.of(context).push(
-        MaterialPageRoute<void>(builder: (_) => DuasScreen(only: duas, title: title)),
-      );
+  const DuasScreen({super.key});
 
   @override
   Widget build(BuildContext context) {
     final l = context.l10n;
     final settings = AppScope.of(context);
-    final duas = only ?? settings.content.duas();
-    final pushed = only != null;
+    final duas = settings.content.duas();
 
     final grouped = <DuaContext, List<Dua>>{
       for (final c in DuaContext.values)
         if (duas.any((d) => d.context == c)) c: duas.where((d) => d.context == c).toList(),
     };
 
-    final list = PageBody(
+    return PageBody(
       child: ListView(
-        padding: EdgeInsets.fromLTRB(
-          AppSpacing.gutter, pushed ? AppSpacing.sm : AppSpacing.xl, AppSpacing.gutter, AppSpacing.xxl,
+        padding: const EdgeInsets.fromLTRB(
+          AppSpacing.gutter, AppSpacing.xl, AppSpacing.gutter, AppSpacing.xxl,
         ),
         children: [
-          if (!pushed) PageHeader(title: l.duasTitle, subtitle: l.duasIntro),
-          if (settings.content.showsUnapproved) ...[
-            if (!pushed) const SizedBox(height: AppSpacing.xl),
-            const ReviewBanner(),
-          ],
-          SizedBox(height: pushed ? AppSpacing.xl : AppSpacing.xxl),
+          PageHeader(title: l.duasTitle, subtitle: l.duasIntro),
+          const SizedBox(height: AppSpacing.xxl),
           if (grouped.isEmpty)
             EmptyState(
               icon: Icons.menu_book_outlined,
@@ -70,8 +52,6 @@ class DuasScreen extends StatelessWidget {
         ],
       ),
     );
-    if (!pushed) return list;
-    return Scaffold(appBar: AppTopBar(title: title ?? l.duasTitle), body: list);
   }
 }
 
@@ -106,9 +86,14 @@ class _DuaCard extends StatelessWidget {
             const SizedBox(height: AppSpacing.xs),
             Text(dua.translation.resolve(lang), style: t.bodyLarge),
           ],
+          // A note about men and women (e.g. masculine "lahu" vs feminine
+          // "lahaa") opens in its own panel; other notes stay as a note.
           if (dua.note != null) ...[
             const SizedBox(height: AppSpacing.lg),
-            NoteBox(text: dua.note!.resolve(lang)),
+            if (_isGenderNote(dua))
+              GenderDifferencePanel(text: dua.note!.resolve(lang))
+            else
+              NoteBox(text: dua.note!.resolve(lang)),
           ],
           if (dua.sourceRefs.isNotEmpty) ...[
             const SizedBox(height: AppSpacing.lg),
@@ -119,3 +104,9 @@ class _DuaCard extends StatelessWidget {
     );
   }
 }
+
+/// True when the dua's existing note is about the difference between a man
+/// and a woman. Read from the English note so it works for every UI language;
+/// no religious text is generated here.
+bool _isGenderNote(Dua d) =>
+    RegExp(r'\b(woman|women|feminine|masculine)\b', caseSensitive: false).hasMatch(d.note?.resolve('en') ?? '');

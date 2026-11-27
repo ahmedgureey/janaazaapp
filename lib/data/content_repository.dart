@@ -141,26 +141,6 @@ class ContentRepository {
 
   List<Dua> duas() => List.unmodifiable(_duas.where((d) => _visible(d.status)));
 
-  /// Visible duas that cite the same primary reference as [step] (e.g. the
-  /// funeral-prayer step and the dua narrated in that same hadith). Derived
-  /// from existing references, so the step can link to the dua instead of
-  /// repeating it.
-  List<Dua> relatedDuas(GuidanceStep step) {
-    String key(SourceRef r) => '${r.sourceId}|${r.reference}';
-    final keys = step.sourceRefs.map(key).toSet();
-    return List.unmodifiable(duas().where((d) => d.sourceRefs.any((r) => keys.contains(key(r)))));
-  }
-
-  /// Related duas of all visible steps of [category], in step order, unique.
-  List<Dua> relatedDuasForCategory(GuidanceCategory category, Gender gender) {
-    final seen = <String>{};
-    return List.unmodifiable([
-      for (final s in stepsFor(category, gender))
-        for (final d in relatedDuas(s))
-          if (seen.add(d.id)) d,
-    ]);
-  }
-
   List<Source> sources() => List.unmodifiable(_sources);
 
   Source? sourceById(String id) {

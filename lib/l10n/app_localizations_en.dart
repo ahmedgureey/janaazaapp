@@ -225,10 +225,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get statusRejected => 'Rejected';
 
   @override
-  String get reviewBanner =>
-      'Review build: this content has not yet been approved by scholars. Do not treat it as an authoritative ruling.';
-
-  @override
   String get classFardKifayah => 'Communal obligation';
 
   @override
@@ -292,15 +288,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get duaContextVisitingGraves => 'Visiting graves';
 
   @override
-  String get notCheckedOnline => 'Not checked';
-
-  @override
   String contentVersion(String version) {
     return 'Content version $version';
   }
-
-  @override
-  String get illustrationPending => 'Illustration not approved';
 
   @override
   String get updatesTitle => 'Content updates';
@@ -359,13 +349,6 @@ class AppLocalizationsEn extends AppLocalizations {
       'Online updates are not set up. All content is built into the app and works offline.';
 
   @override
-  String get privacyPolicyTitle => 'Privacy policy';
-
-  @override
-  String get privacyPolicyBody =>
-      'Hagidda Janaasada does not collect, store or share any personal data.\n\n• No registration, accounts, advertising, tracking or analytics.\n• Your language, theme, text size and male/female choice are stored only on your device.\n• All guidance is built into the app and works offline.\n• If online updates are enabled, the app downloads public content files. These requests contain no personal data; as with any internet request, the hosting service can see your IP address.\n\nQuestions: contact the developer using the details on the store page.';
-
-  @override
   String get relatedDuas => 'Related duas';
 
   @override
@@ -373,4 +356,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get referencesSubtitle => 'Books and hadiths cited';
+
+  @override
+  String get duaGenderTitle => 'Men and women: the difference';
 }

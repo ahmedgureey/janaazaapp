@@ -83,11 +83,7 @@ extension SchoolLabels on School {
       };
 }
 
-/// "Sahih al-Bukhari 1253 · Sahih (grader)".
-String sourceRefLabel(AppLocalizations l, Source? source, SourceRef ref, String lang) {
-  final title = source?.title.resolve(lang) ?? ref.sourceId;
-  final grade = ref.authenticity?.label(l);
-  final base = '$title ${ref.reference}';
-  if (grade == null || ref.authenticity == Authenticity.quran) return base;
-  return ref.grader == null ? '$base · $grade' : '$base · $grade (${ref.grader})';
-}
+/// Where to find it: book and number only, e.g. "Sahih al-Bukhari 1253" or
+/// "Qur'an 2:156".
+String sourceRefLabel(AppLocalizations l, Source? source, SourceRef ref, String lang) =>
+    '${source?.title.resolve(lang) ?? ref.sourceId} ${ref.reference}';

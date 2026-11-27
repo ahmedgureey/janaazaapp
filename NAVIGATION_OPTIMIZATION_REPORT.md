@@ -1,5 +1,7 @@
 # Warbixinta Hagaajinta Socodka iyo Navigation-ka
 
+> **Cusbooneysiin (2026-11-27):** codsiga milkiilaha, "Ducooyinka la xiriira" waa la saaray, tixraacyadana lama taaban karo (kitaabka iyo lambarka oo kaliya). Qaybaha kale ee warbixintan way sidoodii yihiin.
+
 > 2026-11-27 · Prompt 10 · Kaliya navigation-ka iyo socodka isticmaalaha ayaa la beddelay.
 > Nuxurka diiniga ah, aayadaha, xadiisyada, ducooyinka, tixraacyada, sawirada, naqshadda (Prompt 8) iyo qoraalka Soomaaliga (Prompt 9) **isma beddelin**.
 

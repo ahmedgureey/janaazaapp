@@ -5,7 +5,6 @@ import 'package:hagahajanazada/application/app_settings.dart';
 import 'package:hagahajanazada/data/preferences_repository.dart';
 import 'package:hagahajanazada/domain/models.dart';
 import 'package:hagahajanazada/presentation/navigation.dart';
-import 'package:hagahajanazada/presentation/screens/duas_screen.dart';
 import 'package:hagahajanazada/presentation/screens/references_screen.dart';
 import 'package:hagahajanazada/presentation/screens/step_viewer_screen.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -57,53 +56,6 @@ void main() {
     expect(nextStage(GuidanceCategory.kafan), GuidanceCategory.janazah);
     expect(nextStage(GuidanceCategory.janazah), GuidanceCategory.burial);
     expect(nextStage(GuidanceCategory.burial), isNull);
-  });
-
-  test('related duas come from a shared reference, never invented', () {
-    final repo = loadPack(showUnapproved: true);
-    Set<String> ids(String stepId) =>
-        repo.relatedDuas(repo.allSteps.firstWhere((s) => s.id == stepId)).map((d) => d.id).toSet();
-    expect(ids('janazah.takbir3'), {'dua.janazah_awf', 'dua.janazah_general'});
-    expect(ids('preparation.istirja'), {'dua.istirja'});
-    expect(ids('burial.placing'), {'dua.burial_placing'});
-    expect(ids('ghusl.ruling'), isEmpty);
-    // Store build with nothing approved: no links to hidden duas.
-    final store = loadPack(showUnapproved: false);
-    for (final s in store.allSteps) {
-      expect(store.relatedDuas(s), isEmpty);
-    }
-  });
-
-  testWidgets('stage list links to its duas; Back returns to the list', (tester) async {
-    final s = await _settings(prefs: {'lastGender': 'male'});
-    await _pump(tester, s);
-    await _tap(tester, find.text('Salaadda janaasada'));
-    final awf = s.content.duas().firstWhere((d) => d.id == 'dua.janazah_awf');
-    await _tap(tester, find.text(awf.title.resolve('so')));
-    expect(find.byType(DuasScreen), findsOneWidget);
-    expect(find.text(awf.arabicText), findsOneWidget);
-    await tester.pageBack();
-    await tester.pumpAndSettle();
-    expect(find.text('Bilow'), findsOneWidget);
-  });
-
-  testWidgets('a step links to the dua of the same hadith', (tester) async {
-    final s = await _settings(prefs: {'lastGender': 'male'});
-    await _pump(tester, s);
-    await _tap(tester, find.text('Salaadda janaasada'));
-    await tester.tap(find.text('Bilow'));
-    await tester.pumpAndSettle();
-    final steps = s.content.stepsFor(GuidanceCategory.janazah, Gender.male);
-    final i = steps.indexWhere((x) => x.id == 'janazah.takbir3');
-    await _next(tester, i);
-    await _scrollTo(tester, find.text('Ducooyinka la xiriira'));
-    final awf = s.content.duas().firstWhere((d) => d.id == 'dua.janazah_awf');
-    await _tap(tester, find.text(awf.title.resolve('so')));
-    expect(find.text(awf.arabicText), findsOneWidget);
-    await tester.pageBack();
-    await tester.pumpAndSettle();
-    // Back on the same step, progress kept.
-    expect(find.text('Tallaabo ${i + 1} / ${steps.length}'), findsOneWidget);
   });
 
   testWidgets('end of a stage continues to the next; Back goes list → Home', (tester) async {
@@ -193,10 +145,61 @@ void main() {
     for (final title in ['Marka qofku dhinto', 'Maydhidda meydka', 'Kafanidda meydka', 'Salaadda janaasada', 'Aasidda meydka']) {
       await _tap(tester, find.text(title));
       expect(find.text('Bilow'), findsNothing);
-      expect(find.text('Ducooyinka la xiriira'), findsNothing);
       await tester.pageBack();
       await tester.pumpAndSettle();
       expect(find.text(_home), findsOneWidget);
     }
+  });
+
+  testWidgets('step references are plain text: book and number, not tappable', (tester) async {
+    final s = await _settings(prefs: {'lastGender': 'male'});
+    await _pump(tester, s);
+    await _tap(tester, find.text('Salaadda janaasada'));
+    await tester.tap(find.text('Bilow'));
+    await tester.pumpAndSettle();
+    await _scrollTo(tester, find.text('Saxiix al-Bukhaari 1325'));
+    await tester.tap(find.text('Saxiix al-Bukhaari 1325'), warnIfMissed: false);
+    await tester.pumpAndSettle();
+    expect(find.byType(ReferencesScreen), findsNothing); // tapping opens nothing
+    expect(find.byType(StepViewerScreen), findsOneWidget);
+    expect(find.text('Ducooyinka la xiriira'), findsNothing);
+  });
+
+  testWidgets('funeral-prayer dua: men/women difference opens in a panel', (tester) async {
+    final s = await _settings();
+    await _pump(tester, s);
+    await tester.tap(find.text('Ducooyinka').last);
+    await tester.pumpAndSettle();
+    final awf = s.content.duas().firstWhere((d) => d.id == 'dua.janazah_awf');
+    final note = awf.note!.resolve('so');
+    await _scrollTo(tester, find.text('Ragga iyo dumarka: farqiga'));
+    expect(find.text(note), findsNothing); // collapsed
+    await tester.tap(find.text('Ragga iyo dumarka: farqiga'));
+    await tester.pumpAndSettle();
+    expect(find.text(note), findsOneWidget);
+    // Only duas whose note is about men/women get the panel.
+    expect(find.text('Ragga iyo dumarka: farqiga'), findsOneWidget);
+  });
+
+  testWidgets('no review banner, status tags or "not set up" message anywhere', (tester) async {
+    final s = await _settings(prefs: {'lastGender': 'male'});
+    await _pump(tester, s);
+    expect(find.textContaining('Nooca dib-u-eegista'), findsNothing);
+    await _tap(tester, find.text('Kafanidda meydka'));
+    await tester.tap(find.text('Bilow'));
+    await tester.pumpAndSettle();
+    expect(find.text('Sugaya hubin'), findsNothing);
+    expect(find.text('Sawir lama ansixin'), findsNothing);
+    await tester.pageBack();
+    await tester.pumpAndSettle();
+    await tester.pageBack();
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Dejinta').last);
+    await tester.pumpAndSettle();
+    await tester.drag(_vertical.last, const Offset(0, -3000));
+    await tester.pumpAndSettle();
+    expect(find.textContaining('weli lama diyaarin'), findsNothing);
+    expect(find.text('Siyaasadda asturnaanta'), findsNothing);
+    expect(find.text('Ku saabsan'), findsOneWidget);
   });
 }

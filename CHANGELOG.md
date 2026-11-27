@@ -4,6 +4,13 @@ All notable changes. Versions follow `pubspec.yaml` (app) and `assets/content/ma
 
 ## [1.0.0+1] — unreleased (release candidate, NOT approved for publishing)
 
+### Owner-requested clean-up (2026-11-27)
+- **References** show only the book and hadith/verse number (e.g. "Saxiix al-Bukhaari 1253"), as plain text; tapping opens nothing. The References screen on Home lists the same.
+- **Removed from the UI:** the review banner, the "Sugaya hubin" status tags, the "Sawir lama ansixin" image tag, the "updates not set up" message, the Privacy policy entry in Settings, and the "Ducooyinka la xiriira" links. Content statuses are unchanged (0 approved); store builds still show only approved content.
+- **Duas:** when a dua's existing note is about men and women (the funeral-prayer dua: masculine "lahu" / feminine "lahaa"), it opens in a collapsible "Ragga iyo dumarka: farqiga" panel. No Arabic text was added or changed.
+- Note: the store listing still needs a privacy-policy URL (Google Play requirement); PRIVACY_POLICY.md is kept for that.
+- **Tests:** 137 passing.
+
 ### Accessibility (2026-11-27)
 - **Large text (up to 200%):** step buttons stack full-width instead of being cut; screen titles are never truncated; the theme choice becomes a radio list.
 - **Contrast:** control borders (outlined buttons, radios, segments) now meet 3:1 (light 3.67:1, dark 3.91:1); the selected theme option is bold, not shown by colour alone.

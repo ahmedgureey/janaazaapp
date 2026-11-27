@@ -120,13 +120,6 @@ class SettingsScreen extends StatelessWidget {
                   trailing: const Icon(Icons.chevron_right_rounded),
                   onTap: () => _showAbout(context),
                 ),
-                const Divider(indent: 56),
-                ListTile(
-                  leading: const Icon(Icons.privacy_tip_outlined),
-                  title: Text(l.privacyPolicyTitle),
-                  trailing: const Icon(Icons.chevron_right_rounded),
-                  onTap: () => _showPrivacy(context),
-                ),
               ],
             ),
           ),
@@ -139,31 +132,6 @@ class SettingsScreen extends StatelessWidget {
 
   /// Scaled down to fit rather than cut ("Taleef…") at large text sizes.
   Widget _segmentLabel(String text) => FittedBox(fit: BoxFit.scaleDown, child: Text(text, maxLines: 1));
-
-  /// Privacy policy, bundled so it is readable offline (store requirement:
-  /// the policy must be reachable inside the app).
-  void _showPrivacy(BuildContext context) {
-    final l = context.l10n;
-    final t = Theme.of(context).textTheme;
-    showModalBottomSheet<void>(
-      context: context,
-      isScrollControlled: true,
-      useSafeArea: true,
-      // Never full height: keep a tappable dimmed area so the sheet can be closed.
-      constraints: BoxConstraints(maxHeight: MediaQuery.sizeOf(context).height * 0.85),
-      builder: (_) => SingleChildScrollView(
-        padding: const EdgeInsets.fromLTRB(AppSpacing.gutter, 0, AppSpacing.gutter, AppSpacing.xl),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Text(l.privacyPolicyTitle, style: t.titleLarge),
-            const SizedBox(height: AppSpacing.lg),
-            Text(l.privacyPolicyBody, style: t.bodyMedium),
-          ],
-        ),
-      ),
-    );
-  }
 
   void _showAbout(BuildContext context) {
     final l = context.l10n;

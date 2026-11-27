@@ -496,12 +496,6 @@ abstract class AppLocalizations {
   /// **'La diiday'**
   String get statusRejected;
 
-  /// No description provided for @reviewBanner.
-  ///
-  /// In so, this message translates to:
-  /// **'Nooca dib-u-eegista: culimadu weli ma ansixin nuxurkan. Ha u qaadan xukun diini ah oo rasmi ah.'**
-  String get reviewBanner;
-
   /// No description provided for @classFardKifayah.
   ///
   /// In so, this message translates to:
@@ -628,23 +622,11 @@ abstract class AppLocalizations {
   /// **'Booqashada qabuuraha'**
   String get duaContextVisitingGraves;
 
-  /// No description provided for @notCheckedOnline.
-  ///
-  /// In so, this message translates to:
-  /// **'Lama hubin'**
-  String get notCheckedOnline;
-
   /// No description provided for @contentVersion.
   ///
   /// In so, this message translates to:
   /// **'Nooca nuxurka {version}'**
   String contentVersion(String version);
-
-  /// No description provided for @illustrationPending.
-  ///
-  /// In so, this message translates to:
-  /// **'Sawir lama ansixin'**
-  String get illustrationPending;
 
   /// No description provided for @updatesTitle.
   ///
@@ -748,18 +730,6 @@ abstract class AppLocalizations {
   /// **'Cusboonaysiinta internet-ka weli lama diyaarin. Nuxurka oo dhan app-ka ayuu ku jiraa, internet la\'aanna wuu shaqeeyaa.'**
   String get syncNotConfigured;
 
-  /// No description provided for @privacyPolicyTitle.
-  ///
-  /// In so, this message translates to:
-  /// **'Siyaasadda asturnaanta'**
-  String get privacyPolicyTitle;
-
-  /// No description provided for @privacyPolicyBody.
-  ///
-  /// In so, this message translates to:
-  /// **'Hagidda Janaasada xog shakhsi ah ma ururiso, ma keydiso, mana la wadaagto.\n\n• Ma jiro is-diiwaangelin, koonto, xayeysiis, raadraac ama falanqeyn.\n• Luqadda, midabka shaashadda, cabbirka qoraalka iyo doorashada nin/haweeney waxaa lagu keydiyaa taleefankaaga oo kaliya.\n• Nuxurka oo dhan wuxuu ku jiraa app-ka, internet la\'aanna wuu shaqeeyaa.\n• Haddii cusboonaysiinta online la shido, app-ku wuxuu soo dejiyaa faylal nuxur ah oo guud. Codsiyadaas kuma jiraan xog shakhsi ah; sida codsi kasta oo internet ah, adeegga martigeliyaha wuxuu arki karaa ciwaanka IP-ga.\n\nSu\'aalo: la xiriir horumariyaha adigoo isticmaalaya macluumaadka bogga dukaanka.'**
-  String get privacyPolicyBody;
-
   /// Heading/link on a step or category to duas that come from the same hadith
   ///
   /// In so, this message translates to:
@@ -777,6 +747,12 @@ abstract class AppLocalizations {
   /// In so, this message translates to:
   /// **'Kutubta iyo xadiisyada laga soo xigtay'**
   String get referencesSubtitle;
+
+  /// Title of the collapsible panel on a dua explaining how the wording differs for a male and a female deceased
+  ///
+  /// In so, this message translates to:
+  /// **'Ragga iyo dumarka: farqiga'**
+  String get duaGenderTitle;
 }
 
 class _AppLocalizationsDelegate
