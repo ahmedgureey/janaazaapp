@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../../core/l10n/l10n.dart';
+import '../../core/theme/app_theme.dart';
 import '../../core/theme/app_spacing.dart';
 
 /// "Step 3 of 9" label with a rounded linear bar. Direction-aware (fills from
@@ -18,6 +19,8 @@ class StepProgressIndicator extends StatelessWidget {
     final value = total == 0 ? 0.0 : current / total;
     return Semantics(
       label: context.l10n.stepOf(current, total),
+      // Screen readers announce "Step 3 / 9" when the page changes.
+      liveRegion: true,
       excludeSemantics: true,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -26,7 +29,7 @@ class StepProgressIndicator extends StatelessWidget {
           const SizedBox(height: AppSpacing.sm),
           TweenAnimationBuilder<double>(
             tween: Tween(end: value),
-            duration: AppDurations.medium,
+            duration: reduceMotion(context) ? Duration.zero : AppDurations.medium,
             curve: Curves.easeOutCubic,
             builder: (_, v, _) => ClipRRect(
               borderRadius: AppRadii.pillAll,

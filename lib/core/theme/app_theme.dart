@@ -92,7 +92,7 @@ abstract final class AppTheme {
           minimumSize: const Size(0, AppSizes.minTouchTarget),
           selectedBackgroundColor: scheme.primaryContainer,
           selectedForegroundColor: scheme.onPrimaryContainer,
-          side: BorderSide(color: scheme.outlineVariant),
+          side: BorderSide(color: scheme.outline),
           textStyle: text.labelLarge,
           shape: const RoundedRectangleBorder(borderRadius: AppRadii.mdAll),
         ),
@@ -137,12 +137,51 @@ abstract final class AppTheme {
         behavior: SnackBarBehavior.floating,
         shape: const RoundedRectangleBorder(borderRadius: AppRadii.mdAll),
       ),
+      // Page transitions are skipped when the system "remove animations" /
+      // "reduce motion" setting is on.
       pageTransitionsTheme: const PageTransitionsTheme(
         builders: {
-          TargetPlatform.android: FadeForwardsPageTransitionsBuilder(),
-          TargetPlatform.iOS: CupertinoPageTransitionsBuilder(),
+          TargetPlatform.android: ReducedMotionPageTransitionsBuilder(FadeForwardsPageTransitionsBuilder()),
+          TargetPlatform.iOS: ReducedMotionPageTransitionsBuilder(CupertinoPageTransitionsBuilder()),
         },
       ),
     );
   }
 }
+
+/// Wraps a platform page transition and drops it when the user has asked the
+/// system to remove or reduce animations (MediaQuery.disableAnimations).
+class ReducedMotionPageTransitionsBuilder extends PageTransitionsBuilder {
+  const ReducedMotionPageTransitionsBuilder(this.fallback);
+
+  final PageTransitionsBuilder fallback;
+
+  @override
+  Duration get transitionDuration => fallback.transitionDuration;
+
+  @override
+  Duration get reverseTransitionDuration => fallback.reverseTransitionDuration;
+
+  @override
+  DelegatedTransitionBuilder? get delegatedTransition {
+    final inner = fallback.delegatedTransition;
+    if (inner == null) return null;
+    return (context, animation, secondaryAnimation, allowSnapshotting, child) =>
+        reduceMotion(context) ? child : inner(context, animation, secondaryAnimation, allowSnapshotting, child);
+  }
+
+  @override
+  Widget buildTransitions<T>(
+    PageRoute<T> route,
+    BuildContext context,
+    Animation<double> animation,
+    Animation<double> secondaryAnimation,
+    Widget child,
+  ) {
+    if (reduceMotion(context)) return child;
+    return fallback.buildTransitions(route, context, animation, secondaryAnimation, child);
+  }
+}
+
+/// True when the system asks apps to remove or reduce motion.
+bool reduceMotion(BuildContext context) => MediaQuery.maybeDisableAnimationsOf(context) ?? false;

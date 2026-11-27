@@ -24,21 +24,27 @@ class AppTopBar extends StatelessWidget implements PreferredSizeWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
+    // The bar has a fixed height, so with very large system text the title
+    // would be cut ("Salaadda jan…") and users would lose where they are.
+    // Text grows up to 1.5× here and is then scaled down to fit — the whole
+    // title stays visible. Body text keeps the full user setting.
+    Widget fit(Widget child) => FittedBox(
+          fit: BoxFit.scaleDown,
+          alignment: AlignmentDirectional.centerStart,
+          child: child,
+        );
     return AppBar(
       toolbarHeight: subtitle == null ? kToolbarHeight : 64,
-      title: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          Text(title, maxLines: 1, overflow: TextOverflow.ellipsis),
-          if (subtitle != null)
-            Text(
-              subtitle!,
-              maxLines: 1,
-              overflow: TextOverflow.ellipsis,
-              style: theme.textTheme.bodySmall,
-            ),
-        ],
+      title: MediaQuery.withClampedTextScaling(
+        maxScaleFactor: 1.5,
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            fit(Text(title, maxLines: 1)),
+            if (subtitle != null) fit(Text(subtitle!, maxLines: 1, style: theme.textTheme.bodySmall)),
+          ],
+        ),
       ),
       actions: actions,
       bottom: bottom,
@@ -61,7 +67,7 @@ class PageHeader extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         if (leading != null) ...[leading!, const SizedBox(height: 20)],
-        Text(title, style: t.displaySmall),
+        Semantics(header: true, child: Text(title, style: t.displaySmall)),
         if (subtitle != null) ...[
           const SizedBox(height: 6),
           Text(subtitle!, style: t.bodyLarge?.copyWith(

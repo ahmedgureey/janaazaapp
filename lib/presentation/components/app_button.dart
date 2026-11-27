@@ -28,7 +28,9 @@ class AppButton extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final text = Text(label, maxLines: 1, overflow: TextOverflow.ellipsis);
+    // Two lines before ellipsis: with large system text "Kii hore" must not
+    // become "Kii h…".
+    final text = Text(label, maxLines: 2, overflow: TextOverflow.ellipsis, textAlign: TextAlign.center);
     final child = icon == null
         ? text
         : Row(

@@ -1,5 +1,6 @@
 
 import 'package:flutter/material.dart';
+import 'package:flutter/semantics.dart' show AttributedString, LocaleStringAttribute;
 import 'package:flutter_svg/flutter_svg.dart';
 
 import '../../core/l10n/l10n.dart';
@@ -11,6 +12,8 @@ import 'local_picture_stub.dart' if (dart.library.io) 'local_picture_io.dart';
 
 /// Arabic religious text. Always RTL, regardless of the UI language.
 class ArabicText extends StatelessWidget {
+  static const _arabic = Locale('ar');
+
   const ArabicText(this.text, {super.key, this.fontSize = 24});
 
   final String text;
@@ -18,16 +21,30 @@ class ArabicText extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Directionality(
+    // Marked as Arabic so TalkBack / VoiceOver read it with an Arabic voice
+    // (when one is installed) even when the app is in Somali or English.
+    return Semantics(
+      attributedLabel: AttributedString(
+        text,
+        attributes: [
+          LocaleStringAttribute(range: TextRange(start: 0, end: text.length), locale: _arabic),
+        ],
+      ),
       textDirection: TextDirection.rtl,
-      child: SizedBox(
-        width: double.infinity,
-        child: Text(
-          text,
-          textAlign: TextAlign.start,
-          style: AppTypography.arabic(
-            Theme.of(context).colorScheme.onSurface,
-            fontSize: fontSize,
+      child: ExcludeSemantics(
+        child: Directionality(
+          textDirection: TextDirection.rtl,
+          child: SizedBox(
+            width: double.infinity,
+            child: Text(
+              text,
+              locale: _arabic,
+              textAlign: TextAlign.start,
+              style: AppTypography.arabic(
+                Theme.of(context).colorScheme.onSurface,
+                fontSize: fontSize,
+              ),
+            ),
           ),
         ),
       ),
@@ -67,7 +84,7 @@ class SectionHeader extends StatelessWidget {
   Widget build(BuildContext context) {
     return Padding(
       padding: const EdgeInsets.only(bottom: AppSpacing.md),
-      child: Text(label, style: Theme.of(context).textTheme.labelSmall),
+      child: Semantics(header: true, child: Text(label, style: Theme.of(context).textTheme.labelSmall)),
     );
   }
 }

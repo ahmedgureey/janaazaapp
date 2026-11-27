@@ -60,7 +60,10 @@ abstract final class AppColors {
     surfaceContainer: Color(0xFFF4F2EE),
     surfaceContainerHigh: Color(0xFFEFECE6),
     surfaceContainerHighest: Color(0xFFE9E6DF),
-    outline: Color(0xFFC9C5BC),
+    // Borders that identify controls (outlined buttons, unselected radios,
+    // segment edges) need 3:1 against the surface (WCAG 2.2 SC 1.4.11):
+    // 3.7:1 on white. Hairline dividers keep the lighter outlineVariant.
+    outline: Color(0xFF8A857B),
     outlineVariant: outline,
     shadow: Colors.black,
     inverseSurface: ink,
@@ -90,7 +93,7 @@ abstract final class AppColors {
     surfaceContainer: surfaceDark,
     surfaceContainerHigh: surfaceDarkHigh,
     surfaceContainerHighest: Color(0xFF26332E),
-    outline: Color(0xFF4A5853),
+    outline: Color(0xFF6F7E78), // 3.7:1 on surfaceDark (SC 1.4.11)
     outlineVariant: outlineDark,
     shadow: Colors.black,
     inverseSurface: inkDark,

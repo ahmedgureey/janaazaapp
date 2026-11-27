@@ -4,6 +4,13 @@ All notable changes. Versions follow `pubspec.yaml` (app) and `assets/content/ma
 
 ## [1.0.0+1] — unreleased (release candidate, NOT approved for publishing)
 
+### Accessibility (2026-11-27)
+- **Large text (up to 200%):** step buttons stack full-width instead of being cut; screen titles are never truncated; the theme choice becomes a radio list.
+- **Contrast:** control borders (outlined buttons, radios, segments) now meet 3:1 (light 3.67:1, dark 3.91:1); the selected theme option is bold, not shown by colour alone.
+- **Reduced motion:** splash, page transitions, step changes and the progress bar respect the system "remove animations" setting.
+- **Screen readers:** headings marked; Arabic text tagged as Arabic for TalkBack/VoiceOver; the step progress is announced on change.
+- **Tests:** 140 passing (18 new accessibility tests). TalkBack/VoiceOver on real devices not yet tested. ACCESSIBILITY_REPORT.md.
+
 ### Navigation and user-journey optimization (2026-11-27)
 - **Next stage:** the last step of a stage links straight to the first step of the next stage (Back: that stage's list → Home).
 - **Finish** on the last step returns to Home instead of the step list just read.

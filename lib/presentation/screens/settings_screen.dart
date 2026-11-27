@@ -24,9 +24,7 @@ class SettingsScreen extends StatelessWidget {
 
     return PageBody(
       child: ListView(
-        padding: const EdgeInsets.fromLTRB(
-          AppSpacing.gutter, AppSpacing.xl, AppSpacing.gutter, AppSpacing.xxl,
-        ),
+        padding: const EdgeInsets.fromLTRB(AppSpacing.gutter, AppSpacing.xl, AppSpacing.gutter, AppSpacing.xxl),
         children: [
           PageHeader(title: l.settingsTitle),
           const SizedBox(height: AppSpacing.xxl),
@@ -34,10 +32,7 @@ class SettingsScreen extends StatelessWidget {
           SectionHeader(l.settingsLanguage),
           AppCard(
             padding: const EdgeInsets.symmetric(vertical: AppSpacing.xs),
-            child: LanguageSelector(
-              selected: settings.language,
-              onChanged: settings.setLanguage,
-            ),
+            child: LanguageSelector(selected: settings.language, onChanged: settings.setLanguage),
           ),
           const SizedBox(height: AppSpacing.xl),
 
@@ -48,19 +43,41 @@ class SettingsScreen extends StatelessWidget {
               children: [
                 Text(l.settingsTheme, style: t.titleSmall),
                 const SizedBox(height: AppSpacing.md),
-                SizedBox(
-                  width: double.infinity,
-                  child: SegmentedButton<ThemeMode>(
-                    showSelectedIcon: false,
-                    segments: [
-                      ButtonSegment(value: ThemeMode.system, label: _segmentLabel(l.themeSystem)),
-                      ButtonSegment(value: ThemeMode.light, label: _segmentLabel(l.themeLight)),
-                      ButtonSegment(value: ThemeMode.dark, label: _segmentLabel(l.themeDark)),
-                    ],
-                    selected: {settings.themeMode},
-                    onSelectionChanged: (s) => settings.setThemeMode(s.first),
+                // With large text three segments cannot fit readably, so the
+                // same choice is shown as a vertical radio list (like Language).
+                if (MediaQuery.textScalerOf(context).scale(1) > 1.3)
+                  _ThemeRadioList(
+                    options: {
+                      ThemeMode.system: l.themeSystem,
+                      ThemeMode.light: l.themeLight,
+                      ThemeMode.dark: l.themeDark,
+                    },
+                    selected: settings.themeMode,
+                    onChanged: settings.setThemeMode,
+                  )
+                else
+                  SizedBox(
+                    width: double.infinity,
+                    child: SegmentedButton<ThemeMode>(
+                      showSelectedIcon: false,
+                      // The chosen option is bold as well as filled, so the
+                      // state is not shown by the pale fill colour alone.
+                      style: ButtonStyle(
+                        textStyle: WidgetStateProperty.resolveWith(
+                          (states) => t.labelLarge?.copyWith(
+                            fontWeight: states.contains(WidgetState.selected) ? FontWeight.w800 : FontWeight.w500,
+                          ),
+                        ),
+                      ),
+                      segments: [
+                        ButtonSegment(value: ThemeMode.system, label: _segmentLabel(l.themeSystem)),
+                        ButtonSegment(value: ThemeMode.light, label: _segmentLabel(l.themeLight)),
+                        ButtonSegment(value: ThemeMode.dark, label: _segmentLabel(l.themeDark)),
+                      ],
+                      selected: {settings.themeMode},
+                      onSelectionChanged: (s) => settings.setThemeMode(s.first),
+                    ),
                   ),
-                ),
                 const SizedBox(height: AppSpacing.xl),
                 const Divider(),
                 const SizedBox(height: AppSpacing.lg),
@@ -70,8 +87,7 @@ class SettingsScreen extends StatelessWidget {
                     ExcludeSemantics(child: Text('A', style: t.bodySmall)),
                     Expanded(
                       child: Slider(
-                        semanticFormatterCallback: (v) =>
-                            '${l.settingsTextSize}: ${(v * 100).round()}%',
+                        semanticFormatterCallback: (v) => '${l.settingsTextSize}: ${(v * 100).round()}%',
                         value: settings.textScale,
                         min: AppConstants.minTextScale,
                         max: AppConstants.maxTextScale,
@@ -115,16 +131,14 @@ class SettingsScreen extends StatelessWidget {
             ),
           ),
           const SizedBox(height: AppSpacing.xl),
-          Center(
-            child: Text(l.appVersion(AppConstants.appVersion), style: t.bodySmall),
-          ),
+          Center(child: Text(l.appVersion(AppConstants.appVersion), style: t.bodySmall)),
         ],
       ),
     );
   }
 
-  Widget _segmentLabel(String text) =>
-      Text(text, maxLines: 1, overflow: TextOverflow.ellipsis);
+  /// Scaled down to fit rather than cut ("Taleef…") at large text sizes.
+  Widget _segmentLabel(String text) => FittedBox(fit: BoxFit.scaleDown, child: Text(text, maxLines: 1));
 
   /// Privacy policy, bundled so it is readable offline (store requirement:
   /// the policy must be reachable inside the app).
@@ -138,9 +152,7 @@ class SettingsScreen extends StatelessWidget {
       // Never full height: keep a tappable dimmed area so the sheet can be closed.
       constraints: BoxConstraints(maxHeight: MediaQuery.sizeOf(context).height * 0.85),
       builder: (_) => SingleChildScrollView(
-        padding: const EdgeInsets.fromLTRB(
-          AppSpacing.gutter, 0, AppSpacing.gutter, AppSpacing.xl,
-        ),
+        padding: const EdgeInsets.fromLTRB(AppSpacing.gutter, 0, AppSpacing.gutter, AppSpacing.xl),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
@@ -163,9 +175,7 @@ class SettingsScreen extends StatelessWidget {
       // Never full height: keep a tappable dimmed area so the sheet can be closed.
       constraints: BoxConstraints(maxHeight: MediaQuery.sizeOf(context).height * 0.85),
       builder: (_) => SingleChildScrollView(
-        padding: const EdgeInsets.fromLTRB(
-          AppSpacing.gutter, 0, AppSpacing.gutter, AppSpacing.xl,
-        ),
+        padding: const EdgeInsets.fromLTRB(AppSpacing.gutter, 0, AppSpacing.gutter, AppSpacing.xl),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
@@ -187,21 +197,50 @@ class SettingsScreen extends StatelessWidget {
             const SizedBox(height: AppSpacing.xl),
             Text(l.aboutBody, style: t.bodyLarge),
             const SizedBox(height: AppSpacing.xl),
-            NoteBox(
-              icon: Icons.info_outline_rounded,
-              text: '${l.disclaimerTitle}: ${l.disclaimerBody}',
-            ),
+            NoteBox(icon: Icons.info_outline_rounded, text: '${l.disclaimerTitle}: ${l.disclaimerBody}'),
             const SizedBox(height: AppSpacing.lg),
             Row(
               children: [
-                Icon(Icons.lock_outline_rounded,
-                    size: 18, color: Theme.of(context).colorScheme.onSurfaceVariant),
+                Icon(Icons.lock_outline_rounded, size: 18, color: Theme.of(context).colorScheme.onSurfaceVariant),
                 const SizedBox(width: AppSpacing.sm),
                 Expanded(child: Text(l.privacyNote, style: t.bodySmall)),
               ],
             ),
           ],
         ),
+      ),
+    );
+  }
+}
+
+/// Theme choice as radio rows (used with large text). One accessible node per
+/// option: "Iftiin, radio button, selected".
+class _ThemeRadioList extends StatelessWidget {
+  const _ThemeRadioList({required this.options, required this.selected, required this.onChanged});
+
+  final Map<ThemeMode, String> options;
+  final ThemeMode selected;
+  final ValueChanged<ThemeMode> onChanged;
+
+  @override
+  Widget build(BuildContext context) {
+    return RadioGroup<ThemeMode>(
+      groupValue: selected,
+      onChanged: (m) {
+        if (m != null) onChanged(m);
+      },
+      child: Column(
+        children: [
+          for (final e in options.entries)
+            MergeSemantics(
+              child: ListTile(
+                contentPadding: EdgeInsets.zero,
+                onTap: () => onChanged(e.key),
+                title: Text(e.value),
+                trailing: Radio<ThemeMode>(value: e.key),
+              ),
+            ),
+        ],
       ),
     );
   }

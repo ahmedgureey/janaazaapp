@@ -33,7 +33,7 @@ class _GenderSheet extends StatelessWidget {
         mainAxisSize: MainAxisSize.min,
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(l.genderSheetTitle, style: t.titleLarge),
+          Semantics(header: true, child: Text(l.genderSheetTitle, style: t.titleLarge)),
           const SizedBox(height: AppSpacing.xs),
           Text(l.genderSheetHint, style: t.bodySmall),
           const SizedBox(height: AppSpacing.xl),

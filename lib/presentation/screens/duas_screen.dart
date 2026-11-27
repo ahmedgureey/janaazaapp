@@ -93,7 +93,7 @@ class _DuaCard extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           // Title first, then its status: clear hierarchy.
-          Text(dua.title.resolve(lang), style: t.titleMedium),
+          Semantics(header: true, child: Text(dua.title.resolve(lang), style: t.titleMedium)),
           const SizedBox(height: AppSpacing.sm),
           ContentTags(status: dua.status, classification: dua.classification),
           const SizedBox(height: AppSpacing.xl),

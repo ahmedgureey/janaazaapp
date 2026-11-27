@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../core/l10n/l10n.dart';
 import '../../core/theme/app_spacing.dart';
+import '../../core/theme/app_theme.dart';
 import '../components/app_logo.dart';
 import 'root_shell.dart';
 
@@ -32,6 +33,17 @@ class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderSt
       WidgetsBinding.instance.addPostFrameCallback((_) => _goHome());
       return;
     }
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted && reduceMotion(context)) {
+        _c.value = 1;
+        _goHome();
+      } else {
+        _start();
+      }
+    });
+  }
+
+  void _start() {
     _c.forward().then((_) async {
       // Short hold only: users may urgently need guidance.
       await Future<void>.delayed(const Duration(milliseconds: 150));
@@ -43,7 +55,7 @@ class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderSt
     if (!mounted) return;
     Navigator.of(context).pushReplacement(
       PageRouteBuilder<void>(
-        transitionDuration: AppDurations.slow,
+        transitionDuration: reduceMotion(context) ? Duration.zero : AppDurations.slow,
         pageBuilder: (_, _, _) => const RootShell(),
         transitionsBuilder: (_, a, _, child) => FadeTransition(opacity: a, child: child),
       ),

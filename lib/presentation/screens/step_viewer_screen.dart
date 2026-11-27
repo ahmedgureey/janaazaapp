@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../application/app_settings.dart';
 import '../../core/l10n/l10n.dart';
+import '../../core/theme/app_theme.dart';
 import '../../core/theme/app_spacing.dart';
 import '../../domain/models.dart';
 import '../components/app_button.dart';
@@ -39,11 +40,9 @@ class _StepViewerScreenState extends State<StepViewerScreen> {
     super.dispose();
   }
 
-  void _go(int i) => _pager.animateToPage(
-        i,
-        duration: AppDurations.medium,
-        curve: Curves.easeOutCubic,
-      );
+  void _go(int i) => reduceMotion(context)
+      ? _pager.jumpToPage(i)
+      : _pager.animateToPage(i, duration: AppDurations.medium, curve: Curves.easeOutCubic);
 
   @override
   Widget build(BuildContext context) {
@@ -97,31 +96,40 @@ class _StepViewerScreenState extends State<StepViewerScreen> {
               padding: const EdgeInsets.fromLTRB(
                 AppSpacing.gutter, AppSpacing.md, AppSpacing.gutter, AppSpacing.md,
               ),
-              child: Row(
-                children: [
-                  Expanded(
-                    child: AppButton(
-                      label: l.previous,
-                      icon: Icons.arrow_back_rounded,
-                      variant: AppButtonVariant.secondary,
-                      onPressed: index == 0 ? null : () => _go(index - 1),
-                    ),
-                  ),
-                  const SizedBox(width: AppSpacing.md),
-                  Expanded(
-                    child: AppButton(
-                      label: isLast ? l.finish : l.next,
-                      // No icon on the last step so the full word fits on
-                      // narrow phones (it was cut to "Dhamm…" at 375 px).
-                      icon: isLast ? null : Icons.arrow_forward_rounded,
-                      iconAfter: true,
-                      // Finishing a stage returns to Home, where the whole
-                      // journey is visible, instead of the step list just read.
-                      onPressed: isLast ? () => backToHome(context) : () => _go(index + 1),
-                    ),
-                  ),
-                ],
-              ),
+              // Side by side normally; stacked full-width with large text so
+              // "Kii hore" / "Xiga" are never cut (Previous stays first).
+              child: Builder(builder: (context) {
+                final previous = AppButton(
+                  label: l.previous,
+                  icon: Icons.arrow_back_rounded,
+                  variant: AppButtonVariant.secondary,
+                  onPressed: index == 0 ? null : () => _go(index - 1),
+                );
+                final next = AppButton(
+                  label: isLast ? l.finish : l.next,
+                  // No icon on the last step so the full word fits on
+                  // narrow phones (it was cut to "Dhamm…" at 375 px).
+                  icon: isLast ? null : Icons.arrow_forward_rounded,
+                  iconAfter: true,
+                  // Finishing a stage returns to Home, where the whole
+                  // journey is visible, instead of the step list just read.
+                  onPressed: isLast ? () => backToHome(context) : () => _go(index + 1),
+                );
+                if (MediaQuery.textScalerOf(context).scale(1) > 1.3) {
+                  return Column(
+                    mainAxisSize: MainAxisSize.min,
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [previous, const SizedBox(height: AppSpacing.sm), next],
+                  );
+                }
+                return Row(
+                  children: [
+                    Expanded(child: previous),
+                    const SizedBox(width: AppSpacing.md),
+                    Expanded(child: next),
+                  ],
+                );
+              }),
             ),
           ),
         ),
@@ -160,7 +168,7 @@ class _StepPage extends StatelessWidget {
             const SizedBox(height: AppSpacing.sm),
           ContentTags(status: step.status, classification: step.classification),
           const SizedBox(height: AppSpacing.md),
-          Text(step.title.resolve(lang), style: t.headlineSmall),
+          Semantics(header: true, child: Text(step.title.resolve(lang), style: t.headlineSmall)),
           const SizedBox(height: AppSpacing.md),
           Text(step.description.resolve(lang), style: t.bodyLarge),
           if (step.originalText != null) ...[
