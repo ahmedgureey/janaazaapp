@@ -441,3 +441,13 @@ class Illustration {
   bool get isSvg => file.toLowerCase().endsWith('.svg');
   bool get isApproved => status == VerificationStatus.approved;
 }
+
+extension IllustrationLocalFile on Illustration {
+  /// Same illustration, served from a downloaded file instead of the bundle.
+  Illustration withFile(String path) => Illustration(
+        id: id, file: path, stepIds: stepIds, caption: caption, alt: alt, status: status,
+      );
+
+  /// True when [file] is an absolute path on disk (a downloaded asset).
+  bool get isLocalFile => file.startsWith('/') || RegExp(r'^[A-Za-z]:[\\/]').hasMatch(file);
+}

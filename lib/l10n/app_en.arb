@@ -90,5 +90,22 @@
   "duaContextVisitingGraves": "Visiting graves",
   "notCheckedOnline": "Not checked",
   "contentVersion": "Content version {version}",
-  "illustrationPending": "Illustration not approved"
+  "illustrationPending": "Illustration not approved",
+  "updatesTitle": "Content updates",
+  "updatesAuto": "Automatic updates",
+  "updatesAutoHint": "Checks once a day when online.",
+  "updatesCheck": "Check now",
+  "updatesClear": "Clear status",
+  "updatesChecking": "Checking…",
+  "updatesLastSuccess": "Last successful update",
+  "updatesNever": "Never",
+  "originBundled": "built in",
+  "originDownloaded": "downloaded",
+  "syncUpToDate": "Your content is up to date.",
+  "syncUpdated": "New content was downloaded and applied.",
+  "syncPending": "New content is ready and will be used the next time the app opens.",
+  "syncOffline": "No connection. The current content is still in use.",
+  "syncServerError": "The update service is unavailable. Try again later.",
+  "syncRejected": "The update failed verification and was not applied. Your content is unchanged.",
+  "syncNotConfigured": "Online updates are not set up. All content is built into the app and works offline."
 }

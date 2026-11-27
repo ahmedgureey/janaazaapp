@@ -302,4 +302,58 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get illustrationPending => 'رسم غير معتمد';
+
+  @override
+  String get updatesTitle => 'تحديثات المحتوى';
+
+  @override
+  String get updatesAuto => 'التحديث التلقائي';
+
+  @override
+  String get updatesAutoHint => 'يتحقق مرة يوميًا عند توفر الاتصال.';
+
+  @override
+  String get updatesCheck => 'تحقق الآن';
+
+  @override
+  String get updatesClear => 'مسح الحالة';
+
+  @override
+  String get updatesChecking => 'جارٍ التحقق…';
+
+  @override
+  String get updatesLastSuccess => 'آخر تحديث ناجح';
+
+  @override
+  String get updatesNever => 'لا يوجد';
+
+  @override
+  String get originBundled => 'مضمّن';
+
+  @override
+  String get originDownloaded => 'تم تنزيله';
+
+  @override
+  String get syncUpToDate => 'المحتوى محدّث.';
+
+  @override
+  String get syncUpdated => 'تم تنزيل محتوى جديد وتطبيقه.';
+
+  @override
+  String get syncPending =>
+      'المحتوى الجديد جاهز وسيُستخدم عند فتح التطبيق مرة أخرى.';
+
+  @override
+  String get syncOffline => 'لا يوجد اتصال. ما زال المحتوى الحالي مستخدمًا.';
+
+  @override
+  String get syncServerError => 'خدمة التحديث غير متاحة حاليًا. حاول لاحقًا.';
+
+  @override
+  String get syncRejected =>
+      'فشل التحقق من التحديث فلم يُطبَّق. لم يتغير المحتوى الحالي.';
+
+  @override
+  String get syncNotConfigured =>
+      'التحديثات عبر الإنترنت غير مفعّلة. كل المحتوى مضمّن في التطبيق ويعمل دون اتصال.';
 }

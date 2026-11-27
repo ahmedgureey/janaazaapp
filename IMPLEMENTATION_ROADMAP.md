@@ -106,13 +106,36 @@ Goal: a consistent, respectful visual system connected to the steps.
 
 **Exit:** every illustrated step has a matching, captioned, accessible diagram; nothing unapproved reaches store users. ✅
 
-## Phase 5 — Optional online content updates *(only if approved)*
-1. Choose a static host (no backend server, no database, no auth).
-2. `ContentUpdateService`: manual "Check for updates" in Settings (no background polling), download manifest → verify SHA-256 → verify `schemaVersion`/`minAppVersion` → store in app documents dir → atomic swap → fallback to bundled pack on any error.
-3. Add `http` (+ `crypto`, `path_provider`), `INTERNET` permission.
-4. Consider signing the manifest so a compromised host cannot inject altered religious content.
+## Phase 5 — Offline-first architecture & content sync ✅ (completed 2026-11-27, awaiting approval)
+Goal: keep everything offline and add a safe, optional update channel.
 
-**Exit:** update can be published and received; corrupted/tampered pack is rejected.
+**Done**
+- [x] Audit: the app was already fully offline (bundled JSON + SharedPreferences, no network code). Architecture kept; **no SQLite** (not justified for ~200 KB of read-only content).
+- [x] `ContentStore`: versioned packs on device, atomic `active.json` swap, one previous pack kept, rollback, staging clean-up.
+- [x] `ContentLoader`: offline startup — valid downloaded pack → otherwise roll back → otherwise bundled content. No network at startup.
+- [x] `ContentSyncService` (HTTPS GET, static host):
+  - checks manifest, schema, publication flag and app version;
+  - verifies size and SHA-256 of every file;
+  - runs the validator and requires every item to be approved;
+  - checks illustrations and rejects unsafe paths;
+  - downloads only changed files; stages, then activates atomically.
+- [x] `ContentUpdateController` and a Settings section (3 languages):
+  - automatic updates (on/off), Check now, content version and origin, last successful update, status, clear status;
+  - automatic check at most once per 24 h, after the first frame;
+  - automatic updates apply on next launch, manual checks apply immediately.
+- [x] `tool/publish/build_pack.js`: builds an upload-ready pack and **refuses** anything not scholar-approved (verified: it currently refuses all 72 items).
+- [x] Supabase design (`backend/supabase/schema.sql`, RLS roles editor/scholar/publisher) — **not deployed**.
+- [x] New dependencies: `http`, `crypto`, `path_provider`. Android `INTERNET` permission added (optional updates only).
+- [x] Docs: `OFFLINE_ARCHITECTURE.md`, `DATABASE_SCHEMA.md`, `BACKEND_ARCHITECTURE.md`, `CONTENT_SYNC.md`, `SECURITY_GUIDELINES.md`, `OFFLINE_TEST_REPORT.md`.
+- [x] `flutter analyze`: no issues. `flutter test`: 87/87 pass (35 new).
+
+**Not done / needs approval**
+- [ ] Choose and set up a host (Supabase or GitHub Pages) — no URL is compiled in, so updates show "not set up".
+- [ ] Device tests (real airplane mode, slow network, iOS) — no device or SDK on this machine.
+- [ ] Optional manifest signing (Ed25519) for defence against a compromised publisher account.
+- [ ] Nothing can be published until scholars approve the content.
+
+**Exit:** essential content never needs the internet; a corrupted, unapproved or interrupted update can never replace working content. ✅
 
 ## Phase 6 — UI/UX polish & accessibility
 - Visual design pass (respectful, calm), motion kept minimal.

@@ -121,5 +121,22 @@
       }
     }
   },
-  "illustrationPending": "Sawir lama ansixin"
+  "illustrationPending": "Sawir lama ansixin",
+  "updatesTitle": "Cusboonaysiinta nuxurka",
+  "updatesAuto": "Si toos ah u cusboonaysii",
+  "updatesAutoHint": "Marka internet jiro, maalintii hal mar ayaa la hubiyaa.",
+  "updatesCheck": "Hubi hadda",
+  "updatesClear": "Nadiifi xaaladda",
+  "updatesChecking": "Waa la hubinayaa…",
+  "updatesLastSuccess": "Cusboonaysiintii u dambeysay",
+  "updatesNever": "Weli ma jirto",
+  "originBundled": "ku jira app-ka",
+  "originDownloaded": "la soo dejiyay",
+  "syncUpToDate": "Nuxurkaagu waa kii ugu dambeeyay.",
+  "syncUpdated": "Nuxur cusub ayaa la soo dejiyay oo la dhaqangeliyay.",
+  "syncPending": "Nuxur cusub waa diyaar; wuxuu shaqayn doonaa marka app-ka dib loo furo.",
+  "syncOffline": "Internet lama helin. Nuxurka hadda jira ayaa weli la isticmaalayaa.",
+  "syncServerError": "Adeegga cusboonaysiinta hadda lama heli karo. Mar dambe isku day.",
+  "syncRejected": "Cusboonaysiinta hubintu way ku guuldareysatay, lamana dhaqangelin. Nuxurkaagu isma beddelin.",
+  "syncNotConfigured": "Cusboonaysiinta online lama habeyn. Nuxurka oo dhan wuxuu ku jiraa app-ka, internet la'aanna wuu shaqeeyaa."
 }

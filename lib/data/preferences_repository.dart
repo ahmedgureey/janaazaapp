@@ -9,6 +9,9 @@ class PreferencesRepository {
 
   final SharedPreferences _prefs;
 
+  /// Underlying store, for components that keep their own keys.
+  SharedPreferences get raw => _prefs;
+
   static Future<PreferencesRepository> create() async =>
       PreferencesRepository(await SharedPreferences.getInstance());
 

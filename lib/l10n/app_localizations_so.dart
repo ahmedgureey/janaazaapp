@@ -297,4 +297,62 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get illustrationPending => 'Sawir lama ansixin';
+
+  @override
+  String get updatesTitle => 'Cusboonaysiinta nuxurka';
+
+  @override
+  String get updatesAuto => 'Si toos ah u cusboonaysii';
+
+  @override
+  String get updatesAutoHint =>
+      'Marka internet jiro, maalintii hal mar ayaa la hubiyaa.';
+
+  @override
+  String get updatesCheck => 'Hubi hadda';
+
+  @override
+  String get updatesClear => 'Nadiifi xaaladda';
+
+  @override
+  String get updatesChecking => 'Waa la hubinayaa…';
+
+  @override
+  String get updatesLastSuccess => 'Cusboonaysiintii u dambeysay';
+
+  @override
+  String get updatesNever => 'Weli ma jirto';
+
+  @override
+  String get originBundled => 'ku jira app-ka';
+
+  @override
+  String get originDownloaded => 'la soo dejiyay';
+
+  @override
+  String get syncUpToDate => 'Nuxurkaagu waa kii ugu dambeeyay.';
+
+  @override
+  String get syncUpdated =>
+      'Nuxur cusub ayaa la soo dejiyay oo la dhaqangeliyay.';
+
+  @override
+  String get syncPending =>
+      'Nuxur cusub waa diyaar; wuxuu shaqayn doonaa marka app-ka dib loo furo.';
+
+  @override
+  String get syncOffline =>
+      'Internet lama helin. Nuxurka hadda jira ayaa weli la isticmaalayaa.';
+
+  @override
+  String get syncServerError =>
+      'Adeegga cusboonaysiinta hadda lama heli karo. Mar dambe isku day.';
+
+  @override
+  String get syncRejected =>
+      'Cusboonaysiinta hubintu way ku guuldareysatay, lamana dhaqangelin. Nuxurkaagu isma beddelin.';
+
+  @override
+  String get syncNotConfigured =>
+      'Cusboonaysiinta online lama habeyn. Nuxurka oo dhan wuxuu ku jiraa app-ka, internet la\'aanna wuu shaqeeyaa.';
 }

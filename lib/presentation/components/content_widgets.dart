@@ -1,3 +1,4 @@
+
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
@@ -6,6 +7,7 @@ import '../../core/theme/app_colors.dart';
 import '../../core/theme/app_spacing.dart';
 import '../../core/theme/app_typography.dart';
 import '../../domain/models.dart';
+import 'local_picture_stub.dart' if (dart.library.io) 'local_picture_io.dart';
 
 /// Arabic religious text. Always RTL, regardless of the UI language.
 class ArabicText extends StatelessWidget {
@@ -277,19 +279,7 @@ class IllustrationFrame extends StatelessWidget {
                 // Matches the illustrations' own background so letterboxing
                 // (if any) is invisible.
                 color: AppColors.green50,
-                child: ill.isSvg
-                    ? SvgPicture.asset(
-                        ill.file,
-                        fit: BoxFit.contain,
-                        excludeFromSemantics: true,
-                        errorBuilder: (_, _, _) => _placeholder(scheme),
-                      )
-                    : Image.asset(
-                        ill.file,
-                        fit: BoxFit.contain,
-                        excludeFromSemantics: true,
-                        errorBuilder: (_, _, _) => _placeholder(scheme),
-                      ),
+                child: _picture(ill, scheme),
               ),
       ),
     );
@@ -320,6 +310,17 @@ class IllustrationFrame extends StatelessWidget {
         ],
       ),
     );
+  }
+
+  /// Bundled asset, or a file downloaded by a content update.
+  Widget _picture(Illustration ill, ColorScheme scheme) {
+    Widget onError(BuildContext _, Object _, StackTrace? _) => _placeholder(scheme);
+    if (ill.isLocalFile) {
+      return localPicture(ill.file, svg: ill.isSvg, onError: onError);
+    }
+    return ill.isSvg
+        ? SvgPicture.asset(ill.file, fit: BoxFit.contain, excludeFromSemantics: true, errorBuilder: onError)
+        : Image.asset(ill.file, fit: BoxFit.contain, excludeFromSemantics: true, errorBuilder: onError);
   }
 
   Widget _placeholder(ColorScheme scheme) => ColoredBox(

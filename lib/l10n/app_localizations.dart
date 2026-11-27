@@ -645,6 +645,108 @@ abstract class AppLocalizations {
   /// In so, this message translates to:
   /// **'Sawir lama ansixin'**
   String get illustrationPending;
+
+  /// No description provided for @updatesTitle.
+  ///
+  /// In so, this message translates to:
+  /// **'Cusboonaysiinta nuxurka'**
+  String get updatesTitle;
+
+  /// No description provided for @updatesAuto.
+  ///
+  /// In so, this message translates to:
+  /// **'Si toos ah u cusboonaysii'**
+  String get updatesAuto;
+
+  /// No description provided for @updatesAutoHint.
+  ///
+  /// In so, this message translates to:
+  /// **'Marka internet jiro, maalintii hal mar ayaa la hubiyaa.'**
+  String get updatesAutoHint;
+
+  /// No description provided for @updatesCheck.
+  ///
+  /// In so, this message translates to:
+  /// **'Hubi hadda'**
+  String get updatesCheck;
+
+  /// No description provided for @updatesClear.
+  ///
+  /// In so, this message translates to:
+  /// **'Nadiifi xaaladda'**
+  String get updatesClear;
+
+  /// No description provided for @updatesChecking.
+  ///
+  /// In so, this message translates to:
+  /// **'Waa la hubinayaa…'**
+  String get updatesChecking;
+
+  /// No description provided for @updatesLastSuccess.
+  ///
+  /// In so, this message translates to:
+  /// **'Cusboonaysiintii u dambeysay'**
+  String get updatesLastSuccess;
+
+  /// No description provided for @updatesNever.
+  ///
+  /// In so, this message translates to:
+  /// **'Weli ma jirto'**
+  String get updatesNever;
+
+  /// No description provided for @originBundled.
+  ///
+  /// In so, this message translates to:
+  /// **'ku jira app-ka'**
+  String get originBundled;
+
+  /// No description provided for @originDownloaded.
+  ///
+  /// In so, this message translates to:
+  /// **'la soo dejiyay'**
+  String get originDownloaded;
+
+  /// No description provided for @syncUpToDate.
+  ///
+  /// In so, this message translates to:
+  /// **'Nuxurkaagu waa kii ugu dambeeyay.'**
+  String get syncUpToDate;
+
+  /// No description provided for @syncUpdated.
+  ///
+  /// In so, this message translates to:
+  /// **'Nuxur cusub ayaa la soo dejiyay oo la dhaqangeliyay.'**
+  String get syncUpdated;
+
+  /// No description provided for @syncPending.
+  ///
+  /// In so, this message translates to:
+  /// **'Nuxur cusub waa diyaar; wuxuu shaqayn doonaa marka app-ka dib loo furo.'**
+  String get syncPending;
+
+  /// No description provided for @syncOffline.
+  ///
+  /// In so, this message translates to:
+  /// **'Internet lama helin. Nuxurka hadda jira ayaa weli la isticmaalayaa.'**
+  String get syncOffline;
+
+  /// No description provided for @syncServerError.
+  ///
+  /// In so, this message translates to:
+  /// **'Adeegga cusboonaysiinta hadda lama heli karo. Mar dambe isku day.'**
+  String get syncServerError;
+
+  /// No description provided for @syncRejected.
+  ///
+  /// In so, this message translates to:
+  /// **'Cusboonaysiinta hubintu way ku guuldareysatay, lamana dhaqangelin. Nuxurkaagu isma beddelin.'**
+  String get syncRejected;
+
+  /// No description provided for @syncNotConfigured.
+  ///
+  /// In so, this message translates to:
+  /// **'Cusboonaysiinta online lama habeyn. Nuxurka oo dhan wuxuu ku jiraa app-ka, internet la\'aanna wuu shaqeeyaa.'**
+  String get syncNotConfigured;
 }
 
 class _AppLocalizationsDelegate

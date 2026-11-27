@@ -90,5 +90,22 @@
   "duaContextVisitingGraves": "زيارة القبور",
   "notCheckedOnline": "لم يُتحقق منه",
   "contentVersion": "إصدار المحتوى {version}",
-  "illustrationPending": "رسم غير معتمد"
+  "illustrationPending": "رسم غير معتمد",
+  "updatesTitle": "تحديثات المحتوى",
+  "updatesAuto": "التحديث التلقائي",
+  "updatesAutoHint": "يتحقق مرة يوميًا عند توفر الاتصال.",
+  "updatesCheck": "تحقق الآن",
+  "updatesClear": "مسح الحالة",
+  "updatesChecking": "جارٍ التحقق…",
+  "updatesLastSuccess": "آخر تحديث ناجح",
+  "updatesNever": "لا يوجد",
+  "originBundled": "مضمّن",
+  "originDownloaded": "تم تنزيله",
+  "syncUpToDate": "المحتوى محدّث.",
+  "syncUpdated": "تم تنزيل محتوى جديد وتطبيقه.",
+  "syncPending": "المحتوى الجديد جاهز وسيُستخدم عند فتح التطبيق مرة أخرى.",
+  "syncOffline": "لا يوجد اتصال. ما زال المحتوى الحالي مستخدمًا.",
+  "syncServerError": "خدمة التحديث غير متاحة حاليًا. حاول لاحقًا.",
+  "syncRejected": "فشل التحقق من التحديث فلم يُطبَّق. لم يتغير المحتوى الحالي.",
+  "syncNotConfigured": "التحديثات عبر الإنترنت غير مفعّلة. كل المحتوى مضمّن في التطبيق ويعمل دون اتصال."
 }

@@ -301,4 +301,60 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get illustrationPending => 'Illustration not approved';
+
+  @override
+  String get updatesTitle => 'Content updates';
+
+  @override
+  String get updatesAuto => 'Automatic updates';
+
+  @override
+  String get updatesAutoHint => 'Checks once a day when online.';
+
+  @override
+  String get updatesCheck => 'Check now';
+
+  @override
+  String get updatesClear => 'Clear status';
+
+  @override
+  String get updatesChecking => 'Checking…';
+
+  @override
+  String get updatesLastSuccess => 'Last successful update';
+
+  @override
+  String get updatesNever => 'Never';
+
+  @override
+  String get originBundled => 'built in';
+
+  @override
+  String get originDownloaded => 'downloaded';
+
+  @override
+  String get syncUpToDate => 'Your content is up to date.';
+
+  @override
+  String get syncUpdated => 'New content was downloaded and applied.';
+
+  @override
+  String get syncPending =>
+      'New content is ready and will be used the next time the app opens.';
+
+  @override
+  String get syncOffline =>
+      'No connection. The current content is still in use.';
+
+  @override
+  String get syncServerError =>
+      'The update service is unavailable. Try again later.';
+
+  @override
+  String get syncRejected =>
+      'The update failed verification and was not applied. Your content is unchanged.';
+
+  @override
+  String get syncNotConfigured =>
+      'Online updates are not set up. All content is built into the app and works offline.';
 }

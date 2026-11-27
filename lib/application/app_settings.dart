@@ -2,14 +2,16 @@ import 'package:flutter/material.dart';
 
 import '../core/constants.dart';
 import '../core/l10n/l10n.dart';
+import '../data/content_loader.dart';
 import '../data/content_repository.dart';
+import 'content_update_controller.dart';
 import '../data/preferences_repository.dart';
 import '../domain/models.dart';
 
 /// App-wide state: user settings + read-only content access.
 /// Plain [ChangeNotifier] exposed via [AppScope] — no state package needed.
 class AppSettings extends ChangeNotifier {
-  AppSettings(this._prefs, this.content)
+  AppSettings(this._prefs, this._content, {this.contentOrigin = ContentOrigin.bundled})
       : _language = AppLanguage.fromCode(_prefs.localeCode),
         _themeMode = _prefs.themeMode,
         _textScale = _prefs.textScale.clamp(
@@ -19,7 +21,21 @@ class AppSettings extends ChangeNotifier {
         _gender = _prefs.lastGender;
 
   final PreferencesRepository _prefs;
-  final ContentRepository content;
+  ContentRepository _content;
+  ContentOrigin contentOrigin;
+
+  /// Content currently in memory (bundled or downloaded).
+  ContentRepository get content => _content;
+
+  /// Swaps in newly activated content (after a user-initiated update).
+  void replaceContent(ContentRepository repo, ContentOrigin origin) {
+    _content = repo;
+    contentOrigin = origin;
+    notifyListeners();
+  }
+
+  /// Online update controls; null when updates are unavailable (e.g. web).
+  ContentUpdateController? updates;
 
   AppLanguage _language;
   ThemeMode _themeMode;

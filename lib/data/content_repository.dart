@@ -96,6 +96,17 @@ class ContentRepository {
     }
   }
 
+  /// Same content with a different illustration list (used by the loader to
+  /// point illustrations at downloaded files).
+  ContentRepository withIllustrations(List<Illustration> illustrations) => ContentRepository(
+        steps: _steps,
+        duas: _duas,
+        sources: _sources,
+        illustrations: illustrations,
+        manifest: manifest,
+        showUnapproved: _showUnapproved,
+      );
+
   // Raw access (for validation and tests).
   List<Illustration> get allIllustrations => List.unmodifiable(_illustrations.values);
 

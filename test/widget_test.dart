@@ -200,6 +200,22 @@ void main() {
       });
     }
 
+    for (final lang in AppLanguage.values) {
+      testWidgets('settings shows content updates section offline (${lang.code})', (tester) async {
+        final s = await _settings(locale: lang.code);
+        await _pump(tester, s, _sizes[1]);
+        final l = AppLocalizations.of(tester.element(find.byType(Scaffold).first));
+        await tester.tap(find.text(l.navSettings));
+        await tester.pumpAndSettle();
+        await _tapScrolledFind(tester, find.text(l.syncNotConfigured));
+        expect(find.text(l.updatesTitle), findsOneWidget);
+        expect(find.text(l.originBundled), findsOneWidget);
+        expect(find.text(l.updatesNever), findsOneWidget);
+        expect(find.text(l.updatesCheck), findsNothing, reason: 'no button when updates are off');
+        expect(tester.takeException(), isNull);
+      });
+    }
+
     testWidgets('missing illustration asset falls back gracefully', (tester) async {
       final s = await _settings(extra: {'lastGender': 'male'});
       await _pump(tester, s, _sizes[1]);
@@ -264,4 +280,10 @@ Future<void> _tapScrolled(WidgetTester tester, String text) async {
   );
   await tester.pumpAndSettle();
   await tester.tap(find.text(text));
+}
+
+Future<void> _tapScrolledFind(WidgetTester tester, Finder finder) async {
+  await tester.scrollUntilVisible(finder, 150,
+      scrollable: find.byWidgetPredicate((w) => w is Scrollable && w.axisDirection == AxisDirection.down).last);
+  await tester.pumpAndSettle();
 }
