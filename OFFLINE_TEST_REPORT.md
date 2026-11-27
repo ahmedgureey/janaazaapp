@@ -23,7 +23,7 @@
 | Scenario | Result | Evidence |
 |---|---|---|
 | First launch without internet | ✅ Automated | `first launch without internet uses bundled content`. All widget tests also run with no network and bundled content. |
-| Airplane mode / Wi-Fi and data disabled | ✅ Automated (simulated) | `no connection → offline`: a connection error is returned as `offline` and nothing changes. **⚠ Not run on a physical device** (no Android SDK or iOS device on this machine). |
+| Airplane mode / Wi-Fi and data disabled | ✅ Automated (simulated) | `no connection → offline`: a connection error is returned as `offline` and nothing changes. **⚠ Not run on a physical device** (no phone, emulator image or iOS device on this machine; correction 2026-11-27: an Android SDK does exist at `D:\android-toolchain\sdk`). |
 | Slow internet connection | ✅ Automated (simulated) | `slow connection beyond timeout → offline, nothing changed` |
 | Interruption during synchronization | ✅ Automated | `interruption during download keeps the previous working version`: the connection drops on the 3rd request, the previous pack stays active, and no staging folder is left |
 | Backend unavailable | ✅ Automated | `backend unavailable (HTTP 503)` |
@@ -42,7 +42,7 @@
 
 | Test | Why not | How to run |
 |---|---|---|
-| Real airplane mode / Wi-Fi off on a phone | No Android SDK or iOS device on this computer | Install a debug build; toggle airplane mode; open every category; open Settings → Check now (with a configured URL) → expect the "No connection" message |
+| Real airplane mode / Wi-Fi off on a phone | No phone, Android emulator image or iOS device on this computer (the Android SDK exists, but there is nothing to run on) | Install a debug build; toggle airplane mode; open every category; open Settings → Check now (with a configured URL) → expect the "No connection" message |
 | Real slow network (2G / Edge) | Needs a device or emulator network shaping | Android emulator: Settings → Network → Edge; or Chrome DevTools throttling on the web build |
 | End-to-end against a real backend | No backend deployed (needs approval) | After setup (`BACKEND_ARCHITECTURE.md` §4), build with `CONTENT_BASE_URL`; publish a test pack to a **staging** bucket |
 | Atomic rename under power loss | Cannot simulate power loss in unit tests | Covered by design: rename-based swap plus hash re-verification at startup |

@@ -1,6 +1,6 @@
 # Hagidda Janaasada — Implementation Roadmap
 
-> Phase 1 deliverable. Status: **Draft for approval**.
+> Created in Phase 1, updated through Phase 6 (2026-11-27). Overall release status: **NOT READY FOR RELEASE** (see "Status of all phases").
 > Each phase ends with a review checkpoint; no phase starts without owner approval.
 
 ---
@@ -34,7 +34,7 @@ Goal: a running, localized, RTL-capable app with the new visual identity.
 - [ ] Application ID still `com.example.hagahajanazada` — awaiting decision.
 - [ ] Bundled Arabic font (Amiri / Noto Naskh Arabic) — needs a font file download approval; system Arabic fonts used meanwhile.
 - [ ] Removal of `web/` and `windows/` — awaiting decision (web was useful for visual review).
-- [ ] Android/iOS native builds not verified on this machine (no Android SDK; iOS needs macOS).
+- [ ] Android/iOS native builds not verified in Phase 2 (correction: an Android SDK does exist at `D:\android-toolchain\sdk`; Android builds were attempted in Phase 6. iOS needs macOS).
 - [ ] App launcher icons still the Flutter default (Phase 7).
 - [ ] "Continue where you left off" (moved to Phase 3 with progress persistence).
 - [ ] Reference design and existing brand colours were not provided; a calm green/sand palette was chosen and can be swapped in `app_colors.dart`.
@@ -137,15 +137,38 @@ Goal: keep everything offline and add a safe, optional update channel.
 
 **Exit:** essential content never needs the internet; a corrupted, unapproved or interrupted update can never replace working content. ✅
 
-## Phase 6 — UI/UX polish & accessibility
-- Visual design pass (respectful, calm), motion kept minimal.
-- Screen-reader labels in 3 languages, 200 % text scale, contrast check.
-- Usability test with 3–5 target users (Somali speakers, a mosque volunteer).
+## Phase 6 — Testing, optimization & production release preparation ✅ engineering done — release status: **NOT READY FOR RELEASE**
+(completed 2026-11-27; replaces the earlier "Phase 6 polish" and "Phase 7 release" plans)
 
-## Phase 7 — Release
-- App icons, native splash, store screenshots in 3 languages, privacy policy ("no data collected").
-- Android signing / App Bundle; iOS signing / TestFlight.
-- Final content-version freeze and release-build content gate check.
+**Done**
+- [x] Full audit; 13 issues found and fixed (`BUG_FIX_REPORT.md`): WCAG contrast, unlabelled radios, card semantics, 48 px touch targets, in-app privacy policy, release signing setup, two build failures in this environment, icons, an unused dependency, the iOS bundle name.
+- [x] Accessibility guideline tests (tap targets, labels, contrast) in 3 languages; localization parity and persistence tests; release-config tests; integration test scaffold. **101/101 tests pass**; analyze clean.
+- [x] Icons generated from the logo (Android, iOS RGB/no-alpha, Play 512, App Store 1024).
+- [x] **Android release APK and AAB built**: target SDK 36, 16 KB aligned. **Debug-signed** (no release key yet).
+- [x] iOS configuration prepared (cannot build on Windows).
+- [x] Store requirements checked against official Google and Apple docs (2026-11-27).
+- [x] Docs: `FINAL_AUDIT_REPORT.md`, `QA_TEST_REPORT.md`, `BUG_FIX_REPORT.md`, `PERFORMANCE_REPORT.md`, `SECURITY_AUDIT.md`, `PRIVACY_POLICY.md`, `ANDROID_RELEASE_GUIDE.md`, `IOS_RELEASE_GUIDE.md`, `STORE_LISTING.md`, `RELEASE_CHECKLIST.md`, `CHANGELOG.md`, `README.md`.
+
+**Release blockers (owner / scholars)**
+- [ ] Scholar approval of content (0/36 steps, 0/8 duas, 0/22 illustrations approved).
+- [ ] Final application / bundle ID (currently `com.example`).
+- [ ] Upload keystore and `key.properties`.
+- [ ] On-device QA (Android, iPhone, airplane mode, TalkBack/VoiceOver); iOS build on macOS.
+- [ ] Privacy policy URL, support email, screenshots, store forms; Play closed test (12 testers × 14 days).
+- [ ] Owner's explicit approval to publish.
+
+---
+
+## Status of all phases (2026-11-27)
+
+| Phase | Engineering | Approval / external dependency |
+|---|---|---|
+| 1 Audit & architecture | ✅ | Decisions partly open (app ID, madhhab policy, host) |
+| 2 Design system & screens | ✅ | Reference design never provided; Somali UI wording to be reviewed |
+| 3 Islamic content | ✅ structured and referenced | ❌ **0 items scholar-approved** |
+| 4 Illustrations | ✅ 22 SVGs | ❌ 0 approved (each needs its step approved first) |
+| 5 Offline & sync | ✅ | Host not chosen; nothing deployed |
+| 6 QA & release prep | ✅ builds produced (debug-signed) | ❌ Blockers above → **NOT READY FOR RELEASE** |
 
 ---
 

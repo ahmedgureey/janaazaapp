@@ -49,3 +49,11 @@ app.*.map.json
 
 # Content packs built by tool/publish/build_pack.js (upload, do not commit)
 /dist/
+
+# Android release signing — never commit
+/android/key.properties
+*.jks
+*.keystore
+
+# Gradle build output
+/android/build/

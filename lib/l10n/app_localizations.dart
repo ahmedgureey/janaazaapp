@@ -747,6 +747,18 @@ abstract class AppLocalizations {
   /// In so, this message translates to:
   /// **'Cusboonaysiinta online lama habeyn. Nuxurka oo dhan wuxuu ku jiraa app-ka, internet la\'aanna wuu shaqeeyaa.'**
   String get syncNotConfigured;
+
+  /// No description provided for @privacyPolicyTitle.
+  ///
+  /// In so, this message translates to:
+  /// **'Siyaasadda asturnaanta'**
+  String get privacyPolicyTitle;
+
+  /// No description provided for @privacyPolicyBody.
+  ///
+  /// In so, this message translates to:
+  /// **'Hagidda Janaasada xog shakhsi ah ma ururiso, ma keydiso, mana la wadaagto.\n\n• Ma jiro is-diiwaangelin, koonto, xayeysiis, raadraac ama falanqeyn.\n• Luqadda, midabka, cabbirka qoraalka iyo doorashada nin/haweeney waxaa lagu keydiyaa taleefankaaga oo kaliya.\n• Nuxurka oo dhan wuxuu ku jiraa app-ka, internet la\'aanna wuu shaqeeyaa.\n• Haddii cusboonaysiinta online la shido, app-ku wuxuu soo dejiyaa faylal nuxur ah oo guud. Codsigaas wax xog shakhsi ah ah kuma jiraan; sida codsi kasta oo internet ah, adeegga martigeliyaha wuxuu arki karaa ciwaanka IP-ga.\n\nSu\'aalo: la xiriir horumariyaha adigoo isticmaalaya macluumaadka bogga dukaanka.'**
+  String get privacyPolicyBody;
 }
 
 class _AppLocalizationsDelegate

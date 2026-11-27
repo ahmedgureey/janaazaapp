@@ -22,7 +22,7 @@ class AppCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
-    return Material(
+    final card = Material(
       color: color ?? (selected ? scheme.primaryContainer : scheme.surface),
       shape: RoundedRectangleBorder(
         borderRadius: AppRadii.lgAll,
@@ -37,5 +37,7 @@ class AppCard extends StatelessWidget {
         child: Padding(padding: padding, child: child),
       ),
     );
+    // A tappable card is announced as ONE button labelled with its text.
+    return onTap == null ? card : MergeSemantics(child: Semantics(button: true, child: card));
   }
 }

@@ -34,7 +34,7 @@ abstract final class AppColors {
   static const Color outlineDark = Color(0xFF2C3833);
 
   // Status
-  static const Color warning = Color(0xFF9A6B12);
+  static const Color warning = Color(0xFF7F5810); // 5.66:1 on warningContainer (WCAG AA)
   static const Color warningContainer = Color(0xFFFBF1DC);
   static const Color error = Color(0xFFB3261E);
 

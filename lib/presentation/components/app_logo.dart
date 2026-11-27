@@ -19,7 +19,7 @@ class AppLogo extends StatelessWidget {
       child: SizedBox.square(
         dimension: size,
         child: CustomPaint(
-          painter: _LogoPainter(
+          painter: AppLogoPainter(
             background: dark ? scheme.primaryContainer : scheme.primary,
             foreground: dark ? scheme.primary : scheme.onPrimary,
             accent: scheme.secondary,
@@ -30,8 +30,17 @@ class AppLogo extends StatelessWidget {
   }
 }
 
-class _LogoPainter extends CustomPainter {
-  _LogoPainter({required this.background, required this.foreground, required this.accent});
+/// Public so the icon generator (tool/icons) renders the exact same mark.
+class AppLogoPainter extends CustomPainter {
+  AppLogoPainter({
+    required this.background,
+    required this.foreground,
+    required this.accent,
+    this.fullBleed = false,
+  });
+
+  /// Square, unrounded background (iOS / Play icons are masked by the OS).
+  final bool fullBleed;
 
   final Color background;
   final Color foreground;
@@ -40,8 +49,8 @@ class _LogoPainter extends CustomPainter {
   @override
   void paint(Canvas canvas, Size size) {
     final s = size.width;
-    final rect = RRect.fromRectAndRadius(Offset.zero & size, Radius.circular(s * 0.28));
-    canvas.drawRRect(rect, Paint()..color = background);
+    final radius = fullBleed ? Radius.zero : Radius.circular(s * 0.28);
+    canvas.drawRRect(RRect.fromRectAndRadius(Offset.zero & size, radius), Paint()..color = background);
 
     final center = size.center(Offset.zero);
     final half = s * 0.24;
@@ -65,6 +74,9 @@ class _LogoPainter extends CustomPainter {
   }
 
   @override
-  bool shouldRepaint(_LogoPainter old) =>
-      old.background != background || old.foreground != foreground || old.accent != accent;
+  bool shouldRepaint(AppLogoPainter old) =>
+      old.background != background ||
+      old.foreground != foreground ||
+      old.accent != accent ||
+      old.fullBleed != fullBleed;
 }

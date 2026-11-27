@@ -207,8 +207,9 @@ void main() {
         final l = AppLocalizations.of(tester.element(find.byType(Scaffold).first));
         await tester.tap(find.text(l.navSettings));
         await tester.pumpAndSettle();
-        await _tapScrolledFind(tester, find.text(l.syncNotConfigured));
+        await _tapScrolledFind(tester, find.text(l.updatesTitle));
         expect(find.text(l.updatesTitle), findsOneWidget);
+        await _tapScrolledFind(tester, find.text(l.syncNotConfigured));
         expect(find.text(l.originBundled), findsOneWidget);
         expect(find.text(l.updatesNever), findsOneWidget);
         expect(find.text(l.updatesCheck), findsNothing, reason: 'no button when updates are off');

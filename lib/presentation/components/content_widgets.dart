@@ -90,7 +90,7 @@ class SourceChip extends StatelessWidget {
         onTap: onTap,
         customBorder: const StadiumBorder(),
         child: ConstrainedBox(
-          constraints: const BoxConstraints(minHeight: AppSizes.minTouchTarget - 8),
+          constraints: const BoxConstraints(minHeight: AppSizes.minTouchTarget),
           child: Padding(
             padding: const EdgeInsets.symmetric(
               horizontal: AppSpacing.md,
