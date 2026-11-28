@@ -219,5 +219,14 @@
         "type": "String"
       }
     }
+  },
+  "refVolume": "Mujallad {volume}",
+  "@refVolume": {
+    "description": "Volume of a book in a reference",
+    "placeholders": {
+      "volume": {
+        "type": "int"
+      }
+    }
   }
 }

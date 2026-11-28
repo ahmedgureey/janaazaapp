@@ -1,7 +1,7 @@
 {
   "duas": [
     {
-      "content_version": 2,
+      "content_version": 3,
       "last_updated": "2026-11-28",
       "gender": "both",
       "id": "dua.istirja",
@@ -29,7 +29,8 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          }
+          },
+          "volume": 2
         },
         {
           "source_id": "quran",
@@ -51,7 +52,7 @@
       }
     },
     {
-      "content_version": 4,
+      "content_version": 5,
       "last_updated": "2026-11-28",
       "gender": "both",
       "id": "dua.abu_salamah",
@@ -79,7 +80,8 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          }
+          },
+          "volume": 2
         }
       ],
       "note": {
@@ -99,7 +101,7 @@
       }
     },
     {
-      "content_version": 4,
+      "content_version": 5,
       "last_updated": "2026-11-28",
       "gender": "both",
       "id": "dua.janazah_awf",
@@ -127,7 +129,8 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          }
+          },
+          "volume": 2
         }
       ],
       "note": {
@@ -147,7 +150,7 @@
       }
     },
     {
-      "content_version": 4,
+      "content_version": 5,
       "last_updated": "2026-11-28",
       "gender": "both",
       "id": "dua.janazah_general",
@@ -176,7 +179,8 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          }
+          },
+          "volume": 1
         },
         {
           "source_id": "abudawud",
@@ -189,7 +193,8 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          }
+          },
+          "volume": 3
         },
         {
           "source_id": "tirmidhi",
@@ -202,7 +207,8 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          }
+          },
+          "volume": 3
         }
       ],
       "note": {
@@ -267,7 +273,7 @@
       }
     },
     {
-      "content_version": 2,
+      "content_version": 3,
       "last_updated": "2026-11-28",
       "gender": "both",
       "id": "dua.burial_placing",
@@ -296,7 +302,8 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          }
+          },
+          "volume": 3
         },
         {
           "source_id": "tirmidhi",
@@ -309,7 +316,8 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          }
+          },
+          "volume": 3
         },
         {
           "source_id": "ibnmajah",
@@ -322,7 +330,8 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          }
+          },
+          "volume": 1
         }
       ],
       "verification": {
@@ -331,7 +340,7 @@
       }
     },
     {
-      "content_version": 2,
+      "content_version": 3,
       "last_updated": "2026-11-28",
       "gender": "both",
       "id": "dua.visiting_graves",
@@ -359,7 +368,8 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          }
+          },
+          "volume": 2
         }
       ],
       "note": {
@@ -373,7 +383,7 @@
       }
     },
     {
-      "content_version": 2,
+      "content_version": 3,
       "last_updated": "2026-11-28",
       "gender": "both",
       "id": "dua.condolence",
@@ -401,7 +411,8 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          }
+          },
+          "volume": 2
         },
         {
           "source_id": "muslim",
@@ -413,7 +424,8 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          }
+          },
+          "volume": 2
         }
       ],
       "note": {

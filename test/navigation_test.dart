@@ -156,7 +156,7 @@ void main() {
     await _tap(tester, find.text('Salaadda janaasada'));
     await tester.tap(find.text('Bilow'));
     await tester.pumpAndSettle();
-    const ref = "Saxiix al-Bukhaari · Kitaabka Janaa'izta · Xadiis 1325";
+    const ref = "Saxiix al-Bukhaari · Mujallad 2 · Kitaabka Janaa'izta · Xadiis 1325";
     await _scrollTo(tester, find.text(ref));
     await tester.tap(find.text(ref), warnIfMissed: false);
     await tester.pumpAndSettle();
@@ -273,11 +273,12 @@ void main() {
     await _tap(tester, find.text(_home));
     await tester.tap(find.text('Bilow'));
     await tester.pumpAndSettle();
-    await _scrollTo(tester, find.textContaining('Daliilka xadiiska · Saxiix Muslim 916a'));
+    await _scrollTo(tester, find.text('Daliilka xadiiska'));
     expect(find.text('Qoraalka asalka ah'), findsNothing);
     final steps = s.content.stepsFor(GuidanceCategory.preparation, Gender.male);
     await _next(tester, steps.indexWhere((x) => x.id == 'preparation.istirja'));
-    await _scrollTo(tester, find.text('Daliilka aayadda · Suuradda Al-Baqara · Aayadda 156'));
+    await _scrollTo(tester, find.text('Daliilka aayadda'));
+    expect(find.text("Qur'aanka Kariimka · Suuradda Al-Baqara · Aayadda 156"), findsOneWidget);
   });
 
   testWidgets('Home shows Qur\'an 3:185 and the new section title', (tester) async {

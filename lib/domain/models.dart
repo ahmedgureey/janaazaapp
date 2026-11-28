@@ -146,6 +146,7 @@ class SourceRef {
     this.grader,
     this.checkedOnline = false,
     this.book,
+    this.volume,
   });
 
   factory SourceRef.fromJson(Map<String, dynamic> j) => SourceRef(
@@ -156,6 +157,7 @@ class SourceRef {
         grader: j['grader'] as String?,
         checkedOnline: (j['checked_online'] as bool?) ?? false,
         book: j['book'] == null ? null : LocalizedText.fromJson(j['book'] as Map<String, dynamic>),
+        volume: j['volume'] as int?,
       );
 
   final String sourceId;
@@ -175,6 +177,9 @@ class SourceRef {
   /// The chapter (kitab) of the collection, or the surah for the Qur'an,
   /// e.g. "Book of Funerals" — makes the reference easy to find.
   final LocalizedText? book;
+
+  /// Volume (mujallad) in the edition named on the source ([Source.edition]).
+  final int? volume;
 }
 
 @immutable
@@ -185,6 +190,7 @@ class Source {
     required this.title,
     this.author,
     this.url,
+    this.edition,
   });
 
   factory Source.fromJson(Map<String, dynamic> j) => Source(
@@ -193,6 +199,7 @@ class Source {
         title: LocalizedText.fromJson(j['title'] as Map<String, dynamic>),
         author: j['author'] as String?,
         url: j['url'] as String?,
+        edition: j['edition'] == null ? null : LocalizedText.fromJson(j['edition'] as Map<String, dynamic>),
       );
 
   final String id;
@@ -200,6 +207,9 @@ class Source {
   final LocalizedText title;
   final String? author;
   final String? url;
+
+  /// The printed edition the volume numbers refer to.
+  final LocalizedText? edition;
 }
 
 @immutable

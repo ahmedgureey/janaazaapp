@@ -119,5 +119,6 @@
   "evidenceHadith": "الدليل من الحديث",
   "evidenceAthar": "الدليل (أثر)",
   "refHadith": "حديث {number}",
-  "refVerse": "الآية {number}"
+  "refVerse": "الآية {number}",
+  "refVolume": "المجلد {volume}"
 }

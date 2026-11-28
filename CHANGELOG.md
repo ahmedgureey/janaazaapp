@@ -4,6 +4,11 @@ All notable changes. Versions follow `pubspec.yaml` (app) and `assets/content/ma
 
 ## [1.0.0+1] — unreleased (release candidate, NOT approved for publishing)
 
+### Volumes and shorter evidence label (2026-11-28)
+- 89 hadith references show the volume (mujallad) in a named standard edition, e.g. "Saxiix Muslim · Mujallad 2 · Kitaabka Janaa'izta · Xadiis 916a". The edition is shown on the References screen: Bukhari (Dar Tawq al-Najah, 9 vols), Muslim and Ibn Majah (ed. 'Abd al-Baqi), Abu Dawud (ed. 'Abd al-Hamid), Tirmidhi (ed. Shakir), Nasa'i (ed. Abu Ghuddah) — the editions whose numbering matches the hadith numbers used. Volumes follow each chapter's place in those editions; to be confirmed by a scholar.
+- The step's Arabic heading is now just "Daliilka xadiiska" / "Daliilka aayadda" / "Daliilka (qowl salaf)".
+- Content version `2026.11.28-2`. Tests: 143 passing.
+
 ### Toggle, evidence labels, Home ayah, reference chapters (2026-11-28)
 - **No man/woman popup:** the stage list has an always-visible "Meydku nin miyaa mise dumar?" with a Rag | Dumar toggle (shared with Duas; default man). The bottom sheet and "Beddel" button are removed, so the phone's navigation bar can no longer hide the choice.
 - **Evidence labels:** a step's Arabic text is headed "Daliilka aayadda · Suuradda Al-Baqara · Aayadda 156", "Daliilka xadiiska · Saxiix Muslim 916a" or "Daliilka (qowl salaf)" instead of "Qoraalka asalka ah".

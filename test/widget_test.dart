@@ -163,10 +163,10 @@ void main() {
       await tester.tap(find.text('Kala duwanaanshaha culimada'));
       await tester.pumpAndSettle();
       expect(find.text('Inta badan culimada'), findsOneWidget);
-      await tester.scrollUntilVisible(find.text("Saxiix al-Bukhaari · Kitaabka Janaa'izta · Xadiis 1253"), 120,
+      await tester.scrollUntilVisible(find.text("Saxiix al-Bukhaari · Mujallad 2 · Kitaabka Janaa'izta · Xadiis 1253"), 120,
           scrollable: vertical.last);
       // Book and number only (no grade).
-      expect(find.text("Saxiix al-Bukhaari · Kitaabka Janaa'izta · Xadiis 1253"), findsWidgets);
+      expect(find.text("Saxiix al-Bukhaari · Mujallad 2 · Kitaabka Janaa'izta · Xadiis 1253"), findsWidgets);
       expect(find.textContaining('· Saxiix'), findsNothing);
       expect(tester.takeException(), isNull);
     });

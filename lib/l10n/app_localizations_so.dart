@@ -400,4 +400,9 @@ class AppLocalizationsSo extends AppLocalizations {
   String refVerse(String number) {
     return 'Aayadda $number';
   }
+
+  @override
+  String refVolume(int volume) {
+    return 'Mujallad $volume';
+  }
 }

@@ -405,4 +405,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String refVerse(String number) {
     return 'الآية $number';
   }
+
+  @override
+  String refVolume(int volume) {
+    return 'المجلد $volume';
+  }
 }
