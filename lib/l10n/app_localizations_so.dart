@@ -10,7 +10,7 @@ class AppLocalizationsSo extends AppLocalizations {
   AppLocalizationsSo([String locale = 'so']) : super(locale);
 
   @override
-  String get appName => 'Hagaha Janaasada';
+  String get appName => 'Hagaha Janazo';
 
   @override
   String get appTagline => 'Hagaha diyaarinta janaasada';
@@ -170,7 +170,7 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get aboutBody =>
-      'Hagaha Janaasada waa hage bilaash ah oo qoysaska iyo mutadawiciinta ku caawiya diyaarinta janaasada, tallaabo-tallaabo.';
+      'Hagaha Janazo waa hage bilaash ah oo qoysaska iyo mutadawiciinta ku caawiya diyaarinta janaasada, tallaabo-tallaabo.';
 
   @override
   String get disclaimerTitle => 'Ogeysiis';
@@ -380,7 +380,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get homeAyahMeaning => 'Naf kastaa waxay dhadhamin doontaa geerida.';
 
   @override
-  String get homeAyahRef => 'Suuradda Aal-Cimraan · Aayadda 185';
+  String get homeAyahRef => 'Aal-Cimraan: 185';
 
   @override
   String get evidenceQuran => 'Daliilka aayadda';

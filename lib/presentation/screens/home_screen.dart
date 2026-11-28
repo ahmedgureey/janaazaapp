@@ -31,23 +31,28 @@ class HomeScreen extends StatelessWidget {
     return PageBody(
       child: ListView(
         padding: const EdgeInsets.fromLTRB(
-          AppSpacing.gutter, AppSpacing.lg, AppSpacing.gutter, AppSpacing.xxl,
+          AppSpacing.gutter, AppSpacing.md, AppSpacing.gutter, AppSpacing.xxl,
         ),
         children: [
+          // One compact header: logo, app name and greeting side by side.
           Row(
             children: [
-              const AppLogo(size: 32),
+              const AppLogo(size: 44),
               const SizedBox(width: AppSpacing.md),
               Expanded(
-                child: Text(l.appName, style: t.titleSmall, overflow: TextOverflow.ellipsis),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(l.appName, style: t.labelMedium?.copyWith(color: Theme.of(context).colorScheme.onSurfaceVariant)),
+                    Text(l.homeGreeting, style: t.titleLarge),
+                  ],
+                ),
               ),
             ],
           ),
-          const SizedBox(height: AppSpacing.xl),
-          Text(l.homeGreeting, style: t.displaySmall),
           const SizedBox(height: AppSpacing.lg),
           const _AyahBanner(),
-          const SizedBox(height: AppSpacing.xl),
+          const SizedBox(height: AppSpacing.lg),
           SectionHeader(l.homeSections),
           AppGroup(
             dividerIndent: AppSpacing.lg + 40 + AppSpacing.lg,
@@ -112,7 +117,7 @@ class _AyahBanner extends StatelessWidget {
     final showMeaning = Localizations.localeOf(context).languageCode != 'ar';
     return Container(
       width: double.infinity,
-      padding: const EdgeInsets.fromLTRB(AppSpacing.xl, AppSpacing.lg, AppSpacing.xl, AppSpacing.lg),
+      padding: const EdgeInsets.symmetric(horizontal: AppSpacing.lg, vertical: AppSpacing.md),
       decoration: BoxDecoration(
         color: scheme.primaryContainer,
         borderRadius: AppRadii.lgAll,
@@ -131,17 +136,17 @@ class _AyahBanner extends StatelessWidget {
                   _arabic,
                   textAlign: TextAlign.center,
                   locale: const Locale('ar'),
-                  style: AppTypography.arabic(scheme.onPrimaryContainer, fontSize: 28),
+                  style: AppTypography.arabic(scheme.onPrimaryContainer, fontSize: 24),
                 ),
               ),
             ),
           ),
           if (showMeaning) ...[
-            const SizedBox(height: AppSpacing.sm),
-            Text(l.homeAyahMeaning, textAlign: TextAlign.center, style: t.bodyLarge?.copyWith(color: scheme.onPrimaryContainer)),
+            const SizedBox(height: AppSpacing.xs),
+            Text(l.homeAyahMeaning, textAlign: TextAlign.center, style: t.bodyMedium?.copyWith(color: scheme.onPrimaryContainer)),
           ],
-          const SizedBox(height: AppSpacing.xs),
-          Text(l.homeAyahRef, textAlign: TextAlign.center, style: t.labelMedium?.copyWith(color: scheme.onPrimaryContainer)),
+          const SizedBox(height: AppSpacing.xxs),
+          Text(l.homeAyahRef, textAlign: TextAlign.center, style: t.labelSmall?.copyWith(color: scheme.onPrimaryContainer)),
         ],
       ),
     );

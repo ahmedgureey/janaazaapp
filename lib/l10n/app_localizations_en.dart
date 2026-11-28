@@ -10,7 +10,7 @@ class AppLocalizationsEn extends AppLocalizations {
   AppLocalizationsEn([String locale = 'en']) : super(locale);
 
   @override
-  String get appName => 'Hagaha Janaasada';
+  String get appName => 'Hagaha Janazo';
 
   @override
   String get appTagline => 'Step-by-step funeral guidance';
@@ -176,7 +176,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get aboutBody =>
-      'Hagaha Janaasada is a free guide that helps families and volunteers prepare a funeral, step by step.';
+      'Hagaha Janazo is a free guide that helps families and volunteers prepare a funeral, step by step.';
 
   @override
   String get disclaimerTitle => 'Disclaimer';
@@ -383,7 +383,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get homeAyahMeaning => 'Every soul will taste death.';
 
   @override
-  String get homeAyahRef => 'Surah Aal Imran · Verse 185';
+  String get homeAyahRef => 'Aal Imran 3:185';
 
   @override
   String get evidenceQuran => 'Evidence from the Qur\'an';

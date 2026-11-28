@@ -10,7 +10,7 @@ class AppLocalizationsAr extends AppLocalizations {
   AppLocalizationsAr([String locale = 'ar']) : super(locale);
 
   @override
-  String get appName => 'Hagaha Janaasada';
+  String get appName => 'Hagaha Janazo';
 
   @override
   String get appTagline => 'دليل تجهيز الجنازة خطوة بخطوة';
@@ -178,7 +178,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get aboutBody =>
-      'تطبيق Hagaha Janaasada دليل مجاني يساعد الأسر والمتطوعين على تجهيز الجنازة خطوة بخطوة.';
+      'تطبيق Hagaha Janazo دليل مجاني يساعد الأسر والمتطوعين على تجهيز الجنازة خطوة بخطوة.';
 
   @override
   String get disclaimerTitle => 'تنبيه';
@@ -385,7 +385,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get homeAyahMeaning => 'كل نفس ذائقة الموت.';
 
   @override
-  String get homeAyahRef => 'سورة آل عمران · الآية 185';
+  String get homeAyahRef => 'آل عمران: ١٨٥';
 
   @override
   String get evidenceQuran => 'الدليل من القرآن';

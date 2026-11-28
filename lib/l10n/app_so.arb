@@ -1,6 +1,6 @@
 {
   "@@locale": "so",
-  "appName": "Hagaha Janaasada",
+  "appName": "Hagaha Janazo",
   "appTagline": "Hagaha diyaarinta janaasada",
   "navGuide": "Hagaha",
   "navDuas": "Ducooyinka",
@@ -68,7 +68,7 @@
   "textSizePreview": "Qoraalku sidan ayuu u muuqan doonaa.",
   "settingsInformation": "Macluumaad",
   "about": "Ku saabsan",
-  "aboutBody": "Hagaha Janaasada waa hage bilaash ah oo qoysaska iyo mutadawiciinta ku caawiya diyaarinta janaasada, tallaabo-tallaabo.",
+  "aboutBody": "Hagaha Janazo waa hage bilaash ah oo qoysaska iyo mutadawiciinta ku caawiya diyaarinta janaasada, tallaabo-tallaabo.",
   "disclaimerTitle": "Ogeysiis",
   "disclaimerBody": "App-kani waa hage guud. Haddii xaaladdu gaar tahay, la tasho sheekh ama imaam aad ku kalsoon tahay.",
   "privacyNote": "Internet iyo internet la'aan wuu ku shaqeeyaa.",
@@ -183,7 +183,7 @@
     "description": "Woman column when a step exists only for men"
   },
   "homeAyahMeaning": "Naf kastaa waxay dhadhamin doontaa geerida.",
-  "homeAyahRef": "Suuradda Aal-Cimraan · Aayadda 185",
+  "homeAyahRef": "Aal-Cimraan: 185",
   "evidenceQuran": "Daliilka aayadda",
   "evidenceHadith": "Daliilka xadiiska",
   "evidenceAthar": "Daliilka (qowl salaf)",

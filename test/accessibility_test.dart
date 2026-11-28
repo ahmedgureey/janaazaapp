@@ -325,7 +325,7 @@ void main() {
       final s = await _settings('so');
       await _pump(tester, s, const Size(390, 844));
       final labels = tester.semantics.simulatedAccessibilityTraversal().map((n) => n.label);
-      expect(labels.where((l) => l.contains('Hagaha Janaasada')).length, 1);
+      expect(labels.where((l) => l.contains('Hagaha Janazo')).length, 1);
       handle.dispose();
     });
   });

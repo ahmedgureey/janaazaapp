@@ -1,8 +1,12 @@
-# Changelog — Hagaha Janaasada
+# Changelog — Hagaha Janazo
 
 All notable changes. Versions follow `pubspec.yaml` (app) and `assets/content/manifest.json` (content).
 
 ## [1.0.0+1] — unreleased (release candidate, NOT approved for publishing)
+
+### Name "Hagaha Janazo" and compact Home header (2026-11-28)
+- App name is now **Hagaha Janazo** everywhere (launcher on Android and iOS, web, in-app, store text).
+- Home: logo, app name and greeting in one compact row; smaller ayah banner with a short reference ("Aal-Cimraan: 185"); all five stages fit on a 375 px phone without scrolling.
 
 ### Volumes and shorter evidence label (2026-11-28)
 - 89 hadith references show the volume (mujallad) in a named standard edition, e.g. "Saxiix Muslim · Mujallad 2 · Kitaabka Janaa'izta · Xadiis 916a". The edition is shown on the References screen: Bukhari (Dar Tawq al-Najah, 9 vols), Muslim and Ibn Majah (ed. 'Abd al-Baqi), Abu Dawud (ed. 'Abd al-Hamid), Tirmidhi (ed. Shakir), Nasa'i (ed. Abu Ghuddah) — the editions whose numbering matches the hadith numbers used. Volumes follow each chapter's place in those editions; to be confirmed by a scholar.

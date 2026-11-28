@@ -103,7 +103,7 @@ abstract class AppLocalizations {
   /// No description provided for @appName.
   ///
   /// In so, this message translates to:
-  /// **'Hagaha Janaasada'**
+  /// **'Hagaha Janazo'**
   String get appName;
 
   /// No description provided for @appTagline.
@@ -409,7 +409,7 @@ abstract class AppLocalizations {
   /// No description provided for @aboutBody.
   ///
   /// In so, this message translates to:
-  /// **'Hagaha Janaasada waa hage bilaash ah oo qoysaska iyo mutadawiciinta ku caawiya diyaarinta janaasada, tallaabo-tallaabo.'**
+  /// **'Hagaha Janazo waa hage bilaash ah oo qoysaska iyo mutadawiciinta ku caawiya diyaarinta janaasada, tallaabo-tallaabo.'**
   String get aboutBody;
 
   /// No description provided for @disclaimerTitle.
@@ -787,7 +787,7 @@ abstract class AppLocalizations {
   /// Reference of the Home ayah
   ///
   /// In so, this message translates to:
-  /// **'Suuradda Aal-Cimraan · Aayadda 185'**
+  /// **'Aal-Cimraan: 185'**
   String get homeAyahRef;
 
   /// Heading of a step's Arabic text when it is a Qur'an verse

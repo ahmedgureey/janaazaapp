@@ -1,11 +1,11 @@
 {
-    "name": "Hagaha Janaasada",
-    "short_name": "Hagaha",
+    "name": "Hagaha Janazo",
+    "short_name": "Hagaha Janazo",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
-    "description": "Hagaha Janaasada – hage tallaabo-tallaabo ah oo ku saabsan diyaarinta janaasada.",
+    "description": "Hagaha Janazo – hage tallaabo-tallaabo ah oo ku saabsan diyaarinta janaasada.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
