@@ -247,9 +247,12 @@ class GenderDifferencesCard extends StatelessWidget {
 
 /// Labelled block for original Arabic wording.
 class OriginalTextBlock extends StatelessWidget {
-  const OriginalTextBlock({super.key, required this.text, this.fontSize = 24});
+  const OriginalTextBlock({super.key, required this.text, this.label, this.fontSize = 24});
 
   final String text;
+
+  /// e.g. "Daliilka xadiiska · Saxiix Muslim 916a"; defaults to "Original text".
+  final String? label;
   final double fontSize;
 
   @override
@@ -265,7 +268,7 @@ class OriginalTextBlock extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(context.l10n.originalText, style: Theme.of(context).textTheme.labelSmall),
+          Text(label ?? context.l10n.originalText, style: Theme.of(context).textTheme.labelSmall),
           const SizedBox(height: AppSpacing.sm),
           ArabicText(text, fontSize: fontSize),
         ],

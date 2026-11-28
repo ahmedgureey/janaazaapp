@@ -28,10 +28,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get homeGreeting => 'السلام عليكم';
 
   @override
-  String get homeIntro => 'اختر القسم الذي تحتاجه.';
-
-  @override
-  String get homeSections => 'الأقسام';
+  String get homeSections => 'اختر القسم الذي تحتاجه';
 
   @override
   String get categoryGhuslTitle => 'غسل الميت';
@@ -75,16 +72,10 @@ class AppLocalizationsAr extends AppLocalizations {
   String get genderSheetTitle => 'هل المتوفى رجل أم امرأة؟';
 
   @override
-  String get genderSheetHint => 'تختلف بعض الخطوات بحسب ذلك.';
-
-  @override
   String get genderMale => 'رجل';
 
   @override
   String get genderFemale => 'امرأة';
-
-  @override
-  String get genderChange => 'تغيير';
 
   @override
   String stepOf(int current, int total) {
@@ -389,4 +380,29 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get genderOnlyMen => 'لا يوجد (للرجال فقط)';
+
+  @override
+  String get homeAyahMeaning => 'كل نفس ذائقة الموت.';
+
+  @override
+  String get homeAyahRef => 'سورة آل عمران · الآية 185';
+
+  @override
+  String get evidenceQuran => 'الدليل من القرآن';
+
+  @override
+  String get evidenceHadith => 'الدليل من الحديث';
+
+  @override
+  String get evidenceAthar => 'الدليل (أثر)';
+
+  @override
+  String refHadith(String number) {
+    return 'حديث $number';
+  }
+
+  @override
+  String refVerse(String number) {
+    return 'الآية $number';
+  }
 }

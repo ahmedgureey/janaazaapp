@@ -4,6 +4,14 @@ All notable changes. Versions follow `pubspec.yaml` (app) and `assets/content/ma
 
 ## [1.0.0+1] — unreleased (release candidate, NOT approved for publishing)
 
+### Toggle, evidence labels, Home ayah, reference chapters (2026-11-28)
+- **No man/woman popup:** the stage list has an always-visible "Meydku nin miyaa mise dumar?" with a Rag | Dumar toggle (shared with Duas; default man). The bottom sheet and "Beddel" button are removed, so the phone's navigation bar can no longer hide the choice.
+- **Evidence labels:** a step's Arabic text is headed "Daliilka aayadda · Suuradda Al-Baqara · Aayadda 156", "Daliilka xadiiska · Saxiix Muslim 916a" or "Daliilka (qowl salaf)" instead of "Qoraalka asalka ah".
+- **References:** 92 hadith/Qur'an references now name the chapter, e.g. "Saxiix al-Bukhaari · Kitaabka Janaa'izta · Xadiis 1253" (chapters checked on sunnah.com page titles; fatwa and fiqh sources unchanged). Volume numbers are not added: they depend on the printed edition.
+- **Home:** Qur'an 3:185 ("كُلُّ نَفْسٍ ذَائِقَةُ الْمَوْتِ") with meaning and reference; section title "Dooro qaybta aad u baahan tahay".
+- **Duas:** the Arabic text sits in a soft tinted panel.
+- Content version `2026.11.28-1`. Tests: 143 passing.
+
 ### New logo (2026-11-27)
 - App icon and in-app logo replaced with the owner's new logo (funeral prayer scene under an arch, crescent, green). Full-bleed icons fill their corners from the logo's own background so its gradient has no seams.
 

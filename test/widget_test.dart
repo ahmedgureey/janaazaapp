@@ -110,10 +110,6 @@ void main() {
       await _pump(tester, s, _sizes[0]);
       await _tapScrolled(tester, 'Kafanidda meydka');
       await tester.pumpAndSettle();
-      await tester.ensureVisible(find.text('Nin'));
-      await tester.pumpAndSettle();
-      await tester.tap(find.text('Nin'));
-      await tester.pumpAndSettle();
       await tester.tap(find.text('Bilow'));
       await tester.pumpAndSettle();
       expect(tester.takeException(), isNull);
@@ -121,15 +117,18 @@ void main() {
   });
 
   group('Navigation & gender', () {
-    testWidgets('gender sheet appears for ghusl when no choice made', (tester) async {
+    testWidgets('washing: Rag/Dumar on the list itself, no popup', (tester) async {
       final s = await _settings();
       await _pump(tester, s, _sizes[1]);
       await _tapScrolled(tester, 'Maydhidda meydka');
       await tester.pumpAndSettle();
-      expect(find.text('Meydku waa nin mise haweeney?'), findsOneWidget);
-      await tester.tap(find.text('Haweeney'));
+      expect(find.byType(BottomSheet), findsNothing);
+      expect(find.text('Meydku nin miyaa mise dumar?'), findsOneWidget);
+      expect(find.text('Yaa maydha ninka?'), findsOneWidget); // default: man
+      await tester.tap(find.text('Dumar'));
       await tester.pumpAndSettle();
       expect(s.gender, Gender.female);
+      expect(find.text('Yaa maydha haweeneyda?'), findsOneWidget);
       expect(find.text('Bilow'), findsOneWidget);
       // Bottom action bar must stay compact and the step list visible.
       expect(tester.getSize(find.byType(FilledButton)).height, lessThan(80));
@@ -164,10 +163,10 @@ void main() {
       await tester.tap(find.text('Kala duwanaanshaha culimada'));
       await tester.pumpAndSettle();
       expect(find.text('Inta badan culimada'), findsOneWidget);
-      await tester.scrollUntilVisible(find.text('Saxiix al-Bukhaari 1253'), 120,
+      await tester.scrollUntilVisible(find.text("Saxiix al-Bukhaari · Kitaabka Janaa'izta · Xadiis 1253"), 120,
           scrollable: vertical.last);
       // Book and number only (no grade).
-      expect(find.text('Saxiix al-Bukhaari 1253'), findsWidgets);
+      expect(find.text("Saxiix al-Bukhaari · Kitaabka Janaa'izta · Xadiis 1253"), findsWidgets);
       expect(find.textContaining('· Saxiix'), findsNothing);
       expect(tester.takeException(), isNull);
     });
@@ -235,7 +234,7 @@ void main() {
       await _pump(tester, s, _sizes[1]);
       await _tapScrolled(tester, 'Marka qofku dhinto');
       await tester.pumpAndSettle();
-      expect(find.text('Meydku waa nin mise haweeney?'), findsNothing);
+      expect(find.text('Meydku nin miyaa mise dumar?'), findsNothing);
     });
 
     testWidgets('last step shows Finish and returns to Home', (tester) async {

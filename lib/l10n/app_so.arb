@@ -6,8 +6,7 @@
   "navDuas": "Ducooyinka",
   "navSettings": "Dejinta",
   "homeGreeting": "Assalaamu calaykum",
-  "homeIntro": "Dooro qaybta aad u baahan tahay.",
-  "homeSections": "Qaybaha",
+  "homeSections": "Dooro qaybta aad u baahan tahay",
   "categoryGhuslTitle": "Maydhidda meydka",
   "categoryGhuslSubtitle": "Sida meydka loo maydho",
   "categoryKafanTitle": "Kafanidda meydka",
@@ -24,11 +23,9 @@
       }
     }
   },
-  "genderSheetTitle": "Meydku waa nin mise haweeney?",
-  "genderSheetHint": "Tallaabooyinka qaarkood way kala duwan yihiin.",
+  "genderSheetTitle": "Meydku nin miyaa mise dumar?",
   "genderMale": "Nin",
   "genderFemale": "Haweeney",
-  "genderChange": "Beddel",
   "stepOf": "Tallaabo {current} / {total}",
   "@stepOf": {
     "placeholders": {
@@ -184,5 +181,43 @@
   },
   "@genderOnlyMen": {
     "description": "Woman column when a step exists only for men"
+  },
+  "homeAyahMeaning": "Naf kastaa waxay dhadhamin doontaa geerida.",
+  "homeAyahRef": "Suuradda Aal-Cimraan · Aayadda 185",
+  "evidenceQuran": "Daliilka aayadda",
+  "evidenceHadith": "Daliilka xadiiska",
+  "evidenceAthar": "Daliilka (qowl salaf)",
+  "refHadith": "Xadiis {number}",
+  "refVerse": "Aayadda {number}",
+  "@homeAyahMeaning": {
+    "description": "Meaning of Qur'an 3:185 shown on Home"
+  },
+  "@homeAyahRef": {
+    "description": "Reference of the Home ayah"
+  },
+  "@evidenceQuran": {
+    "description": "Heading of a step's Arabic text when it is a Qur'an verse"
+  },
+  "@evidenceHadith": {
+    "description": "Heading of a step's Arabic text when it is a hadith"
+  },
+  "@evidenceAthar": {
+    "description": "Heading when the Arabic text is a saying of an early scholar"
+  },
+  "@refHadith": {
+    "description": "Hadith number in a reference",
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "@refVerse": {
+    "description": "Verse number in a reference",
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
   }
 }

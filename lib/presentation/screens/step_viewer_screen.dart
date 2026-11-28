@@ -170,7 +170,17 @@ class _StepPage extends StatelessWidget {
           Text(step.description.resolve(lang), style: t.bodyLarge),
           if (step.originalText != null) ...[
             const SizedBox(height: AppSpacing.xl),
-            OriginalTextBlock(text: step.originalText!),
+            OriginalTextBlock(
+              text: step.originalText!,
+              label: step.sourceRefs.isEmpty
+                  ? null
+                  : evidenceLabel(
+                      context.l10n,
+                      AppScope.of(context).content.sourceById(step.sourceRefs.first.sourceId),
+                      step.sourceRefs.first,
+                      lang,
+                    ),
+            ),
           ],
           if (step.note != null) ...[
             const SizedBox(height: AppSpacing.xl),

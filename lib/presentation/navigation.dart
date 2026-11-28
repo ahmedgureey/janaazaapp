@@ -5,7 +5,6 @@ import 'package:flutter/material.dart';
 import '../application/app_settings.dart';
 import '../domain/models.dart';
 import 'screens/category_overview_screen.dart';
-import 'screens/gender_selection_sheet.dart';
 import 'screens/step_viewer_screen.dart';
 
 /// Navigation for the guidance journey, kept in one place so every entry point
@@ -23,8 +22,8 @@ GuidanceCategory? nextStage(GuidanceCategory category) {
   return i + 1 < order.length ? order[i + 1] : null;
 }
 
-/// Opens a stage's step list, asking for the deceased's gender first when the
-/// stage has gender-specific steps and no choice has been made yet.
+/// Opens a stage's step list. The man/woman choice is made on the list itself
+/// (no popup), defaulting to man.
 ///
 /// With [continueJourney] (used at the end of a stage) the previous stage's
 /// screens are replaced and the first step opens directly, saving the trip
@@ -35,12 +34,6 @@ Future<void> openCategory(
   bool continueJourney = false,
 }) async {
   final settings = AppScope.read(context);
-  if (settings.content.hasGenderVariants(category) && settings.gender == null) {
-    final chosen = await showGenderSelectionSheet(context, current: null);
-    if (chosen == null || !context.mounted) return;
-    settings.setGender(chosen);
-  }
-  if (!context.mounted) return;
   final nav = Navigator.of(context);
   final list = MaterialPageRoute<void>(builder: (_) => CategoryOverviewScreen(category: category));
   if (!continueJourney) {

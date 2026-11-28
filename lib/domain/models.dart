@@ -145,6 +145,7 @@ class SourceRef {
     this.authenticity,
     this.grader,
     this.checkedOnline = false,
+    this.book,
   });
 
   factory SourceRef.fromJson(Map<String, dynamic> j) => SourceRef(
@@ -154,6 +155,7 @@ class SourceRef {
         authenticity: j['authenticity'] == null ? null : Authenticity.parse(j['authenticity'] as String),
         grader: j['grader'] as String?,
         checkedOnline: (j['checked_online'] as bool?) ?? false,
+        book: j['book'] == null ? null : LocalizedText.fromJson(j['book'] as Map<String, dynamic>),
       );
 
   final String sourceId;
@@ -169,6 +171,10 @@ class SourceRef {
   /// The reference number and text were checked against the online edition
   /// during research. This is NOT scholarly approval.
   final bool checkedOnline;
+
+  /// The chapter (kitab) of the collection, or the surah for the Qur'an,
+  /// e.g. "Book of Funerals" — makes the reference easy to find.
+  final LocalizedText? book;
 }
 
 @immutable

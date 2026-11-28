@@ -1,8 +1,8 @@
 {
   "duas": [
     {
-      "content_version": 1,
-      "last_updated": "2026-11-26",
+      "content_version": 2,
+      "last_updated": "2026-11-28",
       "gender": "both",
       "id": "dua.istirja",
       "context": "at_death",
@@ -24,14 +24,24 @@
           "reference": "918a",
           "url": "https://sunnah.com/muslim:918a",
           "authenticity": "sahih",
-          "checked_online": true
+          "checked_online": true,
+          "book": {
+            "so": "Kitaabka Janaa'izta",
+            "ar": "كتاب الجنائز",
+            "en": "Book of Funerals"
+          }
         },
         {
           "source_id": "quran",
           "reference": "2:156",
           "url": "https://quran.com/2/156",
           "authenticity": "quran",
-          "checked_online": true
+          "checked_online": true,
+          "book": {
+            "so": "Suuradda Al-Baqara",
+            "ar": "سورة البقرة",
+            "en": "Surah Al-Baqarah"
+          }
         }
       ],
       "verification": {
@@ -41,8 +51,8 @@
       }
     },
     {
-      "content_version": 3,
-      "last_updated": "2026-11-27",
+      "content_version": 4,
+      "last_updated": "2026-11-28",
       "gender": "both",
       "id": "dua.abu_salamah",
       "context": "at_death",
@@ -64,7 +74,12 @@
           "reference": "920a",
           "url": "https://sunnah.com/muslim:920a",
           "authenticity": "sahih",
-          "checked_online": true
+          "checked_online": true,
+          "book": {
+            "so": "Kitaabka Janaa'izta",
+            "ar": "كتاب الجنائز",
+            "en": "Book of Funerals"
+          }
         }
       ],
       "note": {
@@ -84,8 +99,8 @@
       }
     },
     {
-      "content_version": 3,
-      "last_updated": "2026-11-27",
+      "content_version": 4,
+      "last_updated": "2026-11-28",
       "gender": "both",
       "id": "dua.janazah_awf",
       "context": "janazah_prayer",
@@ -107,7 +122,12 @@
           "reference": "963a",
           "url": "https://sunnah.com/muslim:963a",
           "authenticity": "sahih",
-          "checked_online": true
+          "checked_online": true,
+          "book": {
+            "so": "Kitaabka Janaa'izta",
+            "ar": "كتاب الجنائز",
+            "en": "Book of Funerals"
+          }
         }
       ],
       "note": {
@@ -127,8 +147,8 @@
       }
     },
     {
-      "content_version": 3,
-      "last_updated": "2026-11-27",
+      "content_version": 4,
+      "last_updated": "2026-11-28",
       "gender": "both",
       "id": "dua.janazah_general",
       "context": "janazah_prayer",
@@ -151,7 +171,12 @@
           "url": "https://sunnah.com/ibnmajah:1498",
           "authenticity": "hasan",
           "grader": "Darussalam",
-          "checked_online": true
+          "checked_online": true,
+          "book": {
+            "so": "Kitaabka Janaa'izta",
+            "ar": "كتاب الجنائز",
+            "en": "Book of Funerals"
+          }
         },
         {
           "source_id": "abudawud",
@@ -159,7 +184,12 @@
           "url": "https://sunnah.com/abudawud:3201",
           "authenticity": "sahih",
           "grader": "al-Albani",
-          "checked_online": true
+          "checked_online": true,
+          "book": {
+            "so": "Kitaabka Janaa'izta",
+            "ar": "كتاب الجنائز",
+            "en": "Book of Funerals"
+          }
         },
         {
           "source_id": "tirmidhi",
@@ -167,7 +197,12 @@
           "url": "https://sunnah.com/tirmidhi:1024",
           "authenticity": "sahih",
           "grader": "Darussalam",
-          "checked_online": true
+          "checked_online": true,
+          "book": {
+            "so": "Kitaabka Janaa'izta",
+            "ar": "كتاب الجنائز",
+            "en": "Book of Funerals"
+          }
         }
       ],
       "note": {
@@ -232,8 +267,8 @@
       }
     },
     {
-      "content_version": 1,
-      "last_updated": "2026-11-26",
+      "content_version": 2,
+      "last_updated": "2026-11-28",
       "gender": "both",
       "id": "dua.burial_placing",
       "context": "burial",
@@ -256,7 +291,12 @@
           "url": "https://sunnah.com/abudawud:3213",
           "authenticity": "sahih",
           "grader": "al-Albani",
-          "checked_online": true
+          "checked_online": true,
+          "book": {
+            "so": "Kitaabka Janaa'izta",
+            "ar": "كتاب الجنائز",
+            "en": "Book of Funerals"
+          }
         },
         {
           "source_id": "tirmidhi",
@@ -264,7 +304,12 @@
           "url": "https://sunnah.com/tirmidhi:1046",
           "authenticity": "sahih",
           "grader": "Darussalam",
-          "checked_online": true
+          "checked_online": true,
+          "book": {
+            "so": "Kitaabka Janaa'izta",
+            "ar": "كتاب الجنائز",
+            "en": "Book of Funerals"
+          }
         },
         {
           "source_id": "ibnmajah",
@@ -272,7 +317,12 @@
           "url": "https://sunnah.com/ibnmajah:1550",
           "authenticity": "sahih",
           "grader": "Darussalam",
-          "checked_online": true
+          "checked_online": true,
+          "book": {
+            "so": "Kitaabka Janaa'izta",
+            "ar": "كتاب الجنائز",
+            "en": "Book of Funerals"
+          }
         }
       ],
       "verification": {
@@ -281,8 +331,8 @@
       }
     },
     {
-      "content_version": 1,
-      "last_updated": "2026-11-26",
+      "content_version": 2,
+      "last_updated": "2026-11-28",
       "gender": "both",
       "id": "dua.visiting_graves",
       "context": "visiting_graves",
@@ -304,7 +354,12 @@
           "reference": "975",
           "url": "https://sunnah.com/muslim:975",
           "authenticity": "sahih",
-          "checked_online": true
+          "checked_online": true,
+          "book": {
+            "so": "Kitaabka Janaa'izta",
+            "ar": "كتاب الجنائز",
+            "en": "Book of Funerals"
+          }
         }
       ],
       "note": {
@@ -318,8 +373,8 @@
       }
     },
     {
-      "content_version": 1,
-      "last_updated": "2026-11-26",
+      "content_version": 2,
+      "last_updated": "2026-11-28",
       "gender": "both",
       "id": "dua.condolence",
       "context": "condolence",
@@ -341,14 +396,24 @@
           "reference": "1284",
           "url": "https://sunnah.com/bukhari:1284",
           "authenticity": "sahih",
-          "checked_online": true
+          "checked_online": true,
+          "book": {
+            "so": "Kitaabka Janaa'izta",
+            "ar": "كتاب الجنائز",
+            "en": "Book of Funerals"
+          }
         },
         {
           "source_id": "muslim",
           "reference": "923a",
           "url": "https://sunnah.com/muslim:923a",
           "authenticity": "sahih",
-          "checked_online": true
+          "checked_online": true,
+          "book": {
+            "so": "Kitaabka Janaa'izta",
+            "ar": "كتاب الجنائز",
+            "en": "Book of Funerals"
+          }
         }
       ],
       "note": {

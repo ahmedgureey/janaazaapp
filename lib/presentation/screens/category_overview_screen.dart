@@ -12,7 +12,6 @@ import '../components/content_widgets.dart';
 import '../components/page_body.dart';
 import '../components/religious_widgets.dart';
 import '../labels.dart';
-import 'gender_selection_sheet.dart';
 import 'step_viewer_screen.dart';
 
 /// Lists the steps of one category and starts the step viewer.
@@ -38,17 +37,6 @@ class CategoryOverviewScreen extends StatelessWidget {
     return Scaffold(
       appBar: AppTopBar(
         title: category.title(l),
-        actions: [
-          if (settings.content.hasGenderVariants(category))
-            TextButton(
-              onPressed: () async {
-                final g = await showGenderSelectionSheet(context, current: gender);
-                if (g != null) settings.setGender(g);
-              },
-              child: Text(l.genderChange),
-            ),
-          const SizedBox(width: AppSpacing.sm),
-        ],
       ),
       body: steps.isEmpty
           ? Center(
@@ -68,6 +56,14 @@ class CategoryOverviewScreen extends StatelessWidget {
                 children: [
                   // Short intro line + count; the category name is already in
                   // the app bar, so no repeated icon or title here.
+                  // Man / woman, always visible (no popup that the phone's
+                  // keyboard or navigation bar could hide).
+                  if (settings.content.hasGenderVariants(category)) ...[
+                    Text(l.genderSheetTitle, style: t.titleMedium),
+                    const SizedBox(height: AppSpacing.sm),
+                    GenderToggle(selected: gender, onChanged: settings.setGender),
+                    const SizedBox(height: AppSpacing.xl),
+                  ],
                   Text(category.subtitle(l), style: t.titleMedium),
                   const SizedBox(height: AppSpacing.xxs),
                   Text(l.stepsCount(steps.length), style: t.bodySmall),

@@ -151,15 +151,15 @@ void main() {
       });
     }
 
-    testWidgets('step viewer and gender sheet', (tester) async {
+    testWidgets('stage list (with Rag/Dumar) and step viewer', (tester) async {
       final s = await _settings();
       await _pump(tester, s);
+      await tester.scrollUntilVisible(find.text('Kafanidda meydka'), 150,
+          scrollable: find.byWidgetPredicate((w) => w is Scrollable && w.axisDirection == AxisDirection.down).first);
+      await tester.pumpAndSettle();
       await tester.tap(find.text('Kafanidda meydka'));
       await tester.pumpAndSettle();
-      await _expectA11y(tester); // gender sheet
-      await tester.tap(find.text('Nin'));
-      await tester.pumpAndSettle();
-      await _expectA11y(tester); // overview
+      await _expectA11y(tester); // overview with the Rag/Dumar toggle
       await tester.tap(find.text('Bilow'));
       await tester.pumpAndSettle();
       await _expectA11y(tester); // step viewer (top)

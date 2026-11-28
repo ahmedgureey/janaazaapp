@@ -28,10 +28,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get homeGreeting => 'Assalaamu calaykum';
 
   @override
-  String get homeIntro => 'Dooro qaybta aad u baahan tahay.';
-
-  @override
-  String get homeSections => 'Qaybaha';
+  String get homeSections => 'Dooro qaybta aad u baahan tahay';
 
   @override
   String get categoryGhuslTitle => 'Maydhidda meydka';
@@ -63,20 +60,13 @@ class AppLocalizationsSo extends AppLocalizations {
   }
 
   @override
-  String get genderSheetTitle => 'Meydku waa nin mise haweeney?';
-
-  @override
-  String get genderSheetHint =>
-      'Tallaabooyinka qaarkood way kala duwan yihiin.';
+  String get genderSheetTitle => 'Meydku nin miyaa mise dumar?';
 
   @override
   String get genderMale => 'Nin';
 
   @override
   String get genderFemale => 'Haweeney';
-
-  @override
-  String get genderChange => 'Beddel';
 
   @override
   String stepOf(int current, int total) {
@@ -385,4 +375,29 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get genderOnlyMen => 'Ma jiro (ragga oo keliya)';
+
+  @override
+  String get homeAyahMeaning => 'Naf kastaa waxay dhadhamin doontaa geerida.';
+
+  @override
+  String get homeAyahRef => 'Suuradda Aal-Cimraan · Aayadda 185';
+
+  @override
+  String get evidenceQuran => 'Daliilka aayadda';
+
+  @override
+  String get evidenceHadith => 'Daliilka xadiiska';
+
+  @override
+  String get evidenceAthar => 'Daliilka (qowl salaf)';
+
+  @override
+  String refHadith(String number) {
+    return 'Xadiis $number';
+  }
+
+  @override
+  String refVerse(String number) {
+    return 'Aayadda $number';
+  }
 }

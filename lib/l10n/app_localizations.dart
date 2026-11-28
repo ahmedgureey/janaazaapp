@@ -136,16 +136,10 @@ abstract class AppLocalizations {
   /// **'Assalaamu calaykum'**
   String get homeGreeting;
 
-  /// No description provided for @homeIntro.
-  ///
-  /// In so, this message translates to:
-  /// **'Dooro qaybta aad u baahan tahay.'**
-  String get homeIntro;
-
   /// No description provided for @homeSections.
   ///
   /// In so, this message translates to:
-  /// **'Qaybaha'**
+  /// **'Dooro qaybta aad u baahan tahay'**
   String get homeSections;
 
   /// No description provided for @categoryGhuslTitle.
@@ -205,14 +199,8 @@ abstract class AppLocalizations {
   /// No description provided for @genderSheetTitle.
   ///
   /// In so, this message translates to:
-  /// **'Meydku waa nin mise haweeney?'**
+  /// **'Meydku nin miyaa mise dumar?'**
   String get genderSheetTitle;
-
-  /// No description provided for @genderSheetHint.
-  ///
-  /// In so, this message translates to:
-  /// **'Tallaabooyinka qaarkood way kala duwan yihiin.'**
-  String get genderSheetHint;
 
   /// No description provided for @genderMale.
   ///
@@ -225,12 +213,6 @@ abstract class AppLocalizations {
   /// In so, this message translates to:
   /// **'Haweeney'**
   String get genderFemale;
-
-  /// No description provided for @genderChange.
-  ///
-  /// In so, this message translates to:
-  /// **'Beddel'**
-  String get genderChange;
 
   /// No description provided for @stepOf.
   ///
@@ -795,6 +777,48 @@ abstract class AppLocalizations {
   /// In so, this message translates to:
   /// **'Ma jiro (ragga oo keliya)'**
   String get genderOnlyMen;
+
+  /// Meaning of Qur'an 3:185 shown on Home
+  ///
+  /// In so, this message translates to:
+  /// **'Naf kastaa waxay dhadhamin doontaa geerida.'**
+  String get homeAyahMeaning;
+
+  /// Reference of the Home ayah
+  ///
+  /// In so, this message translates to:
+  /// **'Suuradda Aal-Cimraan · Aayadda 185'**
+  String get homeAyahRef;
+
+  /// Heading of a step's Arabic text when it is a Qur'an verse
+  ///
+  /// In so, this message translates to:
+  /// **'Daliilka aayadda'**
+  String get evidenceQuran;
+
+  /// Heading of a step's Arabic text when it is a hadith
+  ///
+  /// In so, this message translates to:
+  /// **'Daliilka xadiiska'**
+  String get evidenceHadith;
+
+  /// Heading when the Arabic text is a saying of an early scholar
+  ///
+  /// In so, this message translates to:
+  /// **'Daliilka (qowl salaf)'**
+  String get evidenceAthar;
+
+  /// Hadith number in a reference
+  ///
+  /// In so, this message translates to:
+  /// **'Xadiis {number}'**
+  String refHadith(String number);
+
+  /// Verse number in a reference
+  ///
+  /// In so, this message translates to:
+  /// **'Aayadda {number}'**
+  String refVerse(String number);
 }
 
 class _AppLocalizationsDelegate

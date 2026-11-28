@@ -85,5 +85,25 @@ extension SchoolLabels on School {
 
 /// Where to find it: book and number only, e.g. "Sahih al-Bukhari 1253" or
 /// "Qur'an 2:156".
-String sourceRefLabel(AppLocalizations l, Source? source, SourceRef ref, String lang) =>
-    '${source?.title.resolve(lang) ?? ref.sourceId} ${ref.reference}';
+String sourceRefLabel(AppLocalizations l, Source? source, SourceRef ref, String lang) {
+  final title = source?.title.resolve(lang) ?? ref.sourceId;
+  final book = ref.book?.resolve(lang);
+  if (book == null) return '$title ${ref.reference}';
+  final number = source?.type == SourceType.quran
+      ? l.refVerse(ref.reference.split(':').last)
+      : l.refHadith(ref.reference);
+  return '$title · $book · $number';
+}
+
+/// Heading for a step's Arabic text: what kind of evidence it is and where it
+/// comes from, e.g. "Daliilka xadiiska · Saxiix Muslim 916a".
+String evidenceLabel(AppLocalizations l, Source? source, SourceRef? ref, String lang) {
+  if (ref == null) return l.originalText;
+  if (source?.type == SourceType.quran) {
+    final where = ref.book?.resolve(lang);
+    final verse = l.refVerse(ref.reference.split(':').last);
+    return where == null ? '${l.evidenceQuran} · ${ref.reference}' : '${l.evidenceQuran} · $where · $verse';
+  }
+  final kind = ref.authenticity == Authenticity.athar ? l.evidenceAthar : l.evidenceHadith;
+  return '$kind · ${source?.title.resolve(lang) ?? ref.sourceId} ${ref.reference}';
+}

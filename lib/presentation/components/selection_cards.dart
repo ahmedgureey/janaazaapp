@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 
+import '../../core/l10n/l10n.dart';
 import '../../core/theme/app_spacing.dart';
+import '../../domain/models.dart';
 import 'app_card.dart';
 
 /// One stage of the funeral journey on Home, drawn as a node on a vertical
@@ -195,56 +197,39 @@ class LinkRow extends StatelessWidget {
   }
 }
 
-/// One of the two equal-size options in the male/female selection.
-class GenderOptionCard extends StatelessWidget {
-  const GenderOptionCard({
-    super.key,
-    required this.icon,
-    required this.label,
-    required this.selected,
-    required this.onTap,
-  });
+/// Two equal halves, "Rag" | "Dumar"; the chosen one is filled green with
+/// white bold text.
+class GenderToggle extends StatelessWidget {
+  const GenderToggle({super.key, required this.selected, required this.onChanged});
 
-  final IconData icon;
-  final String label;
-  final bool selected;
-  final VoidCallback onTap;
+  final Gender selected;
+  final ValueChanged<Gender> onChanged;
 
   @override
   Widget build(BuildContext context) {
+    final l = context.l10n;
     final scheme = Theme.of(context).colorScheme;
-    return Semantics(
-      button: true,
-      selected: selected,
-      child: AppCard(
-        onTap: onTap,
-        selected: selected,
-        padding: const EdgeInsets.symmetric(
-          vertical: AppSpacing.lg,
-          horizontal: AppSpacing.md,
+    final t = Theme.of(context).textTheme;
+    return SizedBox(
+      width: double.infinity,
+      child: SegmentedButton<Gender>(
+        showSelectedIcon: false,
+        style: ButtonStyle(
+          minimumSize: const WidgetStatePropertyAll(Size(0, 52)),
+          backgroundColor: WidgetStateProperty.resolveWith(
+            (s) => s.contains(WidgetState.selected) ? scheme.primary : scheme.surface,
+          ),
+          foregroundColor: WidgetStateProperty.resolveWith(
+            (s) => s.contains(WidgetState.selected) ? scheme.onPrimary : scheme.primary,
+          ),
+          textStyle: WidgetStatePropertyAll(t.titleMedium?.copyWith(fontWeight: FontWeight.w700)),
         ),
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          children: [
-            Container(
-              width: 60,
-              height: 60,
-              decoration: BoxDecoration(
-                shape: BoxShape.circle,
-                color: selected ? scheme.surface : scheme.surfaceContainerLow,
-              ),
-              child: Icon(icon, size: 34, color: scheme.primary),
-            ),
-            const SizedBox(height: AppSpacing.md),
-            Text(
-              label,
-              textAlign: TextAlign.center,
-              style: Theme.of(context).textTheme.titleMedium,
-              maxLines: 2,
-              overflow: TextOverflow.ellipsis,
-            ),
-          ],
-        ),
+        segments: [
+          ButtonSegment(value: Gender.male, label: Text(l.duasGenderMen)),
+          ButtonSegment(value: Gender.female, label: Text(l.duasGenderWomen)),
+        ],
+        selected: {selected},
+        onSelectionChanged: (s) => onChanged(s.first),
       ),
     );
   }

@@ -265,7 +265,7 @@ void main() {
       final handle = tester.ensureSemantics();
       final s = await _settings('so');
       await _pump(tester, s, const Size(390, 844));
-      expect(tester.getSemantics(find.text('Qaybaha')), isSemantics(isHeader: true));
+      expect(tester.getSemantics(find.text('Dooro qaybta aad u baahan tahay')), isSemantics(isHeader: true));
       await tester.tap(find.text('Ducooyinka').last);
       await tester.pumpAndSettle();
       expect(tester.getSemantics(find.text('Ducooyinka').first), isSemantics(isHeader: true));

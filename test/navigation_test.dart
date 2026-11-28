@@ -83,7 +83,7 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
-  testWidgets('next stage asks for man/woman first when not chosen yet', (tester) async {
+  testWidgets('next stage opens directly, no man/woman popup (default man)', (tester) async {
     final s = await _settings();
     await _pump(tester, s);
     await _tap(tester, find.text(_home)); // preparation: no gender variants
@@ -92,11 +92,10 @@ void main() {
     await _next(tester, s.content.stepsFor(GuidanceCategory.preparation, Gender.male).length - 1);
     await _scrollTo(tester, find.text('Qaybta xigta'));
     await _tap(tester, find.text('Maydhidda meydka'));
-    expect(find.text('Nin'), findsOneWidget); // gender sheet
-    await tester.tap(find.text('Nin'));
-    await tester.pumpAndSettle();
-    expect(s.gender, Gender.male);
+    expect(find.byType(BottomSheet), findsNothing);
     expect(find.byType(StepViewerScreen), findsOneWidget);
+    expect(find.text('Yaa maydha ninka?'), findsNothing); // step 1 shown first
+    expect(find.text('Xukunka maydhidda meydka'), findsOneWidget);
   });
 
   testWidgets('burial is the last stage: no next-stage link', (tester) async {
@@ -157,8 +156,9 @@ void main() {
     await _tap(tester, find.text('Salaadda janaasada'));
     await tester.tap(find.text('Bilow'));
     await tester.pumpAndSettle();
-    await _scrollTo(tester, find.text('Saxiix al-Bukhaari 1325'));
-    await tester.tap(find.text('Saxiix al-Bukhaari 1325'), warnIfMissed: false);
+    const ref = "Saxiix al-Bukhaari · Kitaabka Janaa'izta · Xadiis 1325";
+    await _scrollTo(tester, find.text(ref));
+    await tester.tap(find.text(ref), warnIfMissed: false);
     await tester.pumpAndSettle();
     expect(find.byType(ReferencesScreen), findsNothing); // tapping opens nothing
     expect(find.byType(StepViewerScreen), findsOneWidget);
@@ -265,5 +265,27 @@ void main() {
     await tester.pumpAndSettle();
     await _tap(tester, find.text(_home));
     expect(find.text('Farqiga ragga iyo dumarka'), findsNothing); // no differences here
+  });
+
+  testWidgets('Arabic text is labelled as Qur\'an or hadith evidence', (tester) async {
+    final s = await _settings();
+    await _pump(tester, s);
+    await _tap(tester, find.text(_home));
+    await tester.tap(find.text('Bilow'));
+    await tester.pumpAndSettle();
+    await _scrollTo(tester, find.textContaining('Daliilka xadiiska · Saxiix Muslim 916a'));
+    expect(find.text('Qoraalka asalka ah'), findsNothing);
+    final steps = s.content.stepsFor(GuidanceCategory.preparation, Gender.male);
+    await _next(tester, steps.indexWhere((x) => x.id == 'preparation.istirja'));
+    await _scrollTo(tester, find.text('Daliilka aayadda · Suuradda Al-Baqara · Aayadda 156'));
+  });
+
+  testWidgets('Home shows Qur\'an 3:185 and the new section title', (tester) async {
+    final s = await _settings();
+    await _pump(tester, s);
+    expect(find.text('كُلُّ نَفْسٍ ذَائِقَةُ الْمَوْتِ'), findsOneWidget);
+    expect(find.text('Suuradda Aal-Cimraan · Aayadda 185'), findsOneWidget);
+    expect(find.text('Dooro qaybta aad u baahan tahay'), findsOneWidget);
+    expect(find.text('Qaybaha'), findsNothing);
   });
 }
