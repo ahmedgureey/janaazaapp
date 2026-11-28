@@ -289,7 +289,7 @@
     },
     {
       "illustration_id": "ghusl_ruling",
-      "content_version": 5,
+      "content_version": 6,
       "last_updated": "2026-11-28",
       "id": "ghusl.ruling",
       "category": "ghusl",
@@ -301,7 +301,7 @@
         "en": "The ruling on washing the deceased"
       },
       "description": {
-        "so": "Maydhidda meydka muslimka ah waa waajib bulsheed (fard kifaayo) sida ay qabaan inta badan culimada. Haddii qaar sameeyaan, kuwa kale dembi kama saarna. Shahiidka dagaalka ku dhinta lama maydho.",
+        "so": "Maydhidda meydka muslimka ah waa waajib bulsheed (farad kifaaya) sida ay qabaan inta badan culimada. Haddii qaar sameeyaan, kuwa kale dembi kama saarna. Shahiidka dagaalka ku dhinta lama maydho.",
         "ar": "غسل الميت المسلم فرض كفاية عند جمهور العلماء، إذا قام به بعضهم سقط الإثم عن الباقين. والشهيد في المعركة لا يُغسَّل.",
         "en": "Washing a deceased Muslim is a communal obligation (fard kifayah) according to the majority of scholars: if some fulfil it, the rest are free of sin. A martyr killed in battle is not washed."
       },
@@ -342,7 +342,7 @@
           {
             "school": "majority",
             "opinion": {
-              "so": "Fard kifaayo (waajib bulsheed).",
+              "so": "Farad kifaaya (waajib bulsheed).",
               "ar": "فرض كفاية.",
               "en": "A communal obligation (fard kifayah)."
             }
@@ -350,7 +350,7 @@
           {
             "school": "maliki",
             "opinion": {
-              "so": "Waxaa jira aragti caan ah oo leh waa sunno kifaayo; aragtida kale waa fard kifaayo.",
+              "so": "Waxaa jira aragti caan ah oo leh waa sunno kifaayo; aragtida kale waa farad kifaaya.",
               "ar": "في المذهب قول مشهور بأنه سنة على الكفاية، وقول بأنه فرض كفاية.",
               "en": "A well-known view holds it is a communal sunnah; another view holds it is a communal obligation."
             }
@@ -880,7 +880,7 @@
     },
     {
       "illustration_id": "kafan_minimum",
-      "content_version": 5,
+      "content_version": 6,
       "last_updated": "2026-11-28",
       "id": "kafan.minimum",
       "category": "kafan",
@@ -892,7 +892,7 @@
         "en": "The ruling and the minimum shroud"
       },
       "description": {
-        "so": "Kafanidda meydku waa fard kifaayo. Ugu yaraan waa maro hal ah oo jidhka oo dhan qarisa. Kafanka si wanaagsan ha loo sameeyo. Haddii marada ay gaaban tahay, madaxa ayaa la daboolaa, cagahana waxaa la saaraa caws (idhkhir).",
+        "so": "Kafanidda meydku waa farad kifaaya. Ugu yaraan waa maro hal ah oo jidhka oo dhan qarisa. Kafanka si wanaagsan ha loo sameeyo. Haddii marada ay gaaban tahay, madaxa ayaa la daboolaa, cagahana waxaa la saaraa caws (idhkhir).",
         "ar": "تكفين الميت فرض كفاية، وأقله ثوب واحد يستر جميع البدن، ويُحسَّن الكفن. فإن ضاق الثوب غُطّي الرأس وجُعل على الرجلين إذخر.",
         "en": "Shrouding is a communal obligation. The minimum is one garment covering the whole body, and the shroud should be made good. If the cloth is too short, cover the head and place grass (idhkhir) over the feet."
       },
@@ -1032,7 +1032,7 @@
     },
     {
       "illustration_id": "kafan_male",
-      "content_version": 4,
+      "content_version": 5,
       "last_updated": "2026-11-28",
       "id": "kafan.male",
       "category": "kafan",
@@ -1044,7 +1044,7 @@
         "en": "A man's shroud: three sheets"
       },
       "description": {
-        "so": "Nebiga (scw) waxaa lagu kafanay saddex maro oo cad, oo aan qamiis iyo cimaamad lahayn. Ninka waxaa lagu duudduubaa saddex maro.",
+        "so": "Nebiga (scw) waxaa lagu kafanay saddex maro oo cad, oo aan qamiis iyo cimaamad lahayn. Ninka waxaa lagu duuduubaa saddex maro.",
         "ar": "كُفّن النبي ﷺ في ثلاثة أثواب بيض ليس فيها قميص ولا عمامة، فيُلفّ الرجل في ثلاث لفائف.",
         "en": "The Prophet ﷺ was shrouded in three white garments with no shirt or turban; a man is wrapped in three sheets."
       },
@@ -1144,7 +1144,7 @@
     },
     {
       "illustration_id": "kafan_female",
-      "content_version": 4,
+      "content_version": 5,
       "last_updated": "2026-11-28",
       "id": "kafan.female",
       "category": "kafan",
@@ -1156,7 +1156,7 @@
         "en": "A woman's shroud: five pieces"
       },
       "description": {
-        "so": "Inta badan culimadu waxay jecel yihiin in haweeneyda lagu kafano shan maro: maro hoose (izaar), khimaar, qamiis iyo laba maro oo lagu duudduubo. Xadiiska arrintan ku saabsan waa daciif.",
+        "so": "Inta badan culimadu waxay jecel yihiin in haweeneyda lagu kafano shan maro: maro hoose (izaar), khimaar, qamiis iyo laba maro oo lagu duuduubo. Xadiiska arrintan ku saabsan waa daciif.",
         "ar": "استحب جمهور العلماء تكفين المرأة في خمسة أثواب: إزار وخمار وقميص ولفافتين. والحديث الوارد في ذلك ضعيف.",
         "en": "Most scholars recommend shrouding a woman in five pieces: a lower wrap (izar), a head covering (khimar), a shirt (qamis) and two wrapping sheets. The hadith on this is graded weak."
       },
@@ -1296,7 +1296,7 @@
     },
     {
       "illustration_id": "janazah_ruling",
-      "content_version": 4,
+      "content_version": 5,
       "last_updated": "2026-11-28",
       "id": "janazah.ruling",
       "category": "janazah",
@@ -1308,7 +1308,7 @@
         "en": "Ruling and virtue of the prayer"
       },
       "description": {
-        "so": "Salaadda janaasadu waa fard kifaayo. Qofka ka qayb gala ilaa lagu tukado wuxuu helaa hal qiiraad, qofka sii joogana ilaa la aaso wuxuu helaa laba qiiraad.",
+        "so": "Salaadda janaasadu waa farad kifaaya. Qofka ka qayb gala ilaa lagu tukado wuxuu helaa hal qiiraad, qofka sii joogana ilaa la aaso wuxuu helaa laba qiiraad.",
         "ar": "صلاة الجنازة فرض كفاية. ومن شهدها حتى يُصلّى عليها فله قيراط، ومن شهدها حتى تُدفن فله قيراطان.",
         "en": "The funeral prayer is a communal obligation. Whoever attends until the prayer receives one qirat of reward, and whoever stays until the burial receives two."
       },
@@ -1797,19 +1797,19 @@
     },
     {
       "illustration_id": "janazah_takbir2",
-      "content_version": 5,
+      "content_version": 6,
       "last_updated": "2026-11-28",
       "id": "janazah.takbir2",
       "category": "janazah",
       "step_number": 4,
       "gender": "both",
       "title": {
-        "so": "Takbiirta 2aad: salli Nebiga (scw)",
+        "so": "Takbiirta 2aad: salliga Nebiga (scw)",
         "ar": "التكبيرة الثانية: الصلاة على النبي ﷺ",
         "en": "2nd takbir: blessings on the Prophet ﷺ"
       },
       "description": {
-        "so": "Takbiirta labaad ka dib waxaa la yiraahdaa salaadda Nebiga (salawaadka Ibraahiimiyada).",
+        "so": "Takbiirta labaad ka dib waxaa la yiraahdaa salliga Nebiga (salliga Ibraahiimiyada).",
         "ar": "يُصلّى على النبي ﷺ بعد التكبيرة الثانية (الصلاة الإبراهيمية).",
         "en": "After the second takbir, send blessings on the Prophet ﷺ (the Ibrahimiyyah wording)."
       },
@@ -1902,7 +1902,7 @@
     },
     {
       "illustration_id": "janazah_takbir4",
-      "content_version": 5,
+      "content_version": 6,
       "last_updated": "2026-11-28",
       "id": "janazah.takbir4",
       "category": "janazah",
@@ -1914,7 +1914,7 @@
         "en": "4th takbir and the taslim"
       },
       "description": {
-        "so": "Takbiirta afraad ka dib waa la salaamaa. Hal salaan oo midig ah waa ansax sida ay culimadu isku raaceen.",
+        "so": "Takbiirta afaraad ka dib waa la salaamaa. Hal salaan oo midig ah waa ansax sida ay culimadu isku raaceen.",
         "ar": "بعد التكبيرة الرابعة يُسلَّم، والتسليمة الواحدة تجزئ بالإجماع.",
         "en": "After the fourth takbir, give the taslim. One taslim to the right is valid by consensus."
       },

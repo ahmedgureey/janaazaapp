@@ -19,7 +19,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get navGuide => 'Hagaha';
 
   @override
-  String get navDuas => 'Ducooyinka';
+  String get navDuas => 'Ducooyin';
 
   @override
   String get navSettings => 'Dejinta';
@@ -210,7 +210,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get statusRejected => 'La diiday';
 
   @override
-  String get classFardKifayah => 'Fard kifaayo';
+  String get classFardKifayah => 'Farad kifaaya';
 
   @override
   String get classWajib => 'Waajib';

@@ -144,7 +144,7 @@ void main() {
       await tester.pumpAndSettle();
       expect(find.text('Xukunka maydhidda meydka'), findsOneWidget);
       expect(find.text('Sugaya hubin'), findsNothing); // review status not shown
-      expect(find.text('Fard kifaayo'), findsOneWidget);
+      expect(find.text('Farad kifaaya'), findsOneWidget);
       expect(tester.getSize(find.byType(FilledButton)).height, lessThan(80));
     });
 
@@ -174,7 +174,7 @@ void main() {
     testWidgets('duas show Arabic RTL and meaning, no review banner', (tester) async {
       final s = await _settings();
       await _pump(tester, s, _sizes[1]);
-      await tester.tap(find.text('Ducooyinka'));
+      await tester.tap(find.text('Ducooyin'));
       await tester.pumpAndSettle();
       expect(find.textContaining('Nooca dib-u-eegista'), findsNothing);
       expect(find.text('Ducada musiibada'), findsOneWidget);

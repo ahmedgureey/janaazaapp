@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../core/constants.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../domain/models.dart';
@@ -39,7 +40,7 @@ class PreferencesRepository {
 
   Future<void> setThemeMode(ThemeMode m) => _prefs.setString(_kTheme, m.name);
 
-  double get textScale => _read(() => _prefs.getDouble(_kTextScale)) ?? 1.0;
+  double get textScale => _read(() => _prefs.getDouble(_kTextScale)) ?? AppConstants.defaultTextScale;
   Future<void> setTextScale(double v) => _prefs.setDouble(_kTextScale, v);
 
   Gender? get lastGender {

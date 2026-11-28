@@ -128,7 +128,7 @@ void main() {
     final s = await _settings();
     await _pump(tester, s);
     int selected() => tester.widget<NavigationBar>(find.byType(NavigationBar)).selectedIndex;
-    await tester.tap(find.text('Ducooyinka').last);
+    await tester.tap(find.text('Ducooyin'));
     await tester.pumpAndSettle();
     expect(selected(), 1);
     final handled = await tester.binding.handlePopRoute();
@@ -169,7 +169,7 @@ void main() {
   testWidgets('Duas: Rag / Dumar switches the wording where it differs', (tester) async {
     final s = await _settings(prefs: {'lastGender': 'male'});
     await _pump(tester, s);
-    await tester.tap(find.text('Ducooyinka').last);
+    await tester.tap(find.text('Ducooyin'));
     await tester.pumpAndSettle();
     final awf = s.content.duas().firstWhere((d) => d.id == 'dua.janazah_awf');
     final istirja = s.content.duas().firstWhere((d) => d.id == 'dua.istirja');
@@ -289,5 +289,12 @@ void main() {
     expect(find.text('Aal-Cimraan: 185'), findsOneWidget);
     expect(find.text('Dooro qaybta aad u baahan tahay'), findsOneWidget);
     expect(find.text('Qaybaha'), findsNothing);
+  });
+
+  test('first launch uses 120% text size; the user can still change it', () async {
+    final s = await _settings();
+    expect(s.textScale, 1.2);
+    s.setTextScale(1.0);
+    expect(s.textScale, 1.0);
   });
 }

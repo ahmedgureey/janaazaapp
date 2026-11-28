@@ -121,7 +121,7 @@ abstract class AppLocalizations {
   /// No description provided for @navDuas.
   ///
   /// In so, this message translates to:
-  /// **'Ducooyinka'**
+  /// **'Ducooyin'**
   String get navDuas;
 
   /// No description provided for @navSettings.
@@ -481,7 +481,7 @@ abstract class AppLocalizations {
   /// No description provided for @classFardKifayah.
   ///
   /// In so, this message translates to:
-  /// **'Fard kifaayo'**
+  /// **'Farad kifaaya'**
   String get classFardKifayah;
 
   /// No description provided for @classWajib.

@@ -166,7 +166,7 @@ add({
 add({
   id: 'kafan_minimum', folder: 'kafan/common', steps: ['kafan.minimum'], status: 'pending_verification',
   caption: L('Ugu yaraan: hal maro oo jidhka oo dhan qarisa.', 'أقل الكفن: ثوب واحد يستر جميع البدن.', 'The minimum: one cloth covering the whole body.'),
-  alt: L('Maro hal ah oo la fidiyay iyo meyd daboolan oo dushiisa saaran, kadib fallaar iyo meydka oo gebi ahaanba lagu duudduubay.',
+  alt: L('Maro hal ah oo la fidiyay iyo meyd daboolan oo dushiisa saaran, kadib fallaar iyo meydka oo gebi ahaanba lagu duuduubay.',
     'ثوب واحد مبسوط عليه ميت مغطى، ثم سهم، ثم الميت ملفوف بالكامل.',
     'One spread cloth with a covered form on it, an arrow, then the form fully wrapped.'),
   draw: () =>
@@ -187,8 +187,8 @@ add({
 });
 add({
   id: 'kafan_male', folder: 'kafan/male', steps: ['kafan.male'], status: 'pending_verification',
-  caption: L('Ninka waxaa lagu duudduubaa saddex maro oo cad.', 'يُلفّ الرجل في ثلاث لفائف بيض.', 'A man is wrapped in three white sheets.'),
-  alt: L('Saddex maro oo is dul fidsan iyo meyd daboolan oo dushooda saaran, saddex dhibcood, kadib meydka oo la duudduubay.',
+  caption: L('Ninka waxaa lagu duuduubaa saddex maro oo cad.', 'يُلفّ الرجل في ثلاث لفائف بيض.', 'A man is wrapped in three white sheets.'),
+  alt: L('Saddex maro oo is dul fidsan iyo meyd daboolan oo dushooda saaran, saddex dhibcood, kadib meydka oo la duuduubay.',
     'ثلاث لفائف مبسوطة بعضها فوق بعض عليها ميت مغطى، وثلاث نقاط، ثم الميت ملفوفًا.',
     'Three sheets spread one over another with a covered form on top, three dots, then the wrapped form.'),
   draw: () =>
@@ -201,7 +201,7 @@ add({
 });
 add({
   id: 'kafan_female', folder: 'kafan/female', steps: ['kafan.female'], status: 'draft',
-  caption: L('Shan maro: maro hoose, qamiis, khimaar iyo laba maro oo lagu duudduubo (xadiisku waa daciif).',
+  caption: L('Shan maro: maro hoose, qamiis, khimaar iyo laba maro oo lagu duuduubo (xadiisku waa daciif).',
     'خمسة أثواب: إزار وقميص وخمار ولفافتان (الحديث ضعيف).',
     'Five pieces: lower wrap, shirt, head covering and two wrapping sheets (the hadith is weak).'),
   alt: L('Shan maro oo kala dhigan: maro hoose, qamiis, khimaar iyo laba maro waaweyn, iyo shan dhibcood.',
@@ -278,7 +278,7 @@ const takbir = (n) => () =>
   }).join('');
 const takbirText = [
   [L('Takbiirta 1aad: Faatixada.', 'التكبيرة الأولى: الفاتحة.', '1st takbir: al-Fatihah.'), 'takbir1'],
-  [L('Takbiirta 2aad: salawaadka Nebiga (scw).', 'التكبيرة الثانية: الصلاة على النبي ﷺ.', '2nd takbir: blessings on the Prophet ﷺ.'), 'takbir2'],
+  [L('Takbiirta 2aad: salliga Nebiga (scw).', 'التكبيرة الثانية: الصلاة على النبي ﷺ.', '2nd takbir: blessings on the Prophet ﷺ.'), 'takbir2'],
   [L('Takbiirta 3aad: ducada meydka.', 'التكبيرة الثالثة: الدعاء للميت.', '3rd takbir: supplication for the deceased.'), 'takbir3'],
   [L('Takbiirta 4aad ka dibna salaanta.', 'التكبيرة الرابعة ثم التسليم.', '4th takbir, then the taslim.'), 'takbir4'],
 ];

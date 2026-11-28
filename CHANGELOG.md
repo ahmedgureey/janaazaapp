@@ -4,6 +4,12 @@ All notable changes. Versions follow `pubspec.yaml` (app) and `assets/content/ma
 
 ## [1.0.0+1] — unreleased (release candidate, NOT approved for publishing)
 
+### Wording and default text size (2026-11-28)
+- **Text size** starts at 120% on first launch (Settings slider still adjustable; existing users keep their choice).
+- **Tab:** "Ducooyin" (was "Ducooyinka").
+- **Somali wording (owner request):** "Farad kifaaya" (was "Fard kifaayo"), "duuduub-" (was "duudduub-"), "salliga Nebiga" (was "salli / salaadda / salawaadka Nebiga"), "salliga Ibraahiimiyada", "afaraad" (was "afraad"); in steps, the classification label and illustration captions. Arabic and English unchanged. Content version `2026.11.28-4`.
+- Tests: 144 passing.
+
 ### Contact card redesign; tighter Home (2026-11-28)
 - **Settings → "Xiriirka":** the message text and buttons replaced by the owner's design: a WhatsApp row (0612341376 → wa.me/252612341376) and an Email row (ahmedgureey2018@gmail.com → mailto), each with a tinted icon tile, small label and bold value; tapping a row opens the app.
 - **Home:** smaller ayah (Arabic 20 pt, meaning in small text), stage detail and step count on one line, smaller timeline nodes; no overscroll bounce. Fits one phone screen at normal text size.

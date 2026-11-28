@@ -144,7 +144,7 @@ clean minimal educational flat vector illustration, soft neutral mint background
 ```
 
 **Captions**
-- SO: Ninka waxaa lagu duudduubaa saddex maro oo cad.
+- SO: Ninka waxaa lagu duuduubaa saddex maro oo cad.
 - AR: يُلفّ الرجل في ثلاث لفائف بيض.
 - EN: A man is wrapped in three white sheets.
 
@@ -164,7 +164,7 @@ clean minimal educational flat vector illustration, soft neutral mint background
 ```
 
 **Captions**
-- SO: Shan maro: maro hoose, qamiis, khimaar iyo laba maro oo lagu duudduubo (xadiisku waa daciif).
+- SO: Shan maro: maro hoose, qamiis, khimaar iyo laba maro oo lagu duuduubo (xadiisku waa daciif).
 - AR: خمسة أثواب: إزار وقميص وخمار ولفافتان (الحديث ضعيف).
 - EN: Five pieces: lower wrap, shirt, head covering and two wrapping sheets (the hadith is weak).
 
@@ -261,7 +261,7 @@ clean minimal educational flat vector illustration, soft neutral mint background
 ```
 
 **Captions**
-- SO: Takbiirta 2aad: salawaadka Nebiga (scw).
+- SO: Takbiirta 2aad: salliga Nebiga (scw).
 - AR: التكبيرة الثانية: الصلاة على النبي ﷺ.
 - EN: 2nd takbir: blessings on the Prophet ﷺ.
 

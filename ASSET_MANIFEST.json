@@ -180,7 +180,7 @@
         "en": "The minimum: one cloth covering the whole body."
       },
       "alt": {
-        "so": "Maro hal ah oo la fidiyay iyo meyd daboolan oo dushiisa saaran, kadib fallaar iyo meydka oo gebi ahaanba lagu duudduubay.",
+        "so": "Maro hal ah oo la fidiyay iyo meyd daboolan oo dushiisa saaran, kadib fallaar iyo meydka oo gebi ahaanba lagu duuduubay.",
         "ar": "ثوب واحد مبسوط عليه ميت مغطى، ثم سهم، ثم الميت ملفوف بالكامل.",
         "en": "One spread cloth with a covered form on it, an arrow, then the form fully wrapped."
       },
@@ -247,12 +247,12 @@
         "kafan.male"
       ],
       "caption": {
-        "so": "Ninka waxaa lagu duudduubaa saddex maro oo cad.",
+        "so": "Ninka waxaa lagu duuduubaa saddex maro oo cad.",
         "ar": "يُلفّ الرجل في ثلاث لفائف بيض.",
         "en": "A man is wrapped in three white sheets."
       },
       "alt": {
-        "so": "Saddex maro oo is dul fidsan iyo meyd daboolan oo dushooda saaran, saddex dhibcood, kadib meydka oo la duudduubay.",
+        "so": "Saddex maro oo is dul fidsan iyo meyd daboolan oo dushooda saaran, saddex dhibcood, kadib meydka oo la duuduubay.",
         "ar": "ثلاث لفائف مبسوطة بعضها فوق بعض عليها ميت مغطى، وثلاث نقاط، ثم الميت ملفوفًا.",
         "en": "Three sheets spread one over another with a covered form on top, three dots, then the wrapped form."
       },
@@ -283,7 +283,7 @@
         "kafan.female"
       ],
       "caption": {
-        "so": "Shan maro: maro hoose, qamiis, khimaar iyo laba maro oo lagu duudduubo (xadiisku waa daciif).",
+        "so": "Shan maro: maro hoose, qamiis, khimaar iyo laba maro oo lagu duuduubo (xadiisku waa daciif).",
         "ar": "خمسة أثواب: إزار وقميص وخمار ولفافتان (الحديث ضعيف).",
         "en": "Five pieces: lower wrap, shirt, head covering and two wrapping sheets (the hadith is weak)."
       },
@@ -463,7 +463,7 @@
         "janazah.takbir2"
       ],
       "caption": {
-        "so": "Takbiirta 2aad: salawaadka Nebiga (scw).",
+        "so": "Takbiirta 2aad: salliga Nebiga (scw).",
         "ar": "التكبيرة الثانية: الصلاة على النبي ﷺ.",
         "en": "2nd takbir: blessings on the Prophet ﷺ."
       },
