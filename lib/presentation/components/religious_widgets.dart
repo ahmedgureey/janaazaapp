@@ -31,12 +31,15 @@ class ContentTags extends StatelessWidget {
 
 /// List of references: book and number only, as plain text (not tappable).
 class SourceList extends StatelessWidget {
-  const SourceList({super.key, required this.refs, this.flat = false});
+  const SourceList({super.key, required this.refs, this.flat = false, this.compact = false});
 
   final List<SourceRef> refs;
 
   /// Inside a card: no extra filled container (avoids nested boxes).
   final bool flat;
+
+  /// Small text and tight rows (Duas page), so references stay secondary.
+  final bool compact;
 
   @override
   Widget build(BuildContext context) {
@@ -49,20 +52,27 @@ class SourceList extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        SectionHeader(l.references),
+        if (compact)
+          Padding(
+            padding: const EdgeInsets.only(bottom: AppSpacing.xxs),
+            child: Semantics(header: true, child: Text(l.references, style: Theme.of(context).textTheme.labelSmall)),
+          )
+        else
+          SectionHeader(l.references),
         Container(
           decoration: flat ? null : BoxDecoration(color: scheme.surfaceContainerLow, borderRadius: AppRadii.mdAll),
           clipBehavior: flat ? Clip.none : Clip.antiAlias,
           child: Column(
             children: [
               for (var i = 0; i < refs.length; i++) ...[
-                if (i > 0)
+                if (i > 0 && !compact)
                   Divider(
                     indent: (flat ? 0 : AppSpacing.lg) + AppIconSize.sm + AppSpacing.md,
                     color: flat ? null : scheme.surface,
                   ),
                 _ReferenceRow(
                   flat: flat,
+                  compact: compact,
                   label: sourceRefLabel(l, settings.content.sourceById(refs[i].sourceId), refs[i], lang),
                 ),
               ],
@@ -75,23 +85,32 @@ class SourceList extends StatelessWidget {
 }
 
 class _ReferenceRow extends StatelessWidget {
-  const _ReferenceRow({required this.label, this.flat = false});
+  const _ReferenceRow({required this.label, this.flat = false, this.compact = false});
 
   final String label;
   final bool flat;
+  final bool compact;
 
   @override
   Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
     final t = Theme.of(context).textTheme;
     return Padding(
-      padding: EdgeInsets.symmetric(horizontal: flat ? 0 : AppSpacing.lg, vertical: AppSpacing.md),
+      padding: EdgeInsets.symmetric(
+        horizontal: flat ? 0 : AppSpacing.lg,
+        vertical: compact ? AppSpacing.xxs : AppSpacing.md,
+      ),
       child: Row(
         children: [
-          Icon(Icons.menu_book_outlined, size: AppIconSize.sm, color: scheme.onSurfaceVariant),
-          const SizedBox(width: AppSpacing.md),
+          Icon(Icons.menu_book_outlined, size: compact ? 14 : AppIconSize.sm, color: scheme.onSurfaceVariant),
+          SizedBox(width: compact ? AppSpacing.sm : AppSpacing.md),
           Expanded(
-            child: Text(label, style: t.bodyMedium?.copyWith(color: scheme.onSurface, height: 1.35)),
+            child: Text(
+              label,
+              style: compact
+                  ? t.bodySmall?.copyWith(color: scheme.onSurfaceVariant, height: 1.3)
+                  : t.bodyMedium?.copyWith(color: scheme.onSurface, height: 1.35),
+            ),
           ),
         ],
       ),

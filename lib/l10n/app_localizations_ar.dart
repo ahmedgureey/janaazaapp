@@ -345,9 +345,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get nextStage => 'المرحلة التالية';
 
   @override
-  String get referencesSubtitle => 'الكتب والأحاديث المستشهد بها';
-
-  @override
   String get duasGenderMen => 'رجل';
 
   @override
@@ -405,4 +402,16 @@ class AppLocalizationsAr extends AppLocalizations {
   String refVerse(String number) {
     return 'الآية $number';
   }
+
+  @override
+  String get contactTitle => 'التواصل';
+
+  @override
+  String get contactWhatsApp => 'واتساب';
+
+  @override
+  String get contactOpenFailed => 'تعذّر الفتح. يُرجى الاتصال بالرقم يدويًا.';
+
+  @override
+  String get contactEmail => 'البريد الإلكتروني';
 }

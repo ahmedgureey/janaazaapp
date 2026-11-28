@@ -104,7 +104,6 @@
   "syncNotConfigured": "Online updates are not set up. All content is built into the app and works offline.",
   "relatedDuas": "Related duas",
   "nextStage": "Next stage",
-  "referencesSubtitle": "Books and hadiths cited",
   "duasGenderMen": "Man",
   "duasGenderWomen": "Woman",
   "ifWoman": "If the deceased is a woman",
@@ -119,5 +118,9 @@
   "evidenceHadith": "Evidence from the hadith",
   "evidenceAthar": "Evidence (a saying of the early scholars)",
   "refHadith": "Hadith {number}",
-  "refVerse": "Verse {number}"
+  "refVerse": "Verse {number}",
+  "contactTitle": "Contact",
+  "contactWhatsApp": "WhatsApp",
+  "contactOpenFailed": "Could not open it. Please dial the number yourself.",
+  "contactEmail": "Email"
 }

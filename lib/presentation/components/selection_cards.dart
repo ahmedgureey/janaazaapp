@@ -30,7 +30,7 @@ class CategoryTile extends StatelessWidget {
   final bool isFirst;
   final bool isLast;
 
-  static const double _node = 40;
+  static const double _node = 36;
 
   @override
   Widget build(BuildContext context) {
@@ -68,21 +68,30 @@ class CategoryTile extends StatelessWidget {
                       ],
                     ),
                   ),
-                  const SizedBox(width: AppSpacing.lg),
+                  const SizedBox(width: AppSpacing.md),
                   Expanded(
                     child: Padding(
-                      padding: const EdgeInsets.symmetric(vertical: AppSpacing.lg),
+                      padding: const EdgeInsets.symmetric(vertical: AppSpacing.sm + 2),
                       child: Column(
                         mainAxisAlignment: MainAxisAlignment.center,
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
                           Text(title, style: t.titleMedium),
-                          const SizedBox(height: AppSpacing.xxs),
-                          Text(subtitle, style: t.bodySmall),
-                          if (trailingLabel != null) ...[
-                            const SizedBox(height: AppSpacing.xs),
-                            Text(trailingLabel!, style: t.labelSmall?.copyWith(color: scheme.primary)),
-                          ],
+                          const SizedBox(height: 2),
+                          // Detail and step count on one line keeps every row short.
+                          Text.rich(
+                            TextSpan(
+                              text: subtitle,
+                              style: t.bodySmall,
+                              children: [
+                                if (trailingLabel != null)
+                                  TextSpan(
+                                    text: ' · ${trailingLabel!}',
+                                    style: t.labelSmall?.copyWith(color: scheme.primary),
+                                  ),
+                              ],
+                            ),
+                          ),
                         ],
                       ),
                     ),

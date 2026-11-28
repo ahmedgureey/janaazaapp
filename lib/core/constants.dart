@@ -5,4 +5,10 @@ abstract final class AppConstants {
 
   static const double minTextScale = 0.9;
   static const double maxTextScale = 1.4;
+
+  /// Contact for corrections (Settings → contact card).
+  static const String contactPhone = '0612341376';
+  static const String contactWhatsAppUrl = 'https://wa.me/252612341376';
+  static const String contactEmail = 'ahmedgureey2018@gmail.com';
+  static const String contactMailUrl = 'mailto:ahmedgureey2018@gmail.com';
 }

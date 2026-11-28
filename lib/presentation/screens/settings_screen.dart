@@ -4,6 +4,7 @@ import '../../application/app_settings.dart';
 import '../../core/constants.dart';
 import '../../core/l10n/l10n.dart';
 import '../../core/theme/app_spacing.dart';
+import '../../core/platform/external_link.dart';
 import '../components/app_card.dart';
 import '../components/app_logo.dart';
 import '../components/app_top_bar.dart';
@@ -102,6 +103,9 @@ class SettingsScreen extends StatelessWidget {
               ],
             ),
           ),
+          const SizedBox(height: AppSpacing.xl),
+
+          const _ContactCard(),
           const SizedBox(height: AppSpacing.xl),
 
           SectionHeader(l.settingsInformation),
@@ -204,6 +208,113 @@ class _ThemeRadioList extends StatelessWidget {
               ),
             ),
         ],
+      ),
+    );
+  }
+}
+
+/// Contact card: title, then a WhatsApp row and an Email row (tinted icon
+/// tile, small label, bold value). Tapping a row opens WhatsApp / email.
+class _ContactCard extends StatelessWidget {
+  const _ContactCard();
+
+  @override
+  Widget build(BuildContext context) {
+    final l = context.l10n;
+    return AppCard(
+      padding: const EdgeInsets.fromLTRB(AppSpacing.lg, AppSpacing.lg, AppSpacing.lg, AppSpacing.sm),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Semantics(header: true, child: Text(l.contactTitle, style: Theme.of(context).textTheme.titleLarge)),
+          const SizedBox(height: AppSpacing.sm),
+          _ContactRow(
+            icon: Icons.chat_rounded,
+            iconColor: const Color(0xFF168A45), // WhatsApp green, darkened to 3.9:1 on the tint
+            tint: const Color(0xFFE3F7EA),
+            label: l.contactWhatsApp,
+            value: AppConstants.contactPhone,
+            url: AppConstants.contactWhatsAppUrl,
+          ),
+          _ContactRow(
+            icon: Icons.mail_outline_rounded,
+            iconColor: Theme.of(context).colorScheme.primary,
+            tint: Theme.of(context).colorScheme.primaryContainer,
+            label: l.contactEmail,
+            value: AppConstants.contactEmail,
+            url: AppConstants.contactMailUrl,
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class _ContactRow extends StatelessWidget {
+  const _ContactRow({
+    required this.icon,
+    required this.iconColor,
+    required this.tint,
+    required this.label,
+    required this.value,
+    required this.url,
+  });
+
+  final IconData icon;
+  final Color iconColor;
+  final Color tint;
+  final String label;
+  final String value;
+  final String url;
+
+  Future<void> _open(BuildContext context) async {
+    final messenger = ScaffoldMessenger.maybeOf(context);
+    final failed = context.l10n.contactOpenFailed;
+    if (!await openExternal(url)) messenger?.showSnackBar(SnackBar(content: Text(failed)));
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final t = Theme.of(context).textTheme;
+    final scheme = Theme.of(context).colorScheme;
+    final dark = Theme.of(context).brightness == Brightness.dark;
+    return MergeSemantics(
+      child: Semantics(
+        button: true,
+        child: InkWell(
+          borderRadius: AppRadii.mdAll,
+          onTap: () => _open(context),
+          child: Padding(
+            padding: const EdgeInsets.symmetric(vertical: AppSpacing.sm),
+            child: Row(
+              children: [
+                Container(
+                  width: 48,
+                  height: 48,
+                  decoration: BoxDecoration(
+                    color: dark ? iconColor.withValues(alpha: 0.18) : tint,
+                    borderRadius: AppRadii.mdAll,
+                  ),
+                  child: Icon(icon, color: iconColor, size: AppIconSize.md),
+                ),
+                const SizedBox(width: AppSpacing.lg),
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(label, style: t.bodySmall?.copyWith(color: scheme.onSurfaceVariant)),
+                      Text(
+                        value,
+                        style: t.titleMedium?.copyWith(fontWeight: FontWeight.w700),
+                        textDirection: TextDirection.ltr,
+                      ),
+                    ],
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ),
       ),
     );
   }

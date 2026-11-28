@@ -4,6 +4,17 @@ All notable changes. Versions follow `pubspec.yaml` (app) and `assets/content/ma
 
 ## [1.0.0+1] — unreleased (release candidate, NOT approved for publishing)
 
+### Contact card redesign; tighter Home (2026-11-28)
+- **Settings → "Xiriirka":** the message text and buttons replaced by the owner's design: a WhatsApp row (0612341376 → wa.me/252612341376) and an Email row (ahmedgureey2018@gmail.com → mailto), each with a tinted icon tile, small label and bold value; tapping a row opens the app.
+- **Home:** smaller ayah (Arabic 20 pt, meaning in small text), stage detail and step count on one line, smaller timeline nodes; no overscroll bounce. Fits one phone screen at normal text size.
+- Tests: 143 passing.
+
+### Contact card, one-screen Home, compact dua references (2026-11-28)
+- **Settings → "Nala soo xiriir":** message asking users to report content that needs correcting, the number 0612341376, and WhatsApp (wa.me/252612341376) and Call buttons. Opened through a small native channel (MainActivity.kt, AppDelegate.swift, window.open on web); no new dependency. iOS part not built or tested here.
+- **Home:** "Macluumaad / Tixraacyada" removed (the References screen is gone; each step and dua still lists its references); tighter ayah and stage rows so Home fits one phone screen.
+- **Duas:** references in small, secondary text.
+- Tests: 143 passing.
+
 ### Volumes removed; talqin wording (2026-11-28)
 - Volume (mujallad) numbers and the edition lines are removed from all references at the owner's request; references read "Book · Chapter · Hadith N".
 - Talqin step: "Marka qofku geeriyoonayo" (when the person is dying) instead of "geeriyoodo".

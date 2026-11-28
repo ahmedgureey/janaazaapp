@@ -724,12 +724,6 @@ abstract class AppLocalizations {
   /// **'Qaybta xigta'**
   String get nextStage;
 
-  /// Subtitle of the References entry on the Home screen
-  ///
-  /// In so, this message translates to:
-  /// **'Kutubta iyo xadiisyada laga soo xigtay'**
-  String get referencesSubtitle;
-
   /// Duas tab: show the wording for a male deceased
   ///
   /// In so, this message translates to:
@@ -819,6 +813,30 @@ abstract class AppLocalizations {
   /// In so, this message translates to:
   /// **'Aayadda {number}'**
   String refVerse(String number);
+
+  /// Settings section with the contact card
+  ///
+  /// In so, this message translates to:
+  /// **'Xiriirka'**
+  String get contactTitle;
+
+  /// No description provided for @contactWhatsApp.
+  ///
+  /// In so, this message translates to:
+  /// **'WhatsApp'**
+  String get contactWhatsApp;
+
+  /// No description provided for @contactOpenFailed.
+  ///
+  /// In so, this message translates to:
+  /// **'Lama furi karo. Fadlan gacanta ku wac lambarka.'**
+  String get contactOpenFailed;
+
+  /// No description provided for @contactEmail.
+  ///
+  /// In so, this message translates to:
+  /// **'Email'**
+  String get contactEmail;
 }
 
 class _AppLocalizationsDelegate

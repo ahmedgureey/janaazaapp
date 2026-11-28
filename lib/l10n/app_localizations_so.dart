@@ -342,9 +342,6 @@ class AppLocalizationsSo extends AppLocalizations {
   String get nextStage => 'Qaybta xigta';
 
   @override
-  String get referencesSubtitle => 'Kutubta iyo xadiisyada laga soo xigtay';
-
-  @override
   String get duasGenderMen => 'Rag';
 
   @override
@@ -400,4 +397,17 @@ class AppLocalizationsSo extends AppLocalizations {
   String refVerse(String number) {
     return 'Aayadda $number';
   }
+
+  @override
+  String get contactTitle => 'Xiriirka';
+
+  @override
+  String get contactWhatsApp => 'WhatsApp';
+
+  @override
+  String get contactOpenFailed =>
+      'Lama furi karo. Fadlan gacanta ku wac lambarka.';
+
+  @override
+  String get contactEmail => 'Email';
 }

@@ -345,9 +345,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get nextStage => 'Next stage';
 
   @override
-  String get referencesSubtitle => 'Books and hadiths cited';
-
-  @override
   String get duasGenderMen => 'Man';
 
   @override
@@ -403,4 +400,17 @@ class AppLocalizationsEn extends AppLocalizations {
   String refVerse(String number) {
     return 'Verse $number';
   }
+
+  @override
+  String get contactTitle => 'Contact';
+
+  @override
+  String get contactWhatsApp => 'WhatsApp';
+
+  @override
+  String get contactOpenFailed =>
+      'Could not open it. Please dial the number yourself.';
+
+  @override
+  String get contactEmail => 'Email';
 }

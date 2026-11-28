@@ -5,7 +5,6 @@ import 'package:hagahajanazada/application/app_settings.dart';
 import 'package:hagahajanazada/data/preferences_repository.dart';
 import 'package:hagahajanazada/domain/models.dart';
 import 'package:hagahajanazada/presentation/navigation.dart';
-import 'package:hagahajanazada/presentation/screens/references_screen.dart';
 import 'package:hagahajanazada/presentation/screens/step_viewer_screen.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -109,18 +108,20 @@ void main() {
     expect(find.text('Qaybta xigta'), findsNothing);
   });
 
-  testWidgets('references open from Home and are no longer duplicated in Settings', (tester) async {
+  testWidgets('Home has no Information/References block; Settings has the contact card', (tester) async {
     final s = await _settings();
     await _pump(tester, s);
-    await _tap(tester, find.text('Tixraacyada'));
-    expect(find.byType(ReferencesScreen), findsOneWidget);
-    await tester.pageBack();
-    await tester.pumpAndSettle();
-    await tester.tap(find.text('Dejinta'));
-    await tester.pumpAndSettle();
     await tester.drag(_vertical.last, const Offset(0, -2000));
     await tester.pumpAndSettle();
     expect(find.text('Tixraacyada'), findsNothing);
+    expect(find.text('Macluumaad'), findsNothing);
+    await tester.tap(find.text('Dejinta'));
+    await tester.pumpAndSettle();
+    await _scrollTo(tester, find.text('0612341376'));
+    expect(find.text('Xiriirka'), findsOneWidget);
+    expect(find.text('WhatsApp'), findsOneWidget);
+    expect(find.text('ahmedgureey2018@gmail.com'), findsOneWidget);
+    expect(find.textContaining('Walaal'), findsNothing); // old message removed
   });
 
   testWidgets('system Back on Duas returns to the Guide tab instead of closing', (tester) async {
@@ -160,7 +161,7 @@ void main() {
     await _scrollTo(tester, find.text(ref));
     await tester.tap(find.text(ref), warnIfMissed: false);
     await tester.pumpAndSettle();
-    expect(find.byType(ReferencesScreen), findsNothing); // tapping opens nothing
+    expect(find.byType(BackButton), findsOneWidget); // still on the step: tapping opened nothing
     expect(find.byType(StepViewerScreen), findsOneWidget);
     expect(find.text('Ducooyinka la xiriira'), findsNothing);
   });

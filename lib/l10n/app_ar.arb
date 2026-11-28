@@ -104,7 +104,6 @@
   "syncNotConfigured": "التحديثات عبر الإنترنت غير مفعّلة. كل المحتوى مضمّن في التطبيق ويعمل دون اتصال.",
   "relatedDuas": "أدعية ذات صلة",
   "nextStage": "المرحلة التالية",
-  "referencesSubtitle": "الكتب والأحاديث المستشهد بها",
   "duasGenderMen": "رجل",
   "duasGenderWomen": "امرأة",
   "ifWoman": "إن كانت امرأة",
@@ -119,5 +118,9 @@
   "evidenceHadith": "الدليل من الحديث",
   "evidenceAthar": "الدليل (أثر)",
   "refHadith": "حديث {number}",
-  "refVerse": "الآية {number}"
+  "refVerse": "الآية {number}",
+  "contactTitle": "التواصل",
+  "contactWhatsApp": "واتساب",
+  "contactOpenFailed": "تعذّر الفتح. يُرجى الاتصال بالرقم يدويًا.",
+  "contactEmail": "البريد الإلكتروني"
 }

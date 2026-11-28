@@ -13,7 +13,6 @@ import '../components/page_body.dart';
 import '../components/selection_cards.dart';
 import '../labels.dart';
 import '../navigation.dart';
-import 'references_screen.dart';
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
@@ -30,14 +29,15 @@ class HomeScreen extends StatelessWidget {
     // one timeline in the order the procedure is carried out.
     return PageBody(
       child: ListView(
+        physics: const ClampingScrollPhysics(),
         padding: const EdgeInsets.fromLTRB(
-          AppSpacing.gutter, AppSpacing.md, AppSpacing.gutter, AppSpacing.xxl,
+          AppSpacing.gutter, AppSpacing.md, AppSpacing.gutter, AppSpacing.lg,
         ),
         children: [
           // One compact header: logo, app name and greeting side by side.
           Row(
             children: [
-              const AppLogo(size: 44),
+              const AppLogo(size: 40),
               const SizedBox(width: AppSpacing.md),
               Expanded(
                 child: Column(
@@ -50,12 +50,12 @@ class HomeScreen extends StatelessWidget {
               ),
             ],
           ),
-          const SizedBox(height: AppSpacing.lg),
+          const SizedBox(height: AppSpacing.md),
           const _AyahBanner(),
-          const SizedBox(height: AppSpacing.lg),
+          const SizedBox(height: AppSpacing.md),
           SectionHeader(l.homeSections),
           AppGroup(
-            dividerIndent: AppSpacing.lg + 40 + AppSpacing.lg,
+            dividerIndent: AppSpacing.lg + 36 + AppSpacing.md,
             children: [
               for (var i = 0; i < categories.length; i++)
                 CategoryTile(
@@ -67,22 +67,6 @@ class HomeScreen extends StatelessWidget {
                   isLast: i == categories.length - 1,
                   onTap: () => openCategory(context, categories[i]),
                 ),
-            ],
-          ),
-          // The single entry point to all sources: references are part of the
-          // guidance, so they live here rather than under Settings.
-          const SizedBox(height: AppSpacing.xl),
-          SectionHeader(l.settingsInformation),
-          AppGroup(
-            children: [
-              LinkRow(
-                icon: Icons.menu_book_outlined,
-                title: l.references,
-                subtitle: l.referencesSubtitle,
-                onTap: () => Navigator.of(context).push(
-                  MaterialPageRoute<void>(builder: (_) => const ReferencesScreen()),
-                ),
-              ),
             ],
           ),
         ],
@@ -117,7 +101,7 @@ class _AyahBanner extends StatelessWidget {
     final showMeaning = Localizations.localeOf(context).languageCode != 'ar';
     return Container(
       width: double.infinity,
-      padding: const EdgeInsets.symmetric(horizontal: AppSpacing.lg, vertical: AppSpacing.md),
+      padding: const EdgeInsets.symmetric(horizontal: AppSpacing.lg, vertical: AppSpacing.sm + 2),
       decoration: BoxDecoration(
         color: scheme.primaryContainer,
         borderRadius: AppRadii.lgAll,
@@ -136,16 +120,16 @@ class _AyahBanner extends StatelessWidget {
                   _arabic,
                   textAlign: TextAlign.center,
                   locale: const Locale('ar'),
-                  style: AppTypography.arabic(scheme.onPrimaryContainer, fontSize: 24),
+                  style: AppTypography.arabic(scheme.onPrimaryContainer, fontSize: 20).copyWith(height: 1.3),
                 ),
               ),
             ),
           ),
           if (showMeaning) ...[
-            const SizedBox(height: AppSpacing.xs),
-            Text(l.homeAyahMeaning, textAlign: TextAlign.center, style: t.bodyMedium?.copyWith(color: scheme.onPrimaryContainer)),
+            const SizedBox(height: 2),
+            Text(l.homeAyahMeaning, textAlign: TextAlign.center, style: t.bodySmall?.copyWith(color: scheme.onPrimaryContainer)),
           ],
-          const SizedBox(height: AppSpacing.xxs),
+          const SizedBox(height: 2),
           Text(l.homeAyahRef, textAlign: TextAlign.center, style: t.labelSmall?.copyWith(color: scheme.onPrimaryContainer)),
         ],
       ),

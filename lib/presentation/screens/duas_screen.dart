@@ -110,7 +110,7 @@ class _DuaCard extends StatelessWidget {
           ],
           if (dua.sourceRefs.isNotEmpty) ...[
             const SizedBox(height: AppSpacing.lg),
-            SourceList(refs: dua.sourceRefs, flat: true),
+            SourceList(refs: dua.sourceRefs, flat: true, compact: true),
           ],
         ],
       ),

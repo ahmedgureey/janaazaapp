@@ -103,13 +103,6 @@ Future<void> _visitEverything(WidgetTester tester, AppSettings s) async {
   await tester.tap(find.text(l.navGuide).last);
   await tester.pumpAndSettle();
 
-  // References (from Home).
-  await tester.drag(_vertical.hitTestable().last, const Offset(0, 3000));
-  await tester.pumpAndSettle();
-  await _tapInList(tester, l.references);
-  await _scrollAll(tester, 'references');
-  await back();
-
   // Every stage: list, then every step page.
   for (final c in GuidanceCategory.values) {
     await tester.drag(_vertical.hitTestable().last, const Offset(0, 3000));

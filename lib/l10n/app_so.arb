@@ -141,10 +141,6 @@
   "@nextStage": {
     "description": "Link at the end of a category to the next stage of the funeral"
   },
-  "referencesSubtitle": "Kutubta iyo xadiisyada laga soo xigtay",
-  "@referencesSubtitle": {
-    "description": "Subtitle of the References entry on the Home screen"
-  },
   "duasGenderMen": "Rag",
   "duasGenderWomen": "Dumar",
   "@duasGenderMen": {
@@ -219,5 +215,12 @@
         "type": "String"
       }
     }
-  }
+  },
+  "contactTitle": "Xiriirka",
+  "contactWhatsApp": "WhatsApp",
+  "contactOpenFailed": "Lama furi karo. Fadlan gacanta ku wac lambarka.",
+  "@contactTitle": {
+    "description": "Settings section with the contact card"
+  },
+  "contactEmail": "Email"
 }
