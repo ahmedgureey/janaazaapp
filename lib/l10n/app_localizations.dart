@@ -819,12 +819,6 @@ abstract class AppLocalizations {
   /// In so, this message translates to:
   /// **'Aayadda {number}'**
   String refVerse(String number);
-
-  /// Volume of a book in a reference
-  ///
-  /// In so, this message translates to:
-  /// **'Mujallad {volume}'**
-  String refVolume(int volume);
 }
 
 class _AppLocalizationsDelegate

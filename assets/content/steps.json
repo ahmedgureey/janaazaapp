@@ -2,7 +2,7 @@
   "steps": [
     {
       "illustration_id": "preparation_talqin",
-      "content_version": 4,
+      "content_version": 5,
       "last_updated": "2026-11-28",
       "id": "preparation.talqin",
       "category": "preparation",
@@ -14,7 +14,7 @@
         "en": "Prompt the dying person with the shahadah"
       },
       "description": {
-        "so": "Marka qofku geeriyoodo, si deggan ugu xusuusi \"Laa ilaaha illallaah\" si uu u yiraahdo. Ha ku cadaadin.",
+        "so": "Marka qofku geeriyoonayo, si deggan ugu xusuusi \"Laa ilaaha illallaah\" si uu u yiraahdo. Ha ku cadaadin.",
         "ar": "يُلقَّن المحتضر كلمة التوحيد «لا إله إلا الله» برفق ليقولها، من غير إلحاح.",
         "en": "Gently prompt the dying person to say \"La ilaha illallah\", without pressing them."
       },
@@ -31,8 +31,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 2
+          }
         }
       ],
       "verification": {
@@ -43,7 +42,7 @@
     },
     {
       "illustration_id": "preparation_close_eyes",
-      "content_version": 4,
+      "content_version": 5,
       "last_updated": "2026-11-28",
       "id": "preparation.close_eyes",
       "category": "preparation",
@@ -72,8 +71,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 2
+          }
         }
       ],
       "verification": {
@@ -83,7 +81,7 @@
     },
     {
       "illustration_id": "preparation_cover_body",
-      "content_version": 3,
+      "content_version": 4,
       "last_updated": "2026-11-28",
       "id": "preparation.cover_body",
       "category": "preparation",
@@ -111,8 +109,7 @@
             "so": "Kitaabka Labiska",
             "ar": "كتاب اللباس",
             "en": "Book of Dress"
-          },
-          "volume": 7
+          }
         },
         {
           "source_id": "muslim",
@@ -124,8 +121,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 2
+          }
         }
       ],
       "verification": {
@@ -136,7 +132,7 @@
     },
     {
       "illustration_id": "preparation_istirja",
-      "content_version": 3,
+      "content_version": 4,
       "last_updated": "2026-11-28",
       "id": "preparation.istirja",
       "category": "preparation",
@@ -177,8 +173,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 2
+          }
         }
       ],
       "verification": {
@@ -188,7 +183,7 @@
     },
     {
       "illustration_id": "preparation_hasten",
-      "content_version": 4,
+      "content_version": 5,
       "last_updated": "2026-11-28",
       "id": "preparation.hasten",
       "category": "preparation",
@@ -217,8 +212,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 2
+          }
         },
         {
           "source_id": "muslim",
@@ -230,8 +224,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 2
+          }
         }
       ],
       "verification": {
@@ -242,7 +235,7 @@
     },
     {
       "illustration_id": "preparation_debts",
-      "content_version": 3,
+      "content_version": 4,
       "last_updated": "2026-11-28",
       "id": "preparation.debts",
       "category": "preparation",
@@ -272,8 +265,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 3
+          }
         },
         {
           "source_id": "ibnmajah",
@@ -286,8 +278,7 @@
             "so": "Kitaabka Sadaqooyinka",
             "ar": "كتاب الصدقات",
             "en": "Book of Charity"
-          },
-          "volume": 2
+          }
         }
       ],
       "verification": {
@@ -298,7 +289,7 @@
     },
     {
       "illustration_id": "ghusl_ruling",
-      "content_version": 4,
+      "content_version": 5,
       "last_updated": "2026-11-28",
       "id": "ghusl.ruling",
       "category": "ghusl",
@@ -326,8 +317,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 2
+          }
         },
         {
           "source_id": "bukhari",
@@ -339,8 +329,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 2
+          }
         }
       ],
       "differences": {
@@ -390,7 +379,7 @@
     },
     {
       "illustration_id": "ghusl_who_washes_male",
-      "content_version": 3,
+      "content_version": 4,
       "last_updated": "2026-11-28",
       "id": "ghusl.who_washes.male",
       "category": "ghusl",
@@ -419,8 +408,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 3
+          }
         },
         {
           "source_id": "ibnmajah",
@@ -433,8 +421,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 1
+          }
         }
       ],
       "differences": {
@@ -461,7 +448,7 @@
     },
     {
       "illustration_id": "ghusl_who_washes_female",
-      "content_version": 4,
+      "content_version": 5,
       "last_updated": "2026-11-28",
       "id": "ghusl.who_washes.female",
       "category": "ghusl",
@@ -489,8 +476,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 2
+          }
         }
       ],
       "differences": {
@@ -535,8 +521,7 @@
               "so": "Kitaabka Janaa'izta",
               "ar": "كتاب الجنائز",
               "en": "Book of Funerals"
-            },
-            "volume": 1
+            }
           }
         ]
       },
@@ -548,7 +533,7 @@
     },
     {
       "illustration_id": "ghusl_privacy",
-      "content_version": 3,
+      "content_version": 4,
       "last_updated": "2026-11-28",
       "id": "ghusl.privacy",
       "category": "ghusl",
@@ -578,8 +563,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 3
+          }
         },
         {
           "source_id": "ibnmajah",
@@ -592,8 +576,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 1
+          }
         }
       ],
       "verification": {
@@ -604,7 +587,7 @@
     },
     {
       "illustration_id": "ghusl_start_right_wudu",
-      "content_version": 3,
+      "content_version": 4,
       "last_updated": "2026-11-28",
       "id": "ghusl.start_right_wudu",
       "category": "ghusl",
@@ -633,8 +616,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 2
+          }
         },
         {
           "source_id": "bukhari",
@@ -646,8 +628,7 @@
             "so": "Kitaabka Weysada",
             "ar": "كتاب الوضوء",
             "en": "Book of Ablution"
-          },
-          "volume": 1
+          }
         }
       ],
       "differences": {
@@ -697,7 +678,7 @@
     },
     {
       "illustration_id": "ghusl_odd_washes",
-      "content_version": 4,
+      "content_version": 5,
       "last_updated": "2026-11-28",
       "id": "ghusl.odd_washes",
       "category": "ghusl",
@@ -726,8 +707,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 2
+          }
         },
         {
           "source_id": "bukhari",
@@ -739,8 +719,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 2
+          }
         }
       ],
       "differences": {
@@ -799,7 +778,7 @@
     },
     {
       "illustration_id": "ghusl_female_hair",
-      "content_version": 3,
+      "content_version": 4,
       "last_updated": "2026-11-28",
       "id": "ghusl.female_hair",
       "category": "ghusl",
@@ -828,8 +807,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 2
+          }
         }
       ],
       "verification": {
@@ -839,7 +817,7 @@
     },
     {
       "illustration_id": "ghusl_special_cases",
-      "content_version": 3,
+      "content_version": 4,
       "last_updated": "2026-11-28",
       "id": "ghusl.special_cases",
       "category": "ghusl",
@@ -867,8 +845,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 2
+          }
         },
         {
           "source_id": "muslim",
@@ -880,8 +857,7 @@
             "so": "Kitaabka Xajka",
             "ar": "كتاب الحج",
             "en": "Book of Pilgrimage"
-          },
-          "volume": 2
+          }
         },
         {
           "source_id": "bukhari",
@@ -893,8 +869,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 2
+          }
         }
       ],
       "verification": {
@@ -905,7 +880,7 @@
     },
     {
       "illustration_id": "kafan_minimum",
-      "content_version": 4,
+      "content_version": 5,
       "last_updated": "2026-11-28",
       "id": "kafan.minimum",
       "category": "kafan",
@@ -934,8 +909,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 2
+          }
         },
         {
           "source_id": "bukhari",
@@ -947,8 +921,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 2
+          }
         },
         {
           "source_id": "muslim",
@@ -960,8 +933,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 2
+          }
         }
       ],
       "differences": {
@@ -993,7 +965,7 @@
     },
     {
       "illustration_id": "kafan_white",
-      "content_version": 3,
+      "content_version": 4,
       "last_updated": "2026-11-28",
       "id": "kafan.white",
       "category": "kafan",
@@ -1023,8 +995,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 3
+          }
         },
         {
           "source_id": "abudawud",
@@ -1037,8 +1008,7 @@
             "so": "Kitaabka Daawada",
             "ar": "كتاب الطب",
             "en": "Book of Medicine"
-          },
-          "volume": 4
+          }
         },
         {
           "source_id": "ibnmajah",
@@ -1051,8 +1021,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 1
+          }
         }
       ],
       "verification": {
@@ -1063,7 +1032,7 @@
     },
     {
       "illustration_id": "kafan_male",
-      "content_version": 3,
+      "content_version": 4,
       "last_updated": "2026-11-28",
       "id": "kafan.male",
       "category": "kafan",
@@ -1092,8 +1061,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 2
+          }
         },
         {
           "source_id": "muslim",
@@ -1105,8 +1073,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 2
+          }
         }
       ],
       "differences": {
@@ -1177,7 +1144,7 @@
     },
     {
       "illustration_id": "kafan_female",
-      "content_version": 3,
+      "content_version": 4,
       "last_updated": "2026-11-28",
       "id": "kafan.female",
       "category": "kafan",
@@ -1206,8 +1173,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 3
+          }
         }
       ],
       "differences": {
@@ -1279,7 +1245,7 @@
     },
     {
       "illustration_id": "kafan_perfume",
-      "content_version": 3,
+      "content_version": 4,
       "last_updated": "2026-11-28",
       "id": "kafan.perfume",
       "category": "kafan",
@@ -1307,8 +1273,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 2
+          }
         },
         {
           "source_id": "bukhari",
@@ -1320,8 +1285,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 2
+          }
         }
       ],
       "verification": {
@@ -1332,7 +1296,7 @@
     },
     {
       "illustration_id": "janazah_ruling",
-      "content_version": 3,
+      "content_version": 4,
       "last_updated": "2026-11-28",
       "id": "janazah.ruling",
       "category": "janazah",
@@ -1360,8 +1324,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 2
+          }
         },
         {
           "source_id": "muslim",
@@ -1373,8 +1336,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 2
+          }
         }
       ],
       "differences": {
@@ -1440,8 +1402,7 @@
               "so": "Kitaabka Janaa'izta",
               "ar": "كتاب الجنائز",
               "en": "Book of Funerals"
-            },
-            "volume": 2
+            }
           }
         ]
       },
@@ -1452,7 +1413,7 @@
     },
     {
       "illustration_id": "janazah_position_male",
-      "content_version": 3,
+      "content_version": 4,
       "last_updated": "2026-11-28",
       "id": "janazah.position.male",
       "category": "janazah",
@@ -1481,8 +1442,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 3
+          }
         },
         {
           "source_id": "tirmidhi",
@@ -1495,8 +1455,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 3
+          }
         },
         {
           "source_id": "ibnmajah",
@@ -1509,8 +1468,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 1
+          }
         }
       ],
       "differences": {
@@ -1576,7 +1534,7 @@
     },
     {
       "illustration_id": "janazah_position_female",
-      "content_version": 3,
+      "content_version": 4,
       "last_updated": "2026-11-28",
       "id": "janazah.position.female",
       "category": "janazah",
@@ -1605,8 +1563,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 2
+          }
         },
         {
           "source_id": "muslim",
@@ -1618,8 +1575,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 2
+          }
         },
         {
           "source_id": "abudawud",
@@ -1632,8 +1588,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 3
+          }
         }
       ],
       "differences": {
@@ -1698,7 +1653,7 @@
     },
     {
       "illustration_id": "janazah_takbir1",
-      "content_version": 4,
+      "content_version": 5,
       "last_updated": "2026-11-28",
       "id": "janazah.takbir1",
       "category": "janazah",
@@ -1728,8 +1683,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 4
+          }
         },
         {
           "source_id": "bukhari",
@@ -1741,8 +1695,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 2
+          }
         },
         {
           "source_id": "bukhari",
@@ -1754,8 +1707,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 2
+          }
         },
         {
           "source_id": "muslim",
@@ -1767,8 +1719,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 2
+          }
         }
       ],
       "differences": {
@@ -1846,7 +1797,7 @@
     },
     {
       "illustration_id": "janazah_takbir2",
-      "content_version": 4,
+      "content_version": 5,
       "last_updated": "2026-11-28",
       "id": "janazah.takbir2",
       "category": "janazah",
@@ -1875,8 +1826,7 @@
             "so": "Kitaabka Axaadiithta Anbiyada",
             "ar": "كتاب أحاديث الأنبياء",
             "en": "Book of the Prophets"
-          },
-          "volume": 4
+          }
         }
       ],
       "verification": {
@@ -1887,7 +1837,7 @@
     },
     {
       "illustration_id": "janazah_takbir3",
-      "content_version": 4,
+      "content_version": 5,
       "last_updated": "2026-11-28",
       "id": "janazah.takbir3",
       "category": "janazah",
@@ -1915,8 +1865,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 2
+          }
         },
         {
           "source_id": "abudawud",
@@ -1929,8 +1878,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 3
+          }
         },
         {
           "source_id": "ibnmajah",
@@ -1943,8 +1891,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 1
+          }
         }
       ],
       "verification": {
@@ -1955,7 +1902,7 @@
     },
     {
       "illustration_id": "janazah_takbir4",
-      "content_version": 4,
+      "content_version": 5,
       "last_updated": "2026-11-28",
       "id": "janazah.takbir4",
       "category": "janazah",
@@ -1984,8 +1931,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 4
+          }
         }
       ],
       "differences": {
@@ -2093,7 +2039,7 @@
     },
     {
       "illustration_id": "burial_follow",
-      "content_version": 3,
+      "content_version": 4,
       "last_updated": "2026-11-28",
       "id": "burial.follow",
       "category": "burial",
@@ -2122,8 +2068,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 2
+          }
         },
         {
           "source_id": "bukhari",
@@ -2135,8 +2080,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 2
+          }
         },
         {
           "source_id": "muslim",
@@ -2148,8 +2092,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 2
+          }
         }
       ],
       "differences": {
@@ -2214,7 +2157,7 @@
     },
     {
       "illustration_id": "burial_grave",
-      "content_version": 4,
+      "content_version": 5,
       "last_updated": "2026-11-28",
       "id": "burial.grave",
       "category": "burial",
@@ -2243,8 +2186,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 2
+          }
         },
         {
           "source_id": "nasai",
@@ -2257,8 +2199,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 4
+          }
         },
         {
           "source_id": "abudawud",
@@ -2271,8 +2212,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 3
+          }
         },
         {
           "source_id": "abudawud",
@@ -2285,8 +2225,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 3
+          }
         }
       ],
       "differences": {
@@ -2313,7 +2252,7 @@
     },
     {
       "illustration_id": "burial_lowering_male",
-      "content_version": 3,
+      "content_version": 4,
       "last_updated": "2026-11-28",
       "id": "burial.lowering.male",
       "category": "burial",
@@ -2342,8 +2281,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 3
+          }
         }
       ],
       "verification": {
@@ -2354,7 +2292,7 @@
     },
     {
       "illustration_id": "burial_lowering_female",
-      "content_version": 3,
+      "content_version": 4,
       "last_updated": "2026-11-28",
       "id": "burial.lowering.female",
       "category": "burial",
@@ -2382,8 +2320,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 2
+          }
         },
         {
           "source_id": "bukhari",
@@ -2395,8 +2332,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 2
+          }
         },
         {
           "source_id": "abudawud",
@@ -2409,8 +2345,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 3
+          }
         }
       ],
       "differences": {
@@ -2460,7 +2395,7 @@
     },
     {
       "illustration_id": "burial_placing",
-      "content_version": 4,
+      "content_version": 5,
       "last_updated": "2026-11-28",
       "id": "burial.placing",
       "category": "burial",
@@ -2490,8 +2425,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 3
+          }
         },
         {
           "source_id": "tirmidhi",
@@ -2504,8 +2438,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 3
+          }
         },
         {
           "source_id": "ibnmajah",
@@ -2518,8 +2451,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 1
+          }
         },
         {
           "source_id": "muslim",
@@ -2531,8 +2463,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 2
+          }
         }
       ],
       "differences": {
@@ -2600,7 +2531,7 @@
     },
     {
       "illustration_id": "burial_soil",
-      "content_version": 3,
+      "content_version": 4,
       "last_updated": "2026-11-28",
       "id": "burial.soil",
       "category": "burial",
@@ -2629,8 +2560,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 1
+          }
         }
       ],
       "verification": {
@@ -2640,7 +2570,7 @@
     },
     {
       "illustration_id": "burial_grave_shape",
-      "content_version": 4,
+      "content_version": 5,
       "last_updated": "2026-11-28",
       "id": "burial.grave_shape",
       "category": "burial",
@@ -2669,8 +2599,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 2
+          }
         },
         {
           "source_id": "muslim",
@@ -2682,8 +2611,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 2
+          }
         },
         {
           "source_id": "bukhari",
@@ -2695,8 +2623,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 2
+          }
         },
         {
           "source_id": "bulugh",
@@ -2759,7 +2686,7 @@
     },
     {
       "illustration_id": "burial_after",
-      "content_version": 4,
+      "content_version": 5,
       "last_updated": "2026-11-28",
       "id": "burial.after",
       "category": "burial",
@@ -2789,8 +2716,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 3
+          }
         }
       ],
       "differences": {
@@ -2856,7 +2782,7 @@
     },
     {
       "illustration_id": "burial_family_food",
-      "content_version": 3,
+      "content_version": 4,
       "last_updated": "2026-11-28",
       "id": "burial.family_food",
       "category": "burial",
@@ -2885,8 +2811,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 3
+          }
         },
         {
           "source_id": "tirmidhi",
@@ -2899,8 +2824,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 3
+          }
         },
         {
           "source_id": "ibnmajah",
@@ -2913,8 +2837,7 @@
             "so": "Kitaabka Janaa'izta",
             "ar": "كتاب الجنائز",
             "en": "Book of Funerals"
-          },
-          "volume": 1
+          }
         }
       ],
       "verification": {

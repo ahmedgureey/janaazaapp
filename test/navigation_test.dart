@@ -156,7 +156,7 @@ void main() {
     await _tap(tester, find.text('Salaadda janaasada'));
     await tester.tap(find.text('Bilow'));
     await tester.pumpAndSettle();
-    const ref = "Saxiix al-Bukhaari · Mujallad 2 · Kitaabka Janaa'izta · Xadiis 1325";
+    const ref = "Saxiix al-Bukhaari · Kitaabka Janaa'izta · Xadiis 1325";
     await _scrollTo(tester, find.text(ref));
     await tester.tap(find.text(ref), warnIfMissed: false);
     await tester.pumpAndSettle();

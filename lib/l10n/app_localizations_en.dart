@@ -403,9 +403,4 @@ class AppLocalizationsEn extends AppLocalizations {
   String refVerse(String number) {
     return 'Verse $number';
   }
-
-  @override
-  String refVolume(int volume) {
-    return 'Vol. $volume';
-  }
 }

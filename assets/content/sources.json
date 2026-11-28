@@ -19,12 +19,7 @@
         "en": "Sahih al-Bukhari"
       },
       "author": "Muhammad ibn Isma'il al-Bukhari",
-      "url": "https://sunnah.com/bukhari",
-      "edition": {
-        "so": "Daabacaadda Daar Dawq an-Najaah (9 mujallad)",
-        "ar": "طبعة دار طوق النجاة (٩ مجلدات)",
-        "en": "Dar Tawq al-Najah edition (9 vols)"
-      }
+      "url": "https://sunnah.com/bukhari"
     },
     {
       "id": "muslim",
@@ -35,12 +30,7 @@
         "en": "Sahih Muslim"
       },
       "author": "Muslim ibn al-Hajjaj",
-      "url": "https://sunnah.com/muslim",
-      "edition": {
-        "so": "Tixgelinta Muxammad Fu'aad Cabdul-Baaqi (5 mujallad)",
-        "ar": "تحقيق محمد فؤاد عبد الباقي (٥ مجلدات)",
-        "en": "Ed. Muhammad Fu'ad 'Abd al-Baqi (5 vols)"
-      }
+      "url": "https://sunnah.com/muslim"
     },
     {
       "id": "abudawud",
@@ -51,12 +41,7 @@
         "en": "Sunan Abi Dawud"
       },
       "author": "Abu Dawud al-Sijistani",
-      "url": "https://sunnah.com/abudawud",
-      "edition": {
-        "so": "Tixgelinta Muxammad Muxyiddiin Cabdul-Xamiid (4 mujallad)",
-        "ar": "تحقيق محمد محيي الدين عبد الحميد (٤ مجلدات)",
-        "en": "Ed. Muhammad Muhyi al-Din 'Abd al-Hamid (4 vols)"
-      }
+      "url": "https://sunnah.com/abudawud"
     },
     {
       "id": "tirmidhi",
@@ -67,12 +52,7 @@
         "en": "Jami' al-Tirmidhi"
       },
       "author": "Abu 'Isa al-Tirmidhi",
-      "url": "https://sunnah.com/tirmidhi",
-      "edition": {
-        "so": "Tixgelinta Axmad Shaakir iyo kuwa kale (5 mujallad)",
-        "ar": "تحقيق أحمد شاكر وآخرين (٥ مجلدات)",
-        "en": "Ed. Ahmad Shakir et al. (5 vols)"
-      }
+      "url": "https://sunnah.com/tirmidhi"
     },
     {
       "id": "nasai",
@@ -83,12 +63,7 @@
         "en": "Sunan al-Nasa'i"
       },
       "author": "Ahmad ibn Shu'ayb al-Nasa'i",
-      "url": "https://sunnah.com/nasai",
-      "edition": {
-        "so": "Tixgelinta Cabdul-Fattaax Abuu Ghudda (8 mujallad)",
-        "ar": "تحقيق عبد الفتاح أبو غدة (٨ مجلدات)",
-        "en": "Ed. 'Abd al-Fattah Abu Ghuddah (8 vols)"
-      }
+      "url": "https://sunnah.com/nasai"
     },
     {
       "id": "ibnmajah",
@@ -99,12 +74,7 @@
         "en": "Sunan Ibn Majah"
       },
       "author": "Ibn Majah al-Qazwini",
-      "url": "https://sunnah.com/ibnmajah",
-      "edition": {
-        "so": "Tixgelinta Muxammad Fu'aad Cabdul-Baaqi (2 mujallad)",
-        "ar": "تحقيق محمد فؤاد عبد الباقي (مجلدان)",
-        "en": "Ed. Muhammad Fu'ad 'Abd al-Baqi (2 vols)"
-      }
+      "url": "https://sunnah.com/ibnmajah"
     },
     {
       "id": "bulugh",

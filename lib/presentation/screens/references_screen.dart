@@ -89,7 +89,6 @@ class _SourceCard extends StatelessWidget {
                   children: [
                     Text(source.title.resolve(lang), style: t.titleSmall),
                     if (source.author != null) Text(source.author!, style: t.bodySmall),
-                    if (source.edition != null) Text(source.edition!.resolve(lang), style: t.bodySmall),
                   ],
                 ),
               ),

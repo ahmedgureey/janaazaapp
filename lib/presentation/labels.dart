@@ -92,8 +92,7 @@ String sourceRefLabel(AppLocalizations l, Source? source, SourceRef ref, String 
   final number = source?.type == SourceType.quran
       ? l.refVerse(ref.reference.split(':').last)
       : l.refHadith(ref.reference);
-  final volume = ref.volume == null ? '' : ' · ${l.refVolume(ref.volume!)}';
-  return '$title$volume · $book · $number';
+  return '$title · $book · $number';
 }
 
 /// Heading for a step's Arabic text: what kind of evidence it is, e.g.

@@ -4,6 +4,11 @@ All notable changes. Versions follow `pubspec.yaml` (app) and `assets/content/ma
 
 ## [1.0.0+1] — unreleased (release candidate, NOT approved for publishing)
 
+### Volumes removed; talqin wording (2026-11-28)
+- Volume (mujallad) numbers and the edition lines are removed from all references at the owner's request; references read "Book · Chapter · Hadith N".
+- Talqin step: "Marka qofku geeriyoonayo" (when the person is dying) instead of "geeriyoodo".
+- Content version `2026.11.28-3`. Tests: 143 passing.
+
 ### Name "Hagaha Janazo" and compact Home header (2026-11-28)
 - App name is now **Hagaha Janazo** everywhere (launcher on Android and iOS, web, in-app, store text).
 - Home: logo, app name and greeting in one compact row; smaller ayah banner with a short reference ("Aal-Cimraan: 185"); all five stages fit on a 375 px phone without scrolling.

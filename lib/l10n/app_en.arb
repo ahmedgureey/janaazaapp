@@ -119,6 +119,5 @@
   "evidenceHadith": "Evidence from the hadith",
   "evidenceAthar": "Evidence (a saying of the early scholars)",
   "refHadith": "Hadith {number}",
-  "refVerse": "Verse {number}",
-  "refVolume": "Vol. {volume}"
+  "refVerse": "Verse {number}"
 }
