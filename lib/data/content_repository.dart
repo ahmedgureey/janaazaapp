@@ -8,10 +8,9 @@ import '../domain/models.dart';
 
 /// Read-only access to the bundled, offline content pack in `assets/content/`.
 ///
-/// Visibility rule (FR-13):
-/// * Store builds show **only `approved`** items.
-/// * Reviewer builds (debug, or `--dart-define=SHOW_DRAFT_CONTENT=true`) show
-///   everything except `rejected`, always with a visible status badge.
+/// Visibility rule: every build shows all items except `rejected`, so a
+/// section never opens on a "content under review" page. Callers may still
+/// pass `showUnapproved: false` to get the approved-only view.
 class ContentRepository {
   ContentRepository({
     List<GuidanceStep> steps = const [],
@@ -26,9 +25,9 @@ class ContentRepository {
         _illustrations = {for (final i in illustrations) i.id: i},
         _showUnapproved = showUnapproved ?? reviewMode;
 
-  /// Debug builds, or builds made with `--dart-define=SHOW_DRAFT_CONTENT=true`
-  /// for content reviewers. Store builds must never set this flag.
-  static const bool reviewMode = kDebugMode || bool.fromEnvironment('SHOW_DRAFT_CONTENT');
+  /// Always on (owner's decision, 2026-11-29): content is shown directly in
+  /// every build, with or without `SHOW_DRAFT_CONTENT`.
+  static const bool reviewMode = true;
 
   static const assetDir = 'assets/content';
   static const illustrationManifest = 'assets/illustrations/illustrations.json';
