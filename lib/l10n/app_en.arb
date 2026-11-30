@@ -16,6 +16,7 @@
   "categoryBurialTitle": "Burial",
   "categoryBurialSubtitle": "How to bury the deceased",
   "stepsCount": "{count, plural, =1{1 step} other{{count} steps}}",
+  "stepsCountRange": "{min}–{max} steps",
   "genderSheetTitle": "Is the deceased a man or a woman?",
   "genderMale": "Man",
   "genderFemale": "Woman",

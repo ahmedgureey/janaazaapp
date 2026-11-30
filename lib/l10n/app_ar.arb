@@ -16,6 +16,7 @@
   "categoryBurialTitle": "دفن الميت",
   "categoryBurialSubtitle": "كيفية دفن الميت",
   "stepsCount": "{count, plural, =0{لا خطوات} =1{خطوة واحدة} =2{خطوتان} few{{count} خطوات} other{{count} خطوة}}",
+  "stepsCountRange": "{min}–{max} خطوات",
   "genderSheetTitle": "هل المتوفى رجل أم امرأة؟",
   "genderMale": "رجل",
   "genderFemale": "امرأة",

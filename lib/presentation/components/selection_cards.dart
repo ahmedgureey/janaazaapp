@@ -11,7 +11,7 @@ import 'app_card.dart';
 class CategoryTile extends StatelessWidget {
   const CategoryTile({
     super.key,
-    required this.icon,
+    required this.number,
     required this.title,
     required this.subtitle,
     required this.onTap,
@@ -20,7 +20,8 @@ class CategoryTile extends StatelessWidget {
     this.isLast = false,
   });
 
-  final IconData icon;
+  /// Stage number shown in the timeline node (1-based).
+  final int number;
   final String title;
   final String subtitle;
   final String? trailingLabel;
@@ -58,11 +59,23 @@ class CategoryTile extends StatelessWidget {
                     child: Column(
                       children: [
                         line(!isFirst),
+                        // First stage is filled; the rest are outlined.
                         Container(
                           width: _node,
                           height: _node,
-                          decoration: BoxDecoration(color: scheme.primaryContainer, shape: BoxShape.circle),
-                          child: Icon(icon, size: AppIconSize.md, color: scheme.onPrimaryContainer),
+                          alignment: Alignment.center,
+                          decoration: BoxDecoration(
+                            color: isFirst ? scheme.primary : scheme.surface,
+                            shape: BoxShape.circle,
+                            border: Border.all(color: scheme.primary, width: 2),
+                          ),
+                          child: Text(
+                            '$number',
+                            style: t.titleMedium?.copyWith(
+                              fontWeight: FontWeight.w700,
+                              color: isFirst ? scheme.onPrimary : scheme.primary,
+                            ),
+                          ),
                         ),
                         line(!isLast),
                       ],

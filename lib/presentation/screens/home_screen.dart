@@ -59,7 +59,7 @@ class HomeScreen extends StatelessWidget {
             children: [
               for (var i = 0; i < categories.length; i++)
                 CategoryTile(
-                  icon: categories[i].icon,
+                  number: i + 1,
                   title: categories[i].title(l),
                   subtitle: categories[i].subtitle(l),
                   trailingLabel: _stepCountLabel(context, settings, categories[i]),
@@ -79,11 +79,19 @@ class HomeScreen extends StatelessWidget {
     AppSettings settings,
     GuidanceCategory category,
   ) {
+    final l = context.l10n;
     final gender = settings.gender;
-    // Before a man/woman choice, a gender-specific count would be misleading.
-    if (gender == null && settings.content.hasGenderVariants(category)) return null;
-    final count = settings.content.stepsFor(category, gender ?? Gender.male).length;
-    return count == 0 ? null : context.l10n.stepsCount(count);
+    if (gender != null) {
+      final count = settings.content.stepsFor(category, gender).length;
+      return count == 0 ? null : l.stepsCount(count);
+    }
+    // No man/woman choice yet: one count if both agree, otherwise a range.
+    final male = settings.content.stepsFor(category, Gender.male).length;
+    final female = settings.content.stepsFor(category, Gender.female).length;
+    final lo = male < female ? male : female;
+    final hi = male < female ? female : male;
+    if (hi == 0) return null;
+    return lo == hi ? l.stepsCount(hi) : l.stepsCountRange(lo, hi);
   }
 }
 

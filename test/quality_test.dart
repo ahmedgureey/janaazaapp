@@ -82,7 +82,7 @@ void main() {
   });
 
   group('Home step counts', () {
-    testWidgets('no misleading count before the man/woman choice', (tester) async {
+    testWidgets('every stage shows a count; a range before the man/woman choice', (tester) async {
       final s = await _settings();
       await _pump(tester, s);
       final female = s.content.stepsFor(GuidanceCategory.ghusl, Gender.female).length;
@@ -90,12 +90,16 @@ void main() {
       expect(male == female, isFalse, reason: 'precondition: counts differ');
       CategoryTile tile(String title) =>
           tester.widget<CategoryTile>(find.widgetWithText(CategoryTile, title));
-      // Ghusl has gender variants → no count yet; preparation has none → count shown.
-      expect(tile('Maydhidda meydka').trailingLabel, isNull);
+      // Ghusl counts differ by gender → range until a choice is made.
+      final lo = male < female ? male : female, hi = male < female ? female : male;
+      expect(tile('Dhaqida meydka').trailingLabel, '$lo–$hi tallaabo');
+      for (final t in ['Kafanidda meydka', 'Salaadda janaasada', 'Aasidda meydka']) {
+        expect(tile(t).trailingLabel, isNotNull, reason: t);
+      }
       expect(tile('Marka qofku dhinto').trailingLabel, isNotNull);
       s.setGender(Gender.female);
       await tester.pumpAndSettle();
-      expect(tile('Maydhidda meydka').trailingLabel, '$female tallaabo');
+      expect(tile('Dhaqida meydka').trailingLabel, '$female tallaabo');
     });
   });
 

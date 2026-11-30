@@ -145,13 +145,13 @@ abstract class AppLocalizations {
   /// No description provided for @categoryGhuslTitle.
   ///
   /// In so, this message translates to:
-  /// **'Maydhidda meydka'**
+  /// **'Dhaqida meydka'**
   String get categoryGhuslTitle;
 
   /// No description provided for @categoryGhuslSubtitle.
   ///
   /// In so, this message translates to:
-  /// **'Sida meydka loo maydho'**
+  /// **'Sida loo dhaqo'**
   String get categoryGhuslSubtitle;
 
   /// No description provided for @categoryKafanTitle.
@@ -163,7 +163,7 @@ abstract class AppLocalizations {
   /// No description provided for @categoryKafanSubtitle.
   ///
   /// In so, this message translates to:
-  /// **'Sida meydka loo kafanto'**
+  /// **'Sida loo kafano'**
   String get categoryKafanSubtitle;
 
   /// No description provided for @categoryJanazahTitle.
@@ -175,7 +175,7 @@ abstract class AppLocalizations {
   /// No description provided for @categoryJanazahSubtitle.
   ///
   /// In so, this message translates to:
-  /// **'Sida loogu tukado meydka'**
+  /// **'Sida loogu tukado'**
   String get categoryJanazahSubtitle;
 
   /// No description provided for @categoryBurialTitle.
@@ -187,7 +187,7 @@ abstract class AppLocalizations {
   /// No description provided for @categoryBurialSubtitle.
   ///
   /// In so, this message translates to:
-  /// **'Sida meydka loo aaso'**
+  /// **'Sida loo aaso'**
   String get categoryBurialSubtitle;
 
   /// No description provided for @stepsCount.
@@ -195,6 +195,12 @@ abstract class AppLocalizations {
   /// In so, this message translates to:
   /// **'{count} tallaabo'**
   String stepsCount(int count);
+
+  /// No description provided for @stepsCountRange.
+  ///
+  /// In so, this message translates to:
+  /// **'{min}–{max} tallaabo'**
+  String stepsCountRange(int min, int max);
 
   /// No description provided for @genderSheetTitle.
   ///
@@ -445,7 +451,7 @@ abstract class AppLocalizations {
   /// No description provided for @categoryPreparationSubtitle.
   ///
   /// In so, this message translates to:
-  /// **'Waxa la sameeyo marka ugu horreysa'**
+  /// **'Waxa la sameeyo'**
   String get categoryPreparationSubtitle;
 
   /// No description provided for @statusDraft.

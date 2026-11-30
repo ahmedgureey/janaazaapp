@@ -90,7 +90,7 @@ void main() {
     await tester.pumpAndSettle();
     await _next(tester, s.content.stepsFor(GuidanceCategory.preparation, Gender.male).length - 1);
     await _scrollTo(tester, find.text('Qaybta xigta'));
-    await _tap(tester, find.text('Maydhidda meydka'));
+    await _tap(tester, find.text('Dhaqida meydka'));
     expect(find.byType(BottomSheet), findsNothing);
     expect(find.byType(StepViewerScreen), findsOneWidget);
     expect(find.text('Yaa maydha ninka?'), findsNothing); // step 1 shown first
@@ -142,7 +142,7 @@ void main() {
   testWidgets('store build (nothing approved): every stage opens a clear pending page', (tester) async {
     final s = await _settings(prefs: {'lastGender': 'male'}, reviewer: false);
     await _pump(tester, s);
-    for (final title in ['Marka qofku dhinto', 'Maydhidda meydka', 'Kafanidda meydka', 'Salaadda janaasada', 'Aasidda meydka']) {
+    for (final title in ['Marka qofku dhinto', 'Dhaqida meydka', 'Kafanidda meydka', 'Salaadda janaasada', 'Aasidda meydka']) {
       await _tap(tester, find.text(title));
       expect(find.text('Bilow'), findsNothing);
       await tester.pageBack();
@@ -246,7 +246,7 @@ void main() {
   testWidgets('step "who washes a man" also shows who washes a woman', (tester) async {
     final s = await _settings(prefs: {'lastGender': 'male'});
     await _pump(tester, s);
-    await _tap(tester, find.text('Maydhidda meydka'));
+    await _tap(tester, find.text('Dhaqida meydka'));
     await tester.tap(find.text('Bilow'));
     await tester.pumpAndSettle();
     await _next(tester, 1);

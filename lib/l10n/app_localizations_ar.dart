@@ -69,6 +69,11 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
+  String stepsCountRange(int min, int max) {
+    return '$min–$max خطوات';
+  }
+
+  @override
   String get genderSheetTitle => 'هل المتوفى رجل أم امرأة؟';
 
   @override

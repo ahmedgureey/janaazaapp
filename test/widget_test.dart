@@ -46,7 +46,7 @@ void main() {
       await _pump(tester, s, _sizes[1]);
       expect(s.language, AppLanguage.somali);
       expect(find.text('Assalaamu calaykum'), findsOneWidget);
-      expect(find.text('Maydhidda meydka'), findsOneWidget);
+      expect(find.text('Dhaqida meydka'), findsOneWidget);
       final dir = Directionality.of(tester.element(find.text('Assalaamu calaykum')));
       expect(dir, TextDirection.ltr);
     });
@@ -120,7 +120,7 @@ void main() {
     testWidgets('washing: Rag/Dumar on the list itself, no popup', (tester) async {
       final s = await _settings();
       await _pump(tester, s, _sizes[1]);
-      await _tapScrolled(tester, 'Maydhidda meydka');
+      await _tapScrolled(tester, 'Dhaqida meydka');
       await tester.pumpAndSettle();
       expect(find.byType(BottomSheet), findsNothing);
       expect(find.text('Meydku nin miyaa mise dumar?'), findsOneWidget);
@@ -138,7 +138,7 @@ void main() {
     testWidgets('step viewer shows content and compact bottom bar', (tester) async {
       final s = await _settings(extra: {'lastGender': 'male'});
       await _pump(tester, s, _sizes[1]);
-      await _tapScrolled(tester, 'Maydhidda meydka');
+      await _tapScrolled(tester, 'Dhaqida meydka');
       await tester.pumpAndSettle();
       await tester.tap(find.text('Bilow'));
       await tester.pumpAndSettle();
@@ -151,7 +151,7 @@ void main() {
     testWidgets('step shows graded references and expandable differences', (tester) async {
       final s = await _settings(extra: {'lastGender': 'male'});
       await _pump(tester, s, _sizes[2]);
-      await _tapScrolled(tester, 'Maydhidda meydka');
+      await _tapScrolled(tester, 'Dhaqida meydka');
       await tester.pumpAndSettle();
       await tester.tap(find.text('Bilow'));
       await tester.pumpAndSettle();
@@ -261,7 +261,7 @@ void main() {
     testWidgets('unapproved content is hidden; pending state shown', (tester) async {
       final s = await _settings(withSample: false, extra: {'lastGender': 'male'});
       await _pump(tester, s, _sizes[1]);
-      await _tapScrolled(tester, 'Maydhidda meydka');
+      await _tapScrolled(tester, 'Dhaqida meydka');
       await tester.pumpAndSettle();
       expect(find.text('Nuxurka waa la hubinayaa'), findsOneWidget);
     });

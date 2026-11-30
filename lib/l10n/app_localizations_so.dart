@@ -31,32 +31,37 @@ class AppLocalizationsSo extends AppLocalizations {
   String get homeSections => 'Dooro qaybta aad u baahan tahay';
 
   @override
-  String get categoryGhuslTitle => 'Maydhidda meydka';
+  String get categoryGhuslTitle => 'Dhaqida meydka';
 
   @override
-  String get categoryGhuslSubtitle => 'Sida meydka loo maydho';
+  String get categoryGhuslSubtitle => 'Sida loo dhaqo';
 
   @override
   String get categoryKafanTitle => 'Kafanidda meydka';
 
   @override
-  String get categoryKafanSubtitle => 'Sida meydka loo kafanto';
+  String get categoryKafanSubtitle => 'Sida loo kafano';
 
   @override
   String get categoryJanazahTitle => 'Salaadda janaasada';
 
   @override
-  String get categoryJanazahSubtitle => 'Sida loogu tukado meydka';
+  String get categoryJanazahSubtitle => 'Sida loogu tukado';
 
   @override
   String get categoryBurialTitle => 'Aasidda meydka';
 
   @override
-  String get categoryBurialSubtitle => 'Sida meydka loo aaso';
+  String get categoryBurialSubtitle => 'Sida loo aaso';
 
   @override
   String stepsCount(int count) {
     return '$count tallaabo';
+  }
+
+  @override
+  String stepsCountRange(int min, int max) {
+    return '$min–$max tallaabo';
   }
 
   @override
@@ -191,8 +196,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get categoryPreparationTitle => 'Marka qofku dhinto';
 
   @override
-  String get categoryPreparationSubtitle =>
-      'Waxa la sameeyo marka ugu horreysa';
+  String get categoryPreparationSubtitle => 'Waxa la sameeyo';
 
   @override
   String get statusDraft => 'Qabyo';

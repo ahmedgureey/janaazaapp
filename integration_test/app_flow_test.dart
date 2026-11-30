@@ -29,7 +29,7 @@ void main() {
     expect(find.text('Assalaamu calaykum'), findsOneWidget);
 
     // Open washing; choose woman if asked.
-    await tester.tap(find.text('Maydhidda meydka'));
+    await tester.tap(find.text('Dhaqida meydka'));
     await tester.pumpAndSettle();
     if (find.text('Haweeney').evaluate().isNotEmpty) {
       await tester.tap(find.text('Haweeney'));

@@ -7,18 +7,29 @@
   "navSettings": "Dejinta",
   "homeGreeting": "Assalaamu calaykum",
   "homeSections": "Dooro qaybta aad u baahan tahay",
-  "categoryGhuslTitle": "Maydhidda meydka",
-  "categoryGhuslSubtitle": "Sida meydka loo maydho",
+  "categoryGhuslTitle": "Dhaqida meydka",
+  "categoryGhuslSubtitle": "Sida loo dhaqo",
   "categoryKafanTitle": "Kafanidda meydka",
-  "categoryKafanSubtitle": "Sida meydka loo kafanto",
+  "categoryKafanSubtitle": "Sida loo kafano",
   "categoryJanazahTitle": "Salaadda janaasada",
-  "categoryJanazahSubtitle": "Sida loogu tukado meydka",
+  "categoryJanazahSubtitle": "Sida loogu tukado",
   "categoryBurialTitle": "Aasidda meydka",
-  "categoryBurialSubtitle": "Sida meydka loo aaso",
+  "categoryBurialSubtitle": "Sida loo aaso",
   "stepsCount": "{count} tallaabo",
   "@stepsCount": {
     "placeholders": {
       "count": {
+        "type": "int"
+      }
+    }
+  },
+  "stepsCountRange": "{min}–{max} tallaabo",
+  "@stepsCountRange": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
         "type": "int"
       }
     }
@@ -81,7 +92,7 @@
     }
   },
   "categoryPreparationTitle": "Marka qofku dhinto",
-  "categoryPreparationSubtitle": "Waxa la sameeyo marka ugu horreysa",
+  "categoryPreparationSubtitle": "Waxa la sameeyo",
   "statusDraft": "Qabyo",
   "statusPending": "Sugaya hubin",
   "statusVerified": "La hubiyay · lama ansixin",
