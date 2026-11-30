@@ -685,12 +685,12 @@
       "step_number": 5,
       "gender": "both",
       "title": {
-        "so": "Dhaq tiro kisi ah, biyo iyo sidir",
+        "so": "Dhaq tiro kisi ah, biyo iyo caleenta geedka sidri",
         "ar": "الغسل وترًا بماء وسدر",
         "en": "Wash an odd number of times with water and sidr"
       },
       "description": {
-        "so": "Hal dhaqid oo jidhka oo dhan gaarta ayaa waajib ah. Waxaa la jecel yahay in la dhaqo tiro kisi ah: saddex, shan ama in ka badan haddii loo baahdo. Waxaa la isticmaalaa biyo iyo sidir (caleen gob), dhaqidda u dambeysana kaafuur ayaa lagu daraa.",
+        "so": "Hal dhaqid oo jidhka oo dhan gaarta ayaa waajib ah. Waxaa la jecel yahay in la dhaqo tiro kisi ah: saddex, shan ama in ka badan haddii loo baahdo. Waxaa la isticmaalaa biyo iyo caleenta geedka sidri, dhaqidda u dambeysana kaafuur ayaa lagu daraa.",
         "ar": "الواجب غسلة واحدة تعمّ البدن، ويُستحب الغسل وترًا ثلاثًا أو خمسًا أو أكثر عند الحاجة، بماء وسدر، ويُجعل في الأخيرة كافور.",
         "en": "One wash covering the whole body is obligatory. It is recommended to wash an odd number of times — three, five or more if needed — with water and sidr (lote leaves), adding camphor to the last wash."
       },
@@ -829,7 +829,7 @@
         "en": "Special cases: pilgrim in ihram and martyr"
       },
       "description": {
-        "so": "Qofka ku dhinta ihraam waxaa lagu dhaqaa biyo iyo sidir, lama barfuuneeyo, madaxana lama daboolo. Shahiidka dagaalka lama dhaqo, waxaana lagu aasaa dhiigiisa.",
+        "so": "Qofka ku dhinta ihraam waxaa lagu dhaqaa biyo iyo caleenta geedka sidri, lama barfuuneeyo, madaxana lama daboolo. Shahiidka dagaalka lama dhaqo, waxaana lagu aasaa dhiigiisa.",
         "ar": "المحرم إذا مات يُغسَّل بماء وسدر، ولا يُطيَّب ولا يُغطّى رأسه. وشهيد المعركة لا يُغسَّل ويُدفن بدمائه.",
         "en": "A person who dies in ihram is washed with water and sidr, is not perfumed, and the head is not covered. A martyr killed in battle is not washed and is buried in his blood."
       },
@@ -1308,7 +1308,7 @@
         "en": "Ruling and virtue of the prayer"
       },
       "description": {
-        "so": "Salaadda janaasadu waa farad kifaaya. Qofka ka qayb gala ilaa lagu tukado wuxuu helaa hal qiiraad, qofka sii joogana ilaa la aaso wuxuu helaa laba qiiraad.",
+        "so": "Salaadda janaasadu waa farad kifaaya. Qofka ka qayb gala ilaa lagu tukado wuxuu helaa hal qiiraad (ajar u dhigma buurta Uxud), qofka sii joogana ilaa la aaso wuxuu helaa laba qiiraad (ajar u dhigma laba buurood oo waaweyn).",
         "ar": "صلاة الجنازة فرض كفاية. ومن شهدها حتى يُصلّى عليها فله قيراط، ومن شهدها حتى تُدفن فله قيراطان.",
         "en": "The funeral prayer is a communal obligation. Whoever attends until the prayer receives one qirat of reward, and whoever stays until the burial receives two."
       },

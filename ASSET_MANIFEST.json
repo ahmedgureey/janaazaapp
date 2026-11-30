@@ -103,12 +103,12 @@
         "ghusl.odd_washes"
       ],
       "caption": {
-        "so": "Biyo, sidir iyo kaafuur. Dhaq tiro kisi ah: saddex, shan ama in ka badan.",
+        "so": "Biyo, caleenta geedka sidri iyo kaafuur. Dhaq tiro kisi ah: saddex, shan ama in ka badan.",
         "ar": "ماء وسدر وكافور، والغسل وترًا: ثلاثًا أو خمسًا أو أكثر.",
         "en": "Water, sidr and camphor. Wash an odd number of times: three, five or more."
       },
       "alt": {
-        "so": "Weel biyo ah, baaquli caleen sidir ah, weel yar oo kaafuur ah, iyo laba saf oo dhibco ah: saddex iyo shan.",
+        "so": "Weel biyo ah, baaquli caleenta geedka sidri ah, weel yar oo kaafuur ah, iyo laba saf oo dhibco ah: saddex iyo shan.",
         "ar": "إبريق ماء ووعاء أوراق سدر وإناء صغير للكافور، وصفّان من النقاط: ثلاث وخمس.",
         "en": "A water jug, a bowl of sidr leaves, a small jar of camphor, and two rows of dots: three and five."
       },
@@ -355,7 +355,7 @@
         "janazah.position.male"
       ],
       "caption": {
-        "so": "Imaamku wuxuu ka istaagaa madaxa ninka; jamaacadu waxay ka dambeeyaan iyagoo qibladda u jeeda.",
+        "so": "Imaamku wuxuu ka istaagaa madaxa ninka; jamaacadu way ka dambeeyaan iyagoo qibladda u jeeda.",
         "ar": "يقف الإمام عند رأس الرجل، والمصلّون خلفه مستقبلين القبلة.",
         "en": "The imam stands level with the man's head; the congregation stands behind, facing the qiblah."
       },
@@ -391,7 +391,7 @@
         "janazah.position.female"
       ],
       "caption": {
-        "so": "Imaamku wuxuu ka istaagaa dhexda haweeneyda; jamaacadu waxay ka dambeeyaan iyagoo qibladda u jeeda.",
+        "so": "Imaamku wuxuu ka istaagaa dhexda haweeneyda; jamaacadu way ka dambeeyaan iyagoo qibladda u jeeda.",
         "ar": "يقف الإمام عند وسط المرأة، والمصلّون خلفه مستقبلين القبلة.",
         "en": "The imam stands level with the woman's middle; the congregation stands behind, facing the qiblah."
       },
