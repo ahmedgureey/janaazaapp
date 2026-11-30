@@ -93,8 +93,8 @@ void main() {
     await _tap(tester, find.text('Dhaqida meydka'));
     expect(find.byType(BottomSheet), findsNothing);
     expect(find.byType(StepViewerScreen), findsOneWidget);
-    expect(find.text('Yaa maydha ninka?'), findsNothing); // step 1 shown first
-    expect(find.text('Xukunka maydhidda meydka'), findsOneWidget);
+    expect(find.text('Yaa dhaqa ninka?'), findsNothing); // step 1 shown first
+    expect(find.text('Xukunka dhaqidda meydka'), findsOneWidget);
   });
 
   testWidgets('burial is the last stage: no next-stage link', (tester) async {
@@ -250,9 +250,9 @@ void main() {
     await tester.tap(find.text('Bilow'));
     await tester.pumpAndSettle();
     await _next(tester, 1);
-    expect(find.text('Yaa maydha ninka?'), findsOneWidget);
+    expect(find.text('Yaa dhaqa ninka?'), findsOneWidget);
     await _scrollTo(tester, find.text('Haddii ay haweeney tahay'));
-    expect(find.text('Yaa maydha haweeneyda?'), findsOneWidget);
+    expect(find.text('Yaa dhaqa haweeneyda?'), findsOneWidget);
   });
 
   testWidgets('stage list shows where men and women differ, side by side', (tester) async {

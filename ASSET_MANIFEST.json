@@ -36,7 +36,7 @@
         "en": "The deceased stays fully covered, the private area under an extra cloth, in a screened place."
       },
       "alt": {
-        "so": "Sawir sare: miis maydhid ah oo meyd maro ku daboolan saaran yahay, maro kale oo dhexda saaran, laba darbi oo qarinaya.",
+        "so": "Sawir sare: miis dhaqid ah oo meyd maro ku daboolan saaran yahay, maro kale oo dhexda saaran, laba darbi oo qarinaya.",
         "ar": "منظر علوي: طاولة غسل عليها ميت مغطى بثوب، وثوب آخر على وسطه، وساتران على الجانبين.",
         "en": "Top view: a washing table with a fully covered form, an extra cloth across the middle, and privacy screens on both sides."
       },
@@ -103,7 +103,7 @@
         "ghusl.odd_washes"
       ],
       "caption": {
-        "so": "Biyo, sidir iyo kaafuur. Maydh tiro kisi ah: saddex, shan ama in ka badan.",
+        "so": "Biyo, sidir iyo kaafuur. Dhaq tiro kisi ah: saddex, shan ama in ka badan.",
         "ar": "ماء وسدر وكافور، والغسل وترًا: ثلاثًا أو خمسًا أو أكثر.",
         "en": "Water, sidr and camphor. Wash an odd number of times: three, five or more."
       },

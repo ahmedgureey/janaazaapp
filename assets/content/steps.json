@@ -93,7 +93,7 @@
         "en": "Cover the body with a cloth"
       },
       "description": {
-        "so": "Jidhka meydka oo dhan ku dabool maro nadiif ah ilaa laga maydhayo.",
+        "so": "Jidhka meydka oo dhan ku dabool maro nadiif ah ilaa laga dhaqayo.",
         "ar": "يُغطّى بدن الميت كله بثوب إلى أن يُغسَّل.",
         "en": "Cover the whole body with a clean cloth until it is washed."
       },
@@ -296,12 +296,12 @@
       "step_number": 1,
       "gender": "both",
       "title": {
-        "so": "Xukunka maydhidda meydka",
+        "so": "Xukunka dhaqidda meydka",
         "ar": "حكم غسل الميت",
         "en": "The ruling on washing the deceased"
       },
       "description": {
-        "so": "Maydhidda meydka muslimka ah waa waajib bulsheed (farad kifaaya) sida ay qabaan inta badan culimada. Haddii qaar sameeyaan, kuwa kale dembi kama saarna. Shahiidka dagaalka ku dhinta lama maydho.",
+        "so": "Dhaqidda meydka muslimka ah waa waajib bulsheed (farad kifaaya) sida ay qabaan inta badan culimada. Haddii qaar sameeyaan, kuwa kale dembi kama saarna. Shahiidka dagaalka ku dhintay lama dhaqo.",
         "ar": "غسل الميت المسلم فرض كفاية عند جمهور العلماء، إذا قام به بعضهم سقط الإثم عن الباقين. والشهيد في المعركة لا يُغسَّل.",
         "en": "Washing a deceased Muslim is a communal obligation (fard kifayah) according to the majority of scholars: if some fulfil it, the rest are free of sin. A martyr killed in battle is not washed."
       },
@@ -334,7 +334,7 @@
       ],
       "differences": {
         "summary": {
-          "so": "Culimadu waxay isku raacsan yihiin in la maydho meydka, laakiin xukunkiisa way ku kala duwan yihiin.",
+          "so": "Culimadu waxay isku raacsan yihiin in la dhaqo meydka, laakiin xukunkiisa way ku kala duwan yihiin.",
           "ar": "اتفق العلماء على مشروعية غسل الميت، واختلفوا في حكمه.",
           "en": "Scholars agree that washing the deceased is prescribed, but differ on its exact ruling."
         },
@@ -386,12 +386,12 @@
       "step_number": 2,
       "gender": "male",
       "title": {
-        "so": "Yaa maydha ninka?",
+        "so": "Yaa dhaqa ninka?",
         "ar": "من يغسّل الرجل؟",
         "en": "Who washes a man?"
       },
       "description": {
-        "so": "Ninka waxaa maydha rag. Xaaskiisu way maydhi kartaa ninkeeda.",
+        "so": "Ninka waxaa dhaqa rag. Xaaskiisu way dhaqi kartaa ninkeeda.",
         "ar": "يغسّل الرجلَ الرجالُ، ويجوز للزوجة أن تغسّل زوجها.",
         "en": "A man is washed by men. A wife may wash her husband."
       },
@@ -426,7 +426,7 @@
       ],
       "differences": {
         "summary": {
-          "so": "In xaasku maydho ninkeeda waa la isku raacsan yahay.",
+          "so": "In xaasku dhaqo ninkeeda waa la isku raacsan yahay.",
           "ar": "تغسيل الزوجة زوجها جائز باتفاق.",
           "en": "A wife washing her husband is agreed upon."
         },
@@ -455,12 +455,12 @@
       "step_number": 2,
       "gender": "female",
       "title": {
-        "so": "Yaa maydha haweeneyda?",
+        "so": "Yaa dhaqa haweeneyda?",
         "ar": "من يغسّل المرأة؟",
         "en": "Who washes a woman?"
       },
       "description": {
-        "so": "Haweeneyda waxaa maydha dumar. Nebigu (scw) wuxuu dumarka u sheegay sida loo maydho gabadhiisa. Culimadu way ku kala duwan yihiin in ninku maydhi karo xaaskiisa.",
+        "so": "Haweeneyda waxaa dhaqa dumar. Nebigu (scw) wuxuu dumarka u sheegay sida loo dhaqo gabadhiisa. Culimadu way ku kala duwan yihiin in ninku dhaqi karo xaaskiisa.",
         "ar": "تغسّل المرأةَ النساءُ، وقد علّم النبي ﷺ النساء كيف يغسّلن ابنته. واختلف العلماء في تغسيل الزوج زوجته.",
         "en": "A woman is washed by women; the Prophet ﷺ instructed women how to wash his daughter. Scholars differ on whether a husband may wash his wife."
       },
@@ -481,7 +481,7 @@
       ],
       "differences": {
         "summary": {
-          "so": "Ninku ma maydhi karaa xaaskiisa?",
+          "so": "Ninku ma dhaqi karaa xaaskiisa?",
           "ar": "هل يغسّل الزوج زوجته؟",
           "en": "May a husband wash his wife?"
         },
@@ -545,7 +545,7 @@
         "en": "Privacy and gentleness"
       },
       "description": {
-        "so": "Cawrada meydka waa la asturaa inta lagu jiro maydhidda, waxaana la maamulaa si tartiib ah oo xushmad leh. Lafta meydka in la jebiyo waxay la mid tahay in la jebiyo isagoo nool.",
+        "so": "Cawrada meydka waa la asturaa inta lagu jiro dhaqidda, waxaana la maamulaa si tartiib ah oo xushmad leh. Lafta meydka in la jebiyo waxay la mid tahay in la jebiyo isagoo nool.",
         "ar": "تُستر عورة الميت أثناء الغسل، ويُعامَل برفق واحترام، فإن كسر عظم الميت ككسره حيًّا.",
         "en": "The deceased's private parts are kept covered during washing, and the body is handled gently and respectfully: breaking the bone of a dead person is like breaking it while alive."
       },
@@ -599,7 +599,7 @@
         "en": "Begin with the right side and the places of wudu"
       },
       "description": {
-        "so": "Maydhidda waxaa laga bilaabaa dhinaca midig iyo xubnaha weysada.",
+        "so": "Dhaqidda waxaa laga bilaabaa dhinaca midig iyo xubnaha weysada.",
         "ar": "يُبدأ في الغسل بالميامن ومواضع الوضوء.",
         "en": "Begin the washing with the right side and the parts washed in wudu."
       },
@@ -685,12 +685,12 @@
       "step_number": 5,
       "gender": "both",
       "title": {
-        "so": "Maydh tiro kisi ah, biyo iyo sidir",
+        "so": "Dhaq tiro kisi ah, biyo iyo sidir",
         "ar": "الغسل وترًا بماء وسدر",
         "en": "Wash an odd number of times with water and sidr"
       },
       "description": {
-        "so": "Hal maydhid oo jidhka oo dhan gaarta ayaa waajib ah. Waxaa la jecel yahay in la maydho tiro kisi ah: saddex, shan ama in ka badan haddii loo baahdo. Waxaa la isticmaalaa biyo iyo sidir (caleen gob), maydhidda u dambeysana kaafuur ayaa lagu daraa.",
+        "so": "Hal dhaqid oo jidhka oo dhan gaarta ayaa waajib ah. Waxaa la jecel yahay in la dhaqo tiro kisi ah: saddex, shan ama in ka badan haddii loo baahdo. Waxaa la isticmaalaa biyo iyo sidir (caleen gob), dhaqidda u dambeysana kaafuur ayaa lagu daraa.",
         "ar": "الواجب غسلة واحدة تعمّ البدن، ويُستحب الغسل وترًا ثلاثًا أو خمسًا أو أكثر عند الحاجة، بماء وسدر، ويُجعل في الأخيرة كافور.",
         "en": "One wash covering the whole body is obligatory. It is recommended to wash an odd number of times — three, five or more if needed — with water and sidr (lote leaves), adding camphor to the last wash."
       },
@@ -829,7 +829,7 @@
         "en": "Special cases: pilgrim in ihram and martyr"
       },
       "description": {
-        "so": "Qofka ku dhinta ihraam waxaa lagu maydhaa biyo iyo sidir, lama barfuuneeyo, madaxana lama daboolo. Shahiidka dagaalka lama maydho, waxaana lagu aasaa dhiigiisa.",
+        "so": "Qofka ku dhinta ihraam waxaa lagu dhaqaa biyo iyo sidir, lama barfuuneeyo, madaxana lama daboolo. Shahiidka dagaalka lama dhaqo, waxaana lagu aasaa dhiigiisa.",
         "ar": "المحرم إذا مات يُغسَّل بماء وسدر، ولا يُطيَّب ولا يُغطّى رأسه. وشهيد المعركة لا يُغسَّل ويُدفن بدمائه.",
         "en": "A person who dies in ihram is washed with water and sidr, is not perfumed, and the head is not covered. A martyr killed in battle is not washed and is buried in his blood."
       },
@@ -1257,7 +1257,7 @@
         "en": "Perfuming the deceased"
       },
       "description": {
-        "so": "Kaafuur ayaa lagu daraa maydhidda u dambeysa, meydkana waa la barfuuneeyaa, marka laga reebo qofka ku dhintay ihraam.",
+        "so": "Kaafuur ayaa lagu daraa dhaqidda u dambeysa, meydkana waa la barfuuneeyaa, marka laga reebo qofka ku dhintay ihraam.",
         "ar": "يُجعل الكافور في الغسلة الأخيرة ويُطيَّب الميت، إلا المحرم فلا يُطيَّب.",
         "en": "Camphor is added to the last wash and the deceased is perfumed, except a person who died in ihram, who is not perfumed."
       },

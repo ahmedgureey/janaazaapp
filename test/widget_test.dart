@@ -124,15 +124,15 @@ void main() {
       await tester.pumpAndSettle();
       expect(find.byType(BottomSheet), findsNothing);
       expect(find.text('Meydku nin miyaa mise dumar?'), findsOneWidget);
-      expect(find.text('Yaa maydha ninka?'), findsOneWidget); // default: man
+      expect(find.text('Yaa dhaqa ninka?'), findsOneWidget); // default: man
       await tester.tap(find.text('Dumar'));
       await tester.pumpAndSettle();
       expect(s.gender, Gender.female);
-      expect(find.text('Yaa maydha haweeneyda?'), findsOneWidget);
+      expect(find.text('Yaa dhaqa haweeneyda?'), findsOneWidget);
       expect(find.text('Bilow'), findsOneWidget);
       // Bottom action bar must stay compact and the step list visible.
       expect(tester.getSize(find.byType(FilledButton)).height, lessThan(80));
-      expect(find.text('Xukunka maydhidda meydka'), findsOneWidget);
+      expect(find.text('Xukunka dhaqidda meydka'), findsOneWidget);
     });
 
     testWidgets('step viewer shows content and compact bottom bar', (tester) async {
@@ -142,7 +142,7 @@ void main() {
       await tester.pumpAndSettle();
       await tester.tap(find.text('Bilow'));
       await tester.pumpAndSettle();
-      expect(find.text('Xukunka maydhidda meydka'), findsOneWidget);
+      expect(find.text('Xukunka dhaqidda meydka'), findsOneWidget);
       expect(find.text('Sugaya hubin'), findsNothing); // review status not shown
       expect(find.text('Farad kifaaya'), findsOneWidget);
       expect(tester.getSize(find.byType(FilledButton)).height, lessThan(80));
