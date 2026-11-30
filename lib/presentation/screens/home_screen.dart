@@ -63,6 +63,7 @@ class HomeScreen extends StatelessWidget {
                   title: categories[i].title(l),
                   subtitle: categories[i].subtitle(l),
                   trailingLabel: _stepCountLabel(context, settings, categories[i]),
+                  isCurrent: categories[i] == settings.currentStage,
                   isFirst: i == 0,
                   isLast: i == categories.length - 1,
                   onTap: () => openCategory(context, categories[i]),

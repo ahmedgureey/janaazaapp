@@ -101,6 +101,23 @@ void main() {
       await tester.pumpAndSettle();
       expect(tile('Dhaqida meydka').trailingLabel, '$female tallaabo');
     });
+
+    testWidgets('the opened stage is highlighted; a new launch starts at 1', (tester) async {
+      final s = await _settings();
+      await _pump(tester, s);
+      CategoryTile tile(String title) =>
+          tester.widget<CategoryTile>(find.widgetWithText(CategoryTile, title));
+      expect(tile('Marka qofku dhinto').isCurrent, isTrue);
+      expect(tile('Dhaqida meydka').isCurrent, isFalse);
+      await tester.tap(find.text('Dhaqida meydka'));
+      await tester.pumpAndSettle();
+      await tester.pageBack();
+      await tester.pumpAndSettle();
+      expect(tile('Dhaqida meydka').isCurrent, isTrue);
+      expect(tile('Marka qofku dhinto').isCurrent, isFalse);
+      // Not persisted: a fresh settings object (app restart) is back at 1.
+      expect((await _settings()).currentStage, GuidanceCategory.values.first);
+    });
   });
 
   group('Robustness', () {

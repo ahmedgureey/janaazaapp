@@ -10,7 +10,7 @@ class AppLocalizationsEn extends AppLocalizations {
   AppLocalizationsEn([String locale = 'en']) : super(locale);
 
   @override
-  String get appName => 'Hagaha Janazo';
+  String get appName => 'Hage Janaazo';
 
   @override
   String get appTagline => 'Step-by-step funeral guidance';
@@ -181,7 +181,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get aboutBody =>
-      'Hagaha Janazo is a free guide that helps families and volunteers prepare a funeral, step by step.';
+      'Hage Janaazo is a free guide that helps families and volunteers prepare a funeral, step by step.';
 
   @override
   String get disclaimerTitle => 'Disclaimer';

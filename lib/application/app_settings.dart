@@ -74,6 +74,17 @@ class AppSettings extends ChangeNotifier {
     _prefs.setLastGender(g);
     notifyListeners();
   }
+
+  /// The stage highlighted on Home: the last one the user opened. Kept in
+  /// memory only, so every app launch starts again at the first stage.
+  GuidanceCategory _currentStage = GuidanceCategory.values.first;
+  GuidanceCategory get currentStage => _currentStage;
+
+  void setCurrentStage(GuidanceCategory c) {
+    if (c == _currentStage) return;
+    _currentStage = c;
+    notifyListeners();
+  }
 }
 
 class AppScope extends InheritedNotifier<AppSettings> {

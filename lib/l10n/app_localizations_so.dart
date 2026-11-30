@@ -10,7 +10,7 @@ class AppLocalizationsSo extends AppLocalizations {
   AppLocalizationsSo([String locale = 'so']) : super(locale);
 
   @override
-  String get appName => 'Hagaha Janazo';
+  String get appName => 'Hage Janaazo';
 
   @override
   String get appTagline => 'Hagaha diyaarinta janaasada';
@@ -175,7 +175,7 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get aboutBody =>
-      'Hagaha Janazo waa hage bilaash ah oo qoysaska iyo mutadawiciinta ku caawiya diyaarinta janaasada, tallaabo-tallaabo.';
+      'Hage Janaazo waa hage bilaash ah oo qoysaska iyo mutadawiciinta ku caawiya diyaarinta janaasada, tallaabo-tallaabo.';
 
   @override
   String get disclaimerTitle => 'Ogeysiis';

@@ -16,12 +16,16 @@ class CategoryTile extends StatelessWidget {
     required this.subtitle,
     required this.onTap,
     this.trailingLabel,
+    this.isCurrent = false,
     this.isFirst = false,
     this.isLast = false,
   });
 
   /// Stage number shown in the timeline node (1-based).
   final int number;
+
+  /// The stage the user is on: its number circle is filled.
+  final bool isCurrent;
   final String title;
   final String subtitle;
   final String? trailingLabel;
@@ -59,13 +63,13 @@ class CategoryTile extends StatelessWidget {
                     child: Column(
                       children: [
                         line(!isFirst),
-                        // First stage is filled; the rest are outlined.
+                        // Current stage is filled; the rest are outlined.
                         Container(
                           width: _node,
                           height: _node,
                           alignment: Alignment.center,
                           decoration: BoxDecoration(
-                            color: isFirst ? scheme.primary : scheme.surface,
+                            color: isCurrent ? scheme.primary : scheme.surface,
                             shape: BoxShape.circle,
                             border: Border.all(color: scheme.primary, width: 2),
                           ),
@@ -73,7 +77,7 @@ class CategoryTile extends StatelessWidget {
                             '$number',
                             style: t.titleMedium?.copyWith(
                               fontWeight: FontWeight.w700,
-                              color: isFirst ? scheme.onPrimary : scheme.primary,
+                              color: isCurrent ? scheme.onPrimary : scheme.primary,
                             ),
                           ),
                         ),

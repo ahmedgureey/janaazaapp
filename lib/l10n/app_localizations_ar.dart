@@ -10,7 +10,7 @@ class AppLocalizationsAr extends AppLocalizations {
   AppLocalizationsAr([String locale = 'ar']) : super(locale);
 
   @override
-  String get appName => 'Hagaha Janazo';
+  String get appName => 'Hage Janaazo';
 
   @override
   String get appTagline => 'دَلِيلُ تَجْهِيزِ الْجَنَازَةِ خُطْوَةً بِخُطْوَةٍ';
@@ -186,7 +186,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get aboutBody =>
-      'تَطْبِيقُ Hagaha Janazo دَلِيلٌ مَجَّانِيٌّ يُسَاعِدُ الْأُسَرَ وَالْمُتَطَوِّعِينَ عَلَى تَجْهِيزِ الْجَنَازَةِ خُطْوَةً بِخُطْوَةٍ.';
+      'تَطْبِيقُ Hage Janaazo دَلِيلٌ مَجَّانِيٌّ يُسَاعِدُ الْأُسَرَ وَالْمُتَطَوِّعِينَ عَلَى تَجْهِيزِ الْجَنَازَةِ خُطْوَةً بِخُطْوَةٍ.';
 
   @override
   String get disclaimerTitle => 'تَنْبِيهٌ';

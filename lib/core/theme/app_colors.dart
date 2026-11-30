@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-/// Brand palette for Hagaha Janazo.
+/// Brand palette for Hage Janaazo.
 ///
 /// Calm, respectful tones: a deep green as the primary brand colour,
 /// a warm off-white background and a restrained sand/gold accent.

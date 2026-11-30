@@ -34,6 +34,7 @@ Future<void> openCategory(
   bool continueJourney = false,
 }) async {
   final settings = AppScope.read(context);
+  settings.setCurrentStage(category);
   final nav = Navigator.of(context);
   final list = MaterialPageRoute<void>(builder: (_) => CategoryOverviewScreen(category: category));
   if (!continueJourney) {

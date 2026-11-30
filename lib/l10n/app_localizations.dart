@@ -103,7 +103,7 @@ abstract class AppLocalizations {
   /// No description provided for @appName.
   ///
   /// In so, this message translates to:
-  /// **'Hagaha Janazo'**
+  /// **'Hage Janaazo'**
   String get appName;
 
   /// No description provided for @appTagline.
@@ -415,7 +415,7 @@ abstract class AppLocalizations {
   /// No description provided for @aboutBody.
   ///
   /// In so, this message translates to:
-  /// **'Hagaha Janazo waa hage bilaash ah oo qoysaska iyo mutadawiciinta ku caawiya diyaarinta janaasada, tallaabo-tallaabo.'**
+  /// **'Hage Janaazo waa hage bilaash ah oo qoysaska iyo mutadawiciinta ku caawiya diyaarinta janaasada, tallaabo-tallaabo.'**
   String get aboutBody;
 
   /// No description provided for @disclaimerTitle.
