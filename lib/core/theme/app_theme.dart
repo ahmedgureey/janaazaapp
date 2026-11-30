@@ -8,12 +8,13 @@ import 'app_typography.dart';
 /// Builds the light and dark [ThemeData] from the design tokens.
 /// All component styling lives here so screens stay free of hardcoded styles.
 abstract final class AppTheme {
-  static ThemeData light() => _build(AppColors.lightScheme);
-  static ThemeData dark() => _build(AppColors.darkScheme);
+  /// [arabic]: taller lines and the Arabic font fallback for vocalized text.
+  static ThemeData light({bool arabic = false}) => _build(AppColors.lightScheme, arabic);
+  static ThemeData dark({bool arabic = false}) => _build(AppColors.darkScheme, arabic);
 
-  static ThemeData _build(ColorScheme scheme) {
+  static ThemeData _build(ColorScheme scheme, bool arabic) {
     final background = AppColors.backgroundFor(scheme.brightness);
-    final text = AppTypography.textTheme(scheme.onSurface, scheme.onSurfaceVariant);
+    final text = AppTypography.textTheme(scheme.onSurface, scheme.onSurfaceVariant, arabic: arabic);
 
     return ThemeData(
       useMaterial3: true,

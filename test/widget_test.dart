@@ -54,8 +54,8 @@ void main() {
     testWidgets('Arabic is RTL', (tester) async {
       final s = await _settings(locale: 'ar');
       await _pump(tester, s, _sizes[1]);
-      expect(find.text('غسل الميت'), findsOneWidget);
-      final dir = Directionality.of(tester.element(find.text('غسل الميت')));
+      expect(find.text('غُسْلُ الْمَيِّتِ'), findsOneWidget);
+      final dir = Directionality.of(tester.element(find.text('غُسْلُ الْمَيِّتِ')));
       expect(dir, TextDirection.rtl);
     });
 

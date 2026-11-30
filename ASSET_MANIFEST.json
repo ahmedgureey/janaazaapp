@@ -32,12 +32,12 @@
       ],
       "caption": {
         "so": "Meydka oo dhan waa la daboolaa; cawrada maro gaar ah ayaa lagu asturaa, meeshuna waa qarsoon tahay.",
-        "ar": "يُغطّى الميت كله وتُستر عورته بثوب، ويكون المكان مستورًا.",
+        "ar": "يُغَطَّى الْمَيِّتُ كُلُّهُ وَتُسْتَرُ عَوْرَتُهُ بِثَوْبٍ، وَيَكُونُ الْمَكَانُ مَسْتُورًا.",
         "en": "The deceased stays fully covered, the private area under an extra cloth, in a screened place."
       },
       "alt": {
         "so": "Sawir sare: miis dhaqid ah oo meyd maro ku daboolan saaran yahay, maro kale oo dhexda saaran, laba darbi oo qarinaya.",
-        "ar": "منظر علوي: طاولة غسل عليها ميت مغطى بثوب، وثوب آخر على وسطه، وساتران على الجانبين.",
+        "ar": "مَنْظَرٌ عُلْوِيٌّ: طَاوِلَةُ غُسْلٍ عَلَيْهَا مَيِّتٌ مُغَطًّى بِثَوْبٍ، وَثَوْبٌ آخَرُ عَلَى وَسَطِهِ، وَسَاتِرَانِ عَلَى الْجَانِبَيْنِ.",
         "en": "Top view: a washing table with a fully covered form, an extra cloth across the middle, and privacy screens on both sides."
       },
       "status": "draft",
@@ -68,12 +68,12 @@
       ],
       "caption": {
         "so": "Ka bilow dhinaca midig iyo xubnaha weysada.",
-        "ar": "ابدأ بالميامن ومواضع الوضوء.",
+        "ar": "ابْدَأْ بِالْمَيَامِنِ وَمَوَاضِعِ الْوُضُوءِ.",
         "en": "Begin with the right side and the places of wudu."
       },
       "alt": {
         "so": "Sawir sare: meyd daboolan oo dhinaciisa midig la muujiyay, tilmaamo yaryar oo xubnaha weysada ah, iyo fallaar muujinaysa bilowga.",
-        "ar": "منظر علوي: ميت مغطى مع إبراز جانبه الأيمن وعلامات صغيرة لمواضع الوضوء وسهم يبيّن البداية.",
+        "ar": "مَنْظَرٌ عُلْوِيٌّ: مَيِّتٌ مُغَطًّى مَعَ إِبْرَازِ جَانِبِهِ الْأَيْمَنِ، وَعَلَامَاتٌ صَغِيرَةٌ لِمَوَاضِعِ الْوُضُوءِ، وَسَهْمٌ يُبَيِّنُ الْبِدَايَةَ.",
         "en": "Top view: a covered form with its right side highlighted, small markers at the places of wudu, and an arrow showing where to begin."
       },
       "status": "pending_verification",
@@ -104,12 +104,12 @@
       ],
       "caption": {
         "so": "Biyo, caleenta geedka sidri iyo kaafuur. Dhaq tiro kisi ah: saddex, shan ama in ka badan.",
-        "ar": "ماء وسدر وكافور، والغسل وترًا: ثلاثًا أو خمسًا أو أكثر.",
+        "ar": "مَاءٌ وَسِدْرٌ وَكَافُورٌ، وَالْغُسْلُ وِتْرًا: ثَلَاثًا أَوْ خَمْسًا أَوْ أَكْثَرَ.",
         "en": "Water, sidr and camphor. Wash an odd number of times: three, five or more."
       },
       "alt": {
         "so": "Weel biyo ah, baaquli caleenta geedka sidri ah, weel yar oo kaafuur ah, iyo laba saf oo dhibco ah: saddex iyo shan.",
-        "ar": "إبريق ماء ووعاء أوراق سدر وإناء صغير للكافور، وصفّان من النقاط: ثلاث وخمس.",
+        "ar": "إِبْرِيقُ مَاءٍ وَوِعَاءُ أَوْرَاقِ سِدْرٍ وَإِنَاءٌ صَغِيرٌ لِلْكَافُورِ، وَصَفَّانِ مِنَ النِّقَاطِ: ثَلَاثٌ وَخَمْسٌ.",
         "en": "A water jug, a bowl of sidr leaves, a small jar of camphor, and two rows of dots: three and five."
       },
       "status": "pending_verification",
@@ -140,12 +140,12 @@
       ],
       "caption": {
         "so": "Timaha haweeneyda saddex tidcood ayaa loo tidcaa, gadaasheedana la dhigaa.",
-        "ar": "يُضفر شعر المرأة ثلاثة قرون ويُلقى خلفها.",
+        "ar": "يُضْفَرُ شَعْرُ الْمَرْأَةِ ثَلَاثَةَ قُرُونٍ وَيُلْقَى خَلْفَهَا.",
         "en": "A woman's hair is braided into three braids and placed behind her."
       },
       "alt": {
         "so": "Calaamad madax oo aan weji lahayn iyo saddex tidcood oo gadaal u dhacaya.",
-        "ar": "رسم رمزي لرأس بلا ملامح وثلاث ضفائر خلفه.",
+        "ar": "رَسْمٌ رَمْزِيٌّ لِرَأْسٍ بِلَا مَلَامِحَ وَثَلَاثِ ضَفَائِرَ خَلْفَهُ.",
         "en": "A symbolic head with no features and three braids falling behind it."
       },
       "status": "pending_verification",
@@ -176,12 +176,12 @@
       ],
       "caption": {
         "so": "Ugu yaraan: hal maro oo jidhka oo dhan qarisa.",
-        "ar": "أقل الكفن: ثوب واحد يستر جميع البدن.",
+        "ar": "أَقَلُّ الْكَفَنِ: ثَوْبٌ وَاحِدٌ يَسْتُرُ جَمِيعَ الْبَدَنِ.",
         "en": "The minimum: one cloth covering the whole body."
       },
       "alt": {
         "so": "Maro hal ah oo la fidiyay iyo meyd daboolan oo dushiisa saaran, kadib fallaar iyo meydka oo gebi ahaanba lagu duuduubay.",
-        "ar": "ثوب واحد مبسوط عليه ميت مغطى، ثم سهم، ثم الميت ملفوف بالكامل.",
+        "ar": "ثَوْبٌ وَاحِدٌ مَبْسُوطٌ عَلَيْهِ مَيِّتٌ مُغَطًّى، ثُمَّ سَهْمٌ، ثُمَّ الْمَيِّتُ مَلْفُوفٌ بِالْكَامِلِ.",
         "en": "One spread cloth with a covered form on it, an arrow, then the form fully wrapped."
       },
       "status": "pending_verification",
@@ -212,12 +212,12 @@
       ],
       "caption": {
         "so": "Kafanka waxaa la jecel yahay inuu noqdo maro cad oo nadiif ah.",
-        "ar": "يُستحب أن يكون الكفن أبيض نظيفًا.",
+        "ar": "يُسْتَحَبُّ أَنْ يَكُونَ الْكَفَنُ أَبْيَضَ نَظِيفًا.",
         "en": "A white, clean cloth is recommended."
       },
       "alt": {
         "so": "Marooyin cad oo laablaaban oo is dul saaran.",
-        "ar": "أثواب بيضاء مطوية بعضها فوق بعض.",
+        "ar": "أَثْوَابٌ بَيْضَاءُ مَطْوِيَّةٌ بَعْضُهَا فَوْقَ بَعْضٍ.",
         "en": "A stack of folded white cloths."
       },
       "status": "pending_verification",
@@ -248,12 +248,12 @@
       ],
       "caption": {
         "so": "Ninka waxaa lagu duuduubaa saddex maro oo cad.",
-        "ar": "يُلفّ الرجل في ثلاث لفائف بيض.",
+        "ar": "يُلَفُّ الرَّجُلُ فِي ثَلَاثِ لَفَائِفَ بِيضٍ.",
         "en": "A man is wrapped in three white sheets."
       },
       "alt": {
         "so": "Saddex maro oo is dul fidsan iyo meyd daboolan oo dushooda saaran, saddex dhibcood, kadib meydka oo la duuduubay.",
-        "ar": "ثلاث لفائف مبسوطة بعضها فوق بعض عليها ميت مغطى، وثلاث نقاط، ثم الميت ملفوفًا.",
+        "ar": "ثَلَاثُ لَفَائِفَ مَبْسُوطَةٌ بَعْضُهَا فَوْقَ بَعْضٍ عَلَيْهَا مَيِّتٌ مُغَطًّى، وَثَلَاثُ نِقَاطٍ، ثُمَّ الْمَيِّتُ مَلْفُوفًا.",
         "en": "Three sheets spread one over another with a covered form on top, three dots, then the wrapped form."
       },
       "status": "pending_verification",
@@ -284,12 +284,12 @@
       ],
       "caption": {
         "so": "Shan maro: maro hoose, qamiis, khimaar iyo laba maro oo lagu duuduubo (xadiisku waa daciif).",
-        "ar": "خمسة أثواب: إزار وقميص وخمار ولفافتان (الحديث ضعيف).",
+        "ar": "خَمْسَةُ أَثْوَابٍ: إِزَارٌ وَقَمِيصٌ وَخِمَارٌ وَلِفَافَتَانِ (الْحَدِيثُ ضَعِيفٌ).",
         "en": "Five pieces: lower wrap, shirt, head covering and two wrapping sheets (the hadith is weak)."
       },
       "alt": {
         "so": "Shan maro oo kala dhigan: maro hoose, qamiis, khimaar iyo laba maro waaweyn, iyo shan dhibcood.",
-        "ar": "خمس قطع مصفوفة: إزار وقميص وخمار ولفافتان كبيرتان، وخمس نقاط.",
+        "ar": "خَمْسُ قِطَعٍ مَصْفُوفَةٍ: إِزَارٌ وَقَمِيصٌ وَخِمَارٌ وَلِفَافَتَانِ كَبِيرَتَانِ، وَخَمْسُ نِقَاطٍ.",
         "en": "Five pieces laid out separately: a lower wrap, a shirt, a head covering and two large sheets, with five dots."
       },
       "status": "draft",
@@ -320,12 +320,12 @@
       ],
       "caption": {
         "so": "Kaafuur iyo barfuun ayaa la mariyaa, marka laga reebo qofka ihraamka ku dhintay.",
-        "ar": "يُطيَّب الميت بالكافور والطيب، إلا المحرم.",
+        "ar": "يُطَيَّبُ الْمَيِّتُ بِالْكَافُورِ وَالطِّيبِ، إِلَّا الْمُحْرِمَ.",
         "en": "Camphor and perfume are applied, except for a person who died in ihram."
       },
       "alt": {
         "so": "Weel kaafuur ah iyo dhalo barfuun oo dhibic u daadinaysa maro cad.",
-        "ar": "إناء كافور وقارورة طيب تقطر على ثوب أبيض.",
+        "ar": "إِنَاءُ كَافُورٍ وَقَارُورَةُ طِيبٍ تَقْطُرُ عَلَى ثَوْبٍ أَبْيَضَ.",
         "en": "A camphor jar and a perfume bottle dripping onto a white cloth."
       },
       "status": "pending_verification",
@@ -356,12 +356,12 @@
       ],
       "caption": {
         "so": "Imaamku wuxuu ka istaagaa madaxa ninka; jamaacadu way ka dambeeyaan iyagoo qibladda u jeeda.",
-        "ar": "يقف الإمام عند رأس الرجل، والمصلّون خلفه مستقبلين القبلة.",
+        "ar": "يَقِفُ الْإِمَامُ عِنْدَ رَأْسِ الرَّجُلِ، وَالْمُصَلُّونَ خَلْفَهُ مُسْتَقْبِلِينَ الْقِبْلَةَ.",
         "en": "The imam stands level with the man's head; the congregation stands behind, facing the qiblah."
       },
       "alt": {
         "so": "Sawir sare: qibladda xagga sare, meyd daboolan oo hor yaal, imaamka oo la siman madaxa, iyo laba saf oo jamaaco ah gadaashiisa.",
-        "ar": "منظر علوي: القبلة في الأعلى، والميت المغطى أمام الإمام، والإمام بمحاذاة الرأس، وصفّان خلفه.",
+        "ar": "مَنْظَرٌ عُلْوِيٌّ: الْقِبْلَةُ فِي الْأَعْلَى، وَالْمَيِّتُ الْمُغَطَّى أَمَامَ الْإِمَامِ، وَالْإِمَامُ بِمُحَاذَاةِ الرَّأْسِ، وَصَفَّانِ خَلْفَهُ.",
         "en": "Top view: qiblah at the top, the covered deceased in front, the imam level with the head, and two rows behind him."
       },
       "status": "pending_verification",
@@ -392,12 +392,12 @@
       ],
       "caption": {
         "so": "Imaamku wuxuu ka istaagaa dhexda haweeneyda; jamaacadu way ka dambeeyaan iyagoo qibladda u jeeda.",
-        "ar": "يقف الإمام عند وسط المرأة، والمصلّون خلفه مستقبلين القبلة.",
+        "ar": "يَقِفُ الْإِمَامُ عِنْدَ وَسَطِ الْمَرْأَةِ، وَالْمُصَلُّونَ خَلْفَهُ مُسْتَقْبِلِينَ الْقِبْلَةَ.",
         "en": "The imam stands level with the woman's middle; the congregation stands behind, facing the qiblah."
       },
       "alt": {
         "so": "Sawir sare: qibladda xagga sare, meyd daboolan oo hor yaal, imaamka oo la siman dhexda, iyo laba saf oo jamaaco ah.",
-        "ar": "منظر علوي: القبلة في الأعلى، والميت المغطى أمام الإمام، والإمام بمحاذاة الوسط، وصفّان خلفه.",
+        "ar": "مَنْظَرٌ عُلْوِيٌّ: الْقِبْلَةُ فِي الْأَعْلَى، وَالْمَيِّتُ الْمُغَطَّى أَمَامَ الْإِمَامِ، وَالْإِمَامُ بِمُحَاذَاةِ الْوَسَطِ، وَصَفَّانِ خَلْفَهُ.",
         "en": "Top view: qiblah at the top, the covered deceased in front, the imam level with the middle, and two rows behind him."
       },
       "status": "pending_verification",
@@ -428,12 +428,12 @@
       ],
       "caption": {
         "so": "Takbiirta 1aad: Faatixada.",
-        "ar": "التكبيرة الأولى: الفاتحة.",
+        "ar": "التَّكْبِيرَةُ الْأُولَى: الْفَاتِحَةُ.",
         "en": "1st takbir: al-Fatihah."
       },
       "alt": {
         "so": "Qof taagan iyo afar goobood; goobada 1aad ayaa la muujiyay.",
-        "ar": "شخص قائم وأربع دوائر، والدائرة رقم 1 مُبرزة.",
+        "ar": "شَخْصٌ قَائِمٌ وَأَرْبَعُ دَوَائِرَ، وَالدَّائِرَةُ رَقْمُ 1 مُبْرَزَةٌ.",
         "en": "A standing figure and four circles; circle 1 is highlighted."
       },
       "status": "pending_verification",
@@ -464,12 +464,12 @@
       ],
       "caption": {
         "so": "Takbiirta 2aad: salliga Nebiga (scw).",
-        "ar": "التكبيرة الثانية: الصلاة على النبي ﷺ.",
+        "ar": "التَّكْبِيرَةُ الثَّانِيَةُ: الصَّلَاةُ عَلَى النَّبِيِّ ﷺ.",
         "en": "2nd takbir: blessings on the Prophet ﷺ."
       },
       "alt": {
         "so": "Qof taagan iyo afar goobood; goobada 2aad ayaa la muujiyay.",
-        "ar": "شخص قائم وأربع دوائر، والدائرة رقم 2 مُبرزة.",
+        "ar": "شَخْصٌ قَائِمٌ وَأَرْبَعُ دَوَائِرَ، وَالدَّائِرَةُ رَقْمُ 2 مُبْرَزَةٌ.",
         "en": "A standing figure and four circles; circle 2 is highlighted."
       },
       "status": "draft",
@@ -500,12 +500,12 @@
       ],
       "caption": {
         "so": "Takbiirta 3aad: ducada meydka.",
-        "ar": "التكبيرة الثالثة: الدعاء للميت.",
+        "ar": "التَّكْبِيرَةُ الثَّالِثَةُ: الدُّعَاءُ لِلْمَيِّتِ.",
         "en": "3rd takbir: supplication for the deceased."
       },
       "alt": {
         "so": "Qof taagan iyo afar goobood; goobada 3aad ayaa la muujiyay.",
-        "ar": "شخص قائم وأربع دوائر، والدائرة رقم 3 مُبرزة.",
+        "ar": "شَخْصٌ قَائِمٌ وَأَرْبَعُ دَوَائِرَ، وَالدَّائِرَةُ رَقْمُ 3 مُبْرَزَةٌ.",
         "en": "A standing figure and four circles; circle 3 is highlighted."
       },
       "status": "draft",
@@ -536,12 +536,12 @@
       ],
       "caption": {
         "so": "Takbiirta 4aad ka dibna salaanta.",
-        "ar": "التكبيرة الرابعة ثم التسليم.",
+        "ar": "التَّكْبِيرَةُ الرَّابِعَةُ ثُمَّ التَّسْلِيمُ.",
         "en": "4th takbir, then the taslim."
       },
       "alt": {
         "so": "Qof taagan iyo afar goobood; goobada 4aad ayaa la muujiyay.",
-        "ar": "شخص قائم وأربع دوائر، والدائرة رقم 4 مُبرزة.",
+        "ar": "شَخْصٌ قَائِمٌ وَأَرْبَعُ دَوَائِرَ، وَالدَّائِرَةُ رَقْمُ 4 مُبْرَزَةٌ.",
         "en": "A standing figure and four circles; circle 4 is highlighted."
       },
       "status": "pending_verification",
@@ -572,12 +572,12 @@
       ],
       "caption": {
         "so": "Janaasada waa la qaadaa, waana la raacaa ilaa la aaso.",
-        "ar": "تُحمل الجنازة وتُتبع حتى تُدفن.",
+        "ar": "تُحْمَلُ الْجَنَازَةُ وَتُتْبَعُ حَتَّى تُدْفَنَ.",
         "en": "The bier is carried and followed until the burial."
       },
       "alt": {
         "so": "Afar qof oo qaadaya naxash ay saaran tahay meyd daboolan, iyo fallaar hore u socota.",
-        "ar": "أربعة أشخاص يحملون نعشًا عليه ميت مغطى، وسهم إلى الأمام.",
+        "ar": "أَرْبَعَةُ أَشْخَاصٍ يَحْمِلُونَ نَعْشًا عَلَيْهِ مَيِّتٌ مُغَطًّى، وَسَهْمٌ إِلَى الْأَمَامِ.",
         "en": "Four figures carrying a bier with a covered form, and an arrow pointing forward."
       },
       "status": "pending_verification",
@@ -608,12 +608,12 @@
       ],
       "caption": {
         "so": "Lalaxda (god dhinaca qibladda) ayaa ka fiican shaqqa (god dhexda) haddii carradu oggolaato.",
-        "ar": "اللحد أفضل من الشق إذا كانت الأرض صلبة.",
+        "ar": "اللَّحْدُ أَفْضَلُ مِنَ الشَّقِّ إِذَا كَانَتِ الْأَرْضُ صُلْبَةً.",
         "en": "A lahd (niche on the qiblah side) is better than a shaqq (central trench) where the soil allows."
       },
       "alt": {
         "so": "Laba qaybood oo qabri ah: bidix lalax leh god dhinaca qibladda, midig shaqq dhexda ah.",
-        "ar": "مقطعان لقبرين: اليسار لحد بتجويف جهة القبلة، واليمين شق في الوسط.",
+        "ar": "مَقْطَعَانِ لِقَبْرَيْنِ: الْيَسَارُ لَحْدٌ بِتَجْوِيفٍ جِهَةَ الْقِبْلَةِ، وَالْيَمِينُ شَقٌّ فِي الْوَسَطِ.",
         "en": "Two grave cross-sections: left a lahd with a niche on the qiblah side, right a central shaqq trench."
       },
       "status": "pending_verification",
@@ -644,12 +644,12 @@
       ],
       "caption": {
         "so": "Meydka waxaa qabriga la geliyaa dhinaca lugaha.",
-        "ar": "يُدخل الميت القبر من جهة رجليه.",
+        "ar": "يُدْخَلُ الْمَيِّتُ الْقَبْرَ مِنْ جِهَةِ رِجْلَيْهِ.",
         "en": "The deceased is brought into the grave from the foot end."
       },
       "alt": {
         "so": "Qaybta qabriga: meyd daboolan oo la dejinayo, fallaar ka imanaysa dhinaca lugaha.",
-        "ar": "مقطع قبر: ميت مغطى يُنزَل، وسهم من جهة الرجلين.",
+        "ar": "مَقْطَعُ قَبْرٍ: مَيِّتٌ مُغَطًّى يُنْزَلُ، وَسَهْمٌ مِنْ جِهَةِ الرِّجْلَيْنِ.",
         "en": "Grave cross-section: a covered form being lowered, with an arrow coming from the foot end."
       },
       "status": "pending_verification",
@@ -680,12 +680,12 @@
       ],
       "caption": {
         "so": "Marka haweeneyda la dejinayo, qabriga maro ayaa lagu daboolaa.",
-        "ar": "يُستر القبر بثوب عند إدخال المرأة.",
+        "ar": "يُسْتَرُ الْقَبْرُ بِثَوْبٍ عِنْدَ إِدْخَالِ الْمَرْأَةِ.",
         "en": "The grave is screened with a cloth while a woman is lowered."
       },
       "alt": {
         "so": "Qaybta qabriga: meyd daboolan oo la dejinayo, maro dusha ka fidsan oo laba qof hayaan.",
-        "ar": "مقطع قبر: ميت مغطى يُنزَل، وثوب مبسوط فوقه يمسكه شخصان.",
+        "ar": "مَقْطَعُ قَبْرٍ: مَيِّتٌ مُغَطًّى يُنْزَلُ، وَثَوْبٌ مَبْسُوطٌ فَوْقَهُ يُمْسِكُهُ شَخْصَانِ.",
         "en": "Grave cross-section: a covered form being lowered, a cloth held above the grave by two figures."
       },
       "status": "pending_verification",
@@ -716,12 +716,12 @@
       ],
       "caption": {
         "so": "Meydka waxaa lagu dhigaa dhinaciisa midig isagoo qibladda u jeeda, lalaxdana leben ayaa lagu xiraa.",
-        "ar": "يوضع الميت على جنبه الأيمن مستقبل القبلة، ثم يُنصب اللبن على اللحد.",
+        "ar": "يُوضَعُ الْمَيِّتُ عَلَى جَنْبِهِ الْأَيْمَنِ مُسْتَقْبِلَ الْقِبْلَةِ، ثُمَّ يُنْصَبُ اللَّبِنُ عَلَى اللَّحْدِ.",
         "en": "The deceased is laid on the right side facing the qiblah, then the niche is closed with bricks."
       },
       "alt": {
         "so": "Qaybta qabriga oo dhinaca lugaha laga eegayo: meyd daboolan oo lalaxda ku jira, fallaar u jeedda qibladda, iyo leben xiraya.",
-        "ar": "مقطع قبر من جهة الرجلين: ميت مغطى داخل اللحد، وسهم نحو القبلة، ولبن يسد اللحد.",
+        "ar": "مَقْطَعُ قَبْرٍ مِنْ جِهَةِ الرِّجْلَيْنِ: مَيِّتٌ مُغَطًّى دَاخِلَ اللَّحْدِ، وَسَهْمٌ نَحْوَ الْقِبْلَةِ، وَلَبِنٌ يَسُدُّ اللَّحْدَ.",
         "en": "Grave cross-section seen from the foot end: a covered form inside the niche, an arrow towards the qiblah, and bricks closing the niche."
       },
       "status": "pending_verification",
@@ -752,12 +752,12 @@
       ],
       "caption": {
         "so": "Saddex sacab oo carro ah ayaa la shubaa, dhinaca madaxa.",
-        "ar": "تُحثى ثلاث حثيات من قِبَل الرأس.",
+        "ar": "تُحْثَى ثَلَاثُ حَثَيَاتٍ مِنْ قِبَلِ الرَّأْسِ.",
         "en": "Three handfuls of soil are scattered from the head side."
       },
       "alt": {
         "so": "Sawir sare: qabri, saddex fallaarood oo carro ah oo ka imanaya dhinaca madaxa, iyo saddex dhibcood.",
-        "ar": "منظر علوي: قبر، وثلاثة أسهم للتراب من جهة الرأس، وثلاث نقاط.",
+        "ar": "مَنْظَرٌ عُلْوِيٌّ: قَبْرٌ، وَثَلَاثَةُ أَسْهُمٍ لِلتُّرَابِ مِنْ جِهَةِ الرَّأْسِ، وَثَلَاثُ نِقَاطٍ.",
         "en": "Top view: a grave, three soil arrows coming from the head side, and three dots."
       },
       "status": "pending_verification",
@@ -788,12 +788,12 @@
       ],
       "caption": {
         "so": "Qabriga waxaa laga kor qaadaa qiyaas taako; lama dhiso. Qaabka (kuus ama siman) waa lagu kala duwan yahay.",
-        "ar": "يُرفع القبر قدر شبر ولا يُبنى عليه، واختُلف في تسنيمه أو تسطيحه.",
+        "ar": "يُرْفَعُ الْقَبْرُ قَدْرَ شِبْرٍ وَلَا يُبْنَى عَلَيْهِ، وَاخْتُلِفَ فِي تَسْنِيمِهِ أَوْ تَسْطِيحِهِ.",
         "en": "The grave is raised about a hand-span and not built over; scholars differ on humped or flat."
       },
       "alt": {
         "so": "Laba qabri oo dhinaca laga eegayo: mid kuus ah iyo mid siman, labaduba qiyaas taako ah.",
-        "ar": "قبران من الجانب: مسنَّم ومسطَّح، وكلاهما بارتفاع شبر.",
+        "ar": "قَبْرَانِ مِنَ الْجَانِبِ: مُسَنَّمٌ وَمُسَطَّحٌ، وَكِلَاهُمَا بِارْتِفَاعِ شِبْرٍ.",
         "en": "Two graves from the side: one humped and one flat, both about a hand-span high."
       },
       "status": "pending_verification",

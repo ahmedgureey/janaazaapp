@@ -14,7 +14,36 @@ abstract final class AppTypography {
     'Arial',
   ];
 
-  static TextTheme textTheme(Color ink, Color muted) {
+  /// Minimum line height for Arabic UI text: fully vocalized words carry
+  /// marks above (shaddah, fatḥah, tanwīn) and below (kasrah), which collide
+  /// or clip at the tight Latin line heights.
+  static const double arabicMinHeight = 1.7;
+
+  /// The text theme; [arabic] uses the Arabic font fallback and taller lines.
+  static TextTheme textTheme(Color ink, Color muted, {bool arabic = false}) {
+    final base = _latin(ink, muted);
+    if (!arabic) return base;
+    TextStyle? ar(TextStyle? s) => s?.copyWith(
+          fontFamilyFallback: arabicFallback,
+          height: (s.height ?? 1.2) < arabicMinHeight ? arabicMinHeight : s.height,
+          letterSpacing: 0, // tracking breaks Arabic letter joining
+        );
+    return base.copyWith(
+      displaySmall: ar(base.displaySmall),
+      headlineSmall: ar(base.headlineSmall),
+      titleLarge: ar(base.titleLarge),
+      titleMedium: ar(base.titleMedium),
+      titleSmall: ar(base.titleSmall),
+      bodyLarge: ar(base.bodyLarge)?.copyWith(height: 1.9),
+      bodyMedium: ar(base.bodyMedium)?.copyWith(height: 1.85),
+      bodySmall: ar(base.bodySmall)?.copyWith(height: 1.8),
+      labelLarge: ar(base.labelLarge),
+      labelMedium: ar(base.labelMedium),
+      labelSmall: ar(base.labelSmall),
+    );
+  }
+
+  static TextTheme _latin(Color ink, Color muted) {
     return TextTheme(
       // Page titles: calm, not oversized.
       displaySmall: TextStyle(

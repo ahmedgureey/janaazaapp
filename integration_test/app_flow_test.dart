@@ -52,7 +52,7 @@ void main() {
     // Settings → switch to Arabic → RTL.
     await tester.tap(find.text('Dejinta'));
     await tester.pumpAndSettle();
-    await tester.tap(find.text('العربية'));
+    await tester.tap(find.text('الْعَرَبِيَّةُ'));
     await tester.pumpAndSettle();
     expect(Directionality.of(tester.element(find.byType(Scaffold).first)), TextDirection.rtl);
   });

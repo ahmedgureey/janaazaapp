@@ -8,13 +8,13 @@
       "context": "at_death",
       "title": {
         "so": "Ducada musiibada",
-        "ar": "دعاء المصيبة",
+        "ar": "دُعَاءُ الْمُصِيبَةِ",
         "en": "Supplication at a loss"
       },
       "arabic_text": "إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ اللَّهُمَّ أْجُرْنِي فِي مُصِيبَتِي وَأَخْلِفْ لِي خَيْرًا مِنْهَا",
       "translation": {
         "so": "Annagu Alle ayaan leenahay, xaggiisa ayaanna u noqonaynaa. Alloow igu ajar sii musiibadayda, iguna beddel wax ka khayr badan.",
-        "ar": "إنا لله وإنا إليه راجعون، اللهم أجرني في مصيبتي وأخلف لي خيرًا منها.",
+        "ar": "إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ، اللَّهُمَّ أْجُرْنِي فِي مُصِيبَتِي وَأَخْلِفْ لِي خَيْرًا مِنْهَا.",
         "en": "We belong to Allah and to Him we return. O Allah, reward me in my affliction and replace it for me with something better."
       },
       "classification": "mustahabb",
@@ -27,7 +27,7 @@
           "checked_online": true,
           "book": {
             "so": "Kitaabka Janaa'izta",
-            "ar": "كتاب الجنائز",
+            "ar": "كِتَابُ الْجَنَائِزِ",
             "en": "Book of Funerals"
           }
         },
@@ -39,7 +39,7 @@
           "checked_online": true,
           "book": {
             "so": "Suuradda Al-Baqara",
-            "ar": "سورة البقرة",
+            "ar": "سُورَةُ الْبَقَرَةِ",
             "en": "Surah Al-Baqarah"
           }
         }
@@ -58,13 +58,13 @@
       "context": "at_death",
       "title": {
         "so": "Ducada marka indhaha la isku qabto",
-        "ar": "الدعاء عند إغماض الميت",
+        "ar": "الدُّعَاءُ عِنْدَ إِغْمَاضِ الْمَيِّتِ",
         "en": "Supplication when closing the eyes"
       },
       "arabic_text": "اللَّهُمَّ اغْفِرْ لِـ(فُلَانٍ) وَارْفَعْ دَرَجَتَهُ فِي الْمَهْدِيِّينَ وَاخْلُفْهُ فِي عَقِبِهِ فِي الْغَابِرِينَ وَاغْفِرْ لَنَا وَلَهُ يَا رَبَّ الْعَالَمِينَ وَافْسَحْ لَهُ فِي قَبْرِهِ . وَنَوِّرْ لَهُ فِيهِ",
       "translation": {
         "so": "Alloow u dembi dhaaf (hebel), darajadiisana kor ugu qaad kuwa hanuunsan, ubadkiisa uga dambee kuwa haray, annaga iyo isagaba noo dembi dhaaf, Rabbiga caalamiintoow, qabrigiisana u ballaari una nuuree.",
-        "ar": "اللهم اغفر لـ(فلان) وارفع درجته في المهديين، واخلفه في عقبه في الغابرين، واغفر لنا وله يا رب العالمين، وافسح له في قبره ونوّر له فيه.",
+        "ar": "اللَّهُمَّ اغْفِرْ لِـ(فُلَانٍ) وَارْفَعْ دَرَجَتَهُ فِي الْمَهْدِيِّينَ، وَاخْلُفْهُ فِي عَقِبِهِ فِي الْغَابِرِينَ، وَاغْفِرْ لَنَا وَلَهُ يَا رَبَّ الْعَالَمِينَ، وَافْسَحْ لَهُ فِي قَبْرِهِ وَنَوِّرْ لَهُ فِيهِ.",
         "en": "O Allah, forgive (name), raise his rank among the rightly guided, be his successor for those he left behind, forgive us and him, O Lord of the worlds, widen his grave and give him light in it."
       },
       "classification": "sunnah",
@@ -77,14 +77,14 @@
           "checked_online": true,
           "book": {
             "so": "Kitaabka Janaa'izta",
-            "ar": "كتاب الجنائز",
+            "ar": "كِتَابُ الْجَنَائِزِ",
             "en": "Book of Funerals"
           }
         }
       ],
       "note": {
         "so": "Xadiiska asalka ah (Saxiix Muslim 920) wuxuu ku duceeyay Abuu Salama magaciisa. Halkan (فلان / فلانة) magaca meydka ayaa la geliyaa.",
-        "ar": "في الحديث (صحيح مسلم 920) دعا النبي ﷺ لأبي سلمة باسمه. ويوضع هنا اسم الميت مكان (فلان / فلانة).",
+        "ar": "فِي الْحَدِيثِ (صَحِيحُ مُسْلِمٍ 920) دَعَا النَّبِيُّ ﷺ لِأَبِي سَلَمَةَ بِاسْمِهِ. وَيُوضَعُ هُنَا اسْمُ الْمَيِّتِ مَكَانَ (فُلَانٍ / فُلَانَةَ).",
         "en": "In the original hadith (Sahih Muslim 920) the Prophet ﷺ prayed for Abu Salamah by name. Put the deceased's name in place of (fulan / fulana)."
       },
       "verification": {
@@ -94,7 +94,7 @@
       "arabic_text_female": "اللَّهُمَّ اغْفِرْ لِـ(فُلَانَةَ) وَارْفَعْ دَرَجَتَهَا فِي الْمَهْدِيِّينَ وَاخْلُفْهَا فِي عَقِبِهَا فِي الْغَابِرِينَ وَاغْفِرْ لَنَا وَلَهَا يَا رَبَّ الْعَالَمِينَ وَافْسَحْ لَهَا فِي قَبْرِهَا . وَنَوِّرْ لَهَا فِيهِ",
       "translation_female": {
         "so": "Alloow u dembi dhaaf (hebla), darajadeedana kor ugu qaad kuwa hanuunsan, ubadkeeda uga dambee kuwa haray, annaga iyo iyadaba noo dembi dhaaf, Rabbiga caalamiintoow, qabrigeedana u ballaari una nuuree.",
-        "ar": "اللهم اغفر لـ(فلانة) وارفع درجتها في المهديين، واخلفها في عقبها في الغابرين، واغفر لنا ولها يا رب العالمين، وافسح لها في قبرها ونوّر لها فيه.",
+        "ar": "اللَّهُمَّ اغْفِرْ لِـ(فُلَانَةَ) وَارْفَعْ دَرَجَتَهَا فِي الْمَهْدِيِّينَ، وَاخْلُفْهَا فِي عَقِبِهَا فِي الْغَابِرِينَ، وَاغْفِرْ لَنَا وَلَهَا يَا رَبَّ الْعَالَمِينَ، وَافْسَحْ لَهَا فِي قَبْرِهَا وَنَوِّرْ لَهَا فِيهِ.",
         "en": "O Allah, forgive (name), raise her rank among the rightly guided, be her successor for those she left behind, forgive us and her, O Lord of the worlds, widen her grave and give her light in it."
       }
     },
@@ -106,13 +106,13 @@
       "context": "janazah_prayer",
       "title": {
         "so": "Ducada salaadda janaasada (1)",
-        "ar": "دعاء صلاة الجنازة (١)",
+        "ar": "دُعَاءُ صَلَاةِ الْجَنَازَةِ (١)",
         "en": "Funeral prayer supplication (1)"
       },
       "arabic_text": "اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ وَعَافِهِ وَاعْفُ عَنْهُ وَأَكْرِمْ نُزُلَهُ وَوَسِّعْ مُدْخَلَهُ وَاغْسِلْهُ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ وَنَقِّهِ مِنَ الْخَطَايَا كَمَا نَقَّيْتَ الثَّوْبَ الأَبْيَضَ مِنَ الدَّنَسِ وَأَبْدِلْهُ دَارًا خَيْرًا مِنْ دَارِهِ وَأَهْلاً خَيْرًا مِنْ أَهْلِهِ وَزَوْجًا خَيْرًا مِنْ زَوْجِهِ وَأَدْخِلْهُ الْجَنَّةَ وَأَعِذْهُ مِنْ عَذَابِ الْقَبْرِ أَوْ مِنْ عَذَابِ النَّارِ",
       "translation": {
         "so": "Alloow u dembi dhaaf, u naxariiso, caafimaad sii, cafi; sharaf u yeel martiqaadkiisa, ballaari meesha uu galayo; ku maydh biyo, baraf iyo roob-dhagax; dembiyada uga nadiifi sida maro cad wasakhda looga nadiifiyo; ugu beddel guri ka khayr badan gurigiisii, qoys ka khayr badan qoyskiisii iyo xaas ka khayr badan xaaskiisii; Jannada geli, kana magangeli cadaabka qabriga ama cadaabka naarta.",
-        "ar": "اللهم اغفر له وارحمه وعافه واعف عنه، وأكرم نزله ووسّع مدخله، واغسله بالماء والثلج والبرد، ونقّه من الخطايا كما نقّيت الثوب الأبيض من الدنس، وأبدله دارًا خيرًا من داره وأهلًا خيرًا من أهله وزوجًا خيرًا من زوجه، وأدخله الجنة وأعذه من عذاب القبر أو من عذاب النار.",
+        "ar": "اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ وَعَافِهِ وَاعْفُ عَنْهُ، وَأَكْرِمْ نُزُلَهُ وَوَسِّعْ مُدْخَلَهُ، وَاغْسِلْهُ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ، وَنَقِّهِ مِنَ الْخَطَايَا كَمَا نَقَّيْتَ الثَّوْبَ الْأَبْيَضَ مِنَ الدَّنَسِ، وَأَبْدِلْهُ دَارًا خَيْرًا مِنْ دَارِهِ وَأَهْلًا خَيْرًا مِنْ أَهْلِهِ وَزَوْجًا خَيْرًا مِنْ زَوْجِهِ، وَأَدْخِلْهُ الْجَنَّةَ وَأَعِذْهُ مِنْ عَذَابِ الْقَبْرِ أَوْ مِنْ عَذَابِ النَّارِ.",
         "en": "O Allah, forgive him, have mercy on him, keep him safe and pardon him; honour his reception and widen his entry; wash him with water, snow and hail; cleanse him of sins as a white garment is cleansed of dirt; give him a home better than his home, a family better than his family and a spouse better than his spouse; admit him to Paradise and protect him from the punishment of the grave — or from the punishment of the Fire."
       },
       "classification": "sunnah",
@@ -125,14 +125,14 @@
           "checked_online": true,
           "book": {
             "so": "Kitaabka Janaa'izta",
-            "ar": "كتاب الجنائز",
+            "ar": "كِتَابُ الْجَنَائِزِ",
             "en": "Book of Funerals"
           }
         }
       ],
       "note": {
         "so": "Xadiisku wuxuu ku yimid erayo lab ah (lahu). Marka \"Dumar\" la doorto, erayada waxaa loo beddelay dhedig (lahaa).",
-        "ar": "لفظ الحديث بالتذكير (له). عند اختيار «امرأة» تُستعمل صيغة التأنيث (لها).",
+        "ar": "لَفْظُ الْحَدِيثِ بِالتَّذْكِيرِ (لَهُ). عِنْدَ اخْتِيَارِ «امْرَأَةٌ» تُسْتَعْمَلُ صِيغَةُ التَّأْنِيثِ (لَهَا).",
         "en": "The hadith wording is masculine (lahu). When \"Woman\" is chosen, the feminine forms (laha) are shown."
       },
       "verification": {
@@ -142,7 +142,7 @@
       "arabic_text_female": "اللَّهُمَّ اغْفِرْ لَهَا وَارْحَمْهَا وَعَافِهَا وَاعْفُ عَنْهَا وَأَكْرِمْ نُزُلَهَا وَوَسِّعْ مُدْخَلَهَا وَاغْسِلْهَا بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ وَنَقِّهَا مِنَ الْخَطَايَا كَمَا نَقَّيْتَ الثَّوْبَ الأَبْيَضَ مِنَ الدَّنَسِ وَأَبْدِلْهَا دَارًا خَيْرًا مِنْ دَارِهَا وَأَهْلاً خَيْرًا مِنْ أَهْلِهَا وَزَوْجًا خَيْرًا مِنْ زَوْجِهَا وَأَدْخِلْهَا الْجَنَّةَ وَأَعِذْهَا مِنْ عَذَابِ الْقَبْرِ أَوْ مِنْ عَذَابِ النَّارِ",
       "translation_female": {
         "so": "Alloow u dembi dhaaf, u naxariiso, caafimaad sii, cafi; sharaf u yeel martiqaadkeeda, ballaari meesha ay galayso; ku maydh biyo, baraf iyo roob-dhagax; dembiyada uga nadiifi sida maro cad wasakhda looga nadiifiyo; ugu beddel guri ka khayr badan gurigeedii, qoys ka khayr badan qoyskeedii iyo sey ka khayr badan seygeedii; Jannada geli, kana magangeli cadaabka qabriga ama cadaabka naarta.",
-        "ar": "اللهم اغفر لها وارحمها وعافها واعف عنها، وأكرم نزلها ووسّع مدخلها، واغسلها بالماء والثلج والبرد، ونقّها من الخطايا كما نقّيت الثوب الأبيض من الدنس، وأبدلها دارًا خيرًا من دارها وأهلًا خيرًا من أهلها وزوجًا خيرًا من زوجها، وأدخلها الجنة وأعذها من عذاب القبر أو من عذاب النار.",
+        "ar": "اللَّهُمَّ اغْفِرْ لَهَا وَارْحَمْهَا وَعَافِهَا وَاعْفُ عَنْهَا، وَأَكْرِمْ نُزُلَهَا وَوَسِّعْ مُدْخَلَهَا، وَاغْسِلْهَا بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ، وَنَقِّهَا مِنَ الْخَطَايَا كَمَا نَقَّيْتَ الثَّوْبَ الْأَبْيَضَ مِنَ الدَّنَسِ، وَأَبْدِلْهَا دَارًا خَيْرًا مِنْ دَارِهَا وَأَهْلًا خَيْرًا مِنْ أَهْلِهَا وَزَوْجًا خَيْرًا مِنْ زَوْجِهَا، وَأَدْخِلْهَا الْجَنَّةَ وَأَعِذْهَا مِنْ عَذَابِ الْقَبْرِ أَوْ مِنْ عَذَابِ النَّارِ.",
         "en": "O Allah, forgive her, have mercy on her, keep her safe and pardon her; honour her reception and widen her entry; wash her with water, snow and hail; cleanse her of sins as a white garment is cleansed of dirt; give her a home better than her home, a family better than her family and a spouse better than her spouse; admit her to Paradise and protect her from the punishment of the grave — or from the punishment of the Fire."
       }
     },
@@ -154,13 +154,13 @@
       "context": "janazah_prayer",
       "title": {
         "so": "Ducada salaadda janaasada (2)",
-        "ar": "دعاء صلاة الجنازة (٢)",
+        "ar": "دُعَاءُ صَلَاةِ الْجَنَازَةِ (٢)",
         "en": "Funeral prayer supplication (2)"
       },
       "arabic_text": "اللَّهُمَّ اغْفِرْ لِحَيِّنَا وَمَيِّتِنَا وَشَاهِدِنَا وَغَائِبِنَا وَصَغِيرِنَا وَكَبِيرِنَا وَذَكَرِنَا وَأُنْثَانَا اللَّهُمَّ مَنْ أَحْيَيْتَهُ مِنَّا فَأَحْيِهِ عَلَى الإِسْلاَمِ وَمَنْ تَوَفَّيْتَهُ مِنَّا فَتَوَفَّهُ عَلَى الإِيمَانِ اللَّهُمَّ لاَ تَحْرِمْنَا أَجْرَهُ وَلاَ تُضِلَّنَا بَعْدَهُ",
       "translation": {
         "so": "Alloow u dembi dhaaf kuweenna nool iyo kuweenna dhintay, kuweenna jooga iyo kuweenna maqan, yaraheenna iyo waaweyneenna, raggeenna iyo dumarkeenna. Alloow qofkii aad nooleyso Islaam ku nooleey, qofkii aad oofsatana iimaan ku oofso. Alloow ha naga reebin ajarkiisa, hana na lumin isaga ka dib.",
-        "ar": "اللهم اغفر لحيّنا وميّتنا وشاهدنا وغائبنا وصغيرنا وكبيرنا وذكرنا وأنثانا، اللهم من أحييته منا فأحيه على الإسلام ومن توفيته منا فتوفه على الإيمان، اللهم لا تحرمنا أجره ولا تضلنا بعده.",
+        "ar": "اللَّهُمَّ اغْفِرْ لِحَيِّنَا وَمَيِّتِنَا وَشَاهِدِنَا وَغَائِبِنَا وَصَغِيرِنَا وَكَبِيرِنَا وَذَكَرِنَا وَأُنْثَانَا، اللَّهُمَّ مَنْ أَحْيَيْتَهُ مِنَّا فَأَحْيِهِ عَلَى الْإِسْلَامِ وَمَنْ تَوَفَّيْتَهُ مِنَّا فَتَوَفَّهُ عَلَى الْإِيمَانِ، اللَّهُمَّ لَا تَحْرِمْنَا أَجْرَهُ وَلَا تُضِلَّنَا بَعْدَهُ.",
         "en": "O Allah, forgive our living and our dead, those present and those absent, our young and our old, our males and our females. O Allah, whoever of us You keep alive, keep alive upon Islam, and whoever of us You take, take upon faith. O Allah, do not deprive us of his reward and do not let us go astray after him."
       },
       "classification": "sunnah",
@@ -174,7 +174,7 @@
           "checked_online": true,
           "book": {
             "so": "Kitaabka Janaa'izta",
-            "ar": "كتاب الجنائز",
+            "ar": "كِتَابُ الْجَنَائِزِ",
             "en": "Book of Funerals"
           }
         },
@@ -187,7 +187,7 @@
           "checked_online": true,
           "book": {
             "so": "Kitaabka Janaa'izta",
-            "ar": "كتاب الجنائز",
+            "ar": "كِتَابُ الْجَنَائِزِ",
             "en": "Book of Funerals"
           }
         },
@@ -200,14 +200,14 @@
           "checked_online": true,
           "book": {
             "so": "Kitaabka Janaa'izta",
-            "ar": "كتاب الجنائز",
+            "ar": "كِتَابُ الْجَنَائِزِ",
             "en": "Book of Funerals"
           }
         }
       ],
       "note": {
         "so": "Qoraalkan waa erayada Ibnu Maajah. Abuu Daawuud wuxuu leeyahay \"iimaan\" nolosha iyo \"Islaam\" geerida; at-Tirmidhi ma laha jumladda u dambeysa.",
-        "ar": "هذا لفظ ابن ماجه. وعند أبي داود: «فأحيه على الإيمان… فتوفه على الإسلام»، وليس عند الترمذي الجملة الأخيرة.",
+        "ar": "هَذَا لَفْظُ ابْنِ مَاجَهْ. وَعِنْدَ أَبِي دَاوُدَ: «فَأَحْيِهِ عَلَى الْإِيمَانِ… فَتَوَفَّهُ عَلَى الْإِسْلَامِ»، وَلَيْسَ عِنْدَ التِّرْمِذِيِّ الْجُمْلَةُ الْأَخِيرَةُ.",
         "en": "This is the wording of Ibn Majah. Abu Dawud has \"faith\" for life and \"Islam\" for death; al-Tirmidhi lacks the final sentence."
       },
       "verification": {
@@ -217,7 +217,7 @@
       "arabic_text_female": "اللَّهُمَّ اغْفِرْ لِحَيِّنَا وَمَيِّتِنَا وَشَاهِدِنَا وَغَائِبِنَا وَصَغِيرِنَا وَكَبِيرِنَا وَذَكَرِنَا وَأُنْثَانَا اللَّهُمَّ مَنْ أَحْيَيْتَهُ مِنَّا فَأَحْيِهِ عَلَى الإِسْلاَمِ وَمَنْ تَوَفَّيْتَهُ مِنَّا فَتَوَفَّهُ عَلَى الإِيمَانِ اللَّهُمَّ لاَ تَحْرِمْنَا أَجْرَهَا وَلاَ تُضِلَّنَا بَعْدَهَا",
       "translation_female": {
         "so": "Alloow u dembi dhaaf kuweenna nool iyo kuweenna dhintay, kuweenna jooga iyo kuweenna maqan, yaraheenna iyo waaweyneenna, raggeenna iyo dumarkeenna. Alloow qofkii aad nooleyso Islaam ku nooleey, qofkii aad oofsatana iimaan ku oofso. Alloow ha naga reebin ajarkeeda, hana na lumin iyada ka dib.",
-        "ar": "اللهم اغفر لحيّنا وميّتنا وشاهدنا وغائبنا وصغيرنا وكبيرنا وذكرنا وأنثانا، اللهم من أحييته منا فأحيه على الإسلام ومن توفيته منا فتوفه على الإيمان، اللهم لا تحرمنا أجرها ولا تضلنا بعدها.",
+        "ar": "اللَّهُمَّ اغْفِرْ لِحَيِّنَا وَمَيِّتِنَا وَشَاهِدِنَا وَغَائِبِنَا وَصَغِيرِنَا وَكَبِيرِنَا وَذَكَرِنَا وَأُنْثَانَا، اللَّهُمَّ مَنْ أَحْيَيْتَهُ مِنَّا فَأَحْيِهِ عَلَى الْإِسْلَامِ وَمَنْ تَوَفَّيْتَهُ مِنَّا فَتَوَفَّهُ عَلَى الْإِيمَانِ، اللَّهُمَّ لَا تَحْرِمْنَا أَجْرَهَا وَلَا تُضِلَّنَا بَعْدَهَا.",
         "en": "O Allah, forgive our living and our dead, those present and those absent, our young and our old, our males and our females. O Allah, whoever of us You keep alive, keep alive upon Islam, and whoever of us You take, take upon faith. O Allah, do not deprive us of her reward and do not let us go astray after her."
       }
     },
@@ -229,13 +229,13 @@
       "context": "janazah_prayer",
       "title": {
         "so": "Ducada ilmaha yar",
-        "ar": "الدعاء للطفل",
+        "ar": "الدُّعَاءُ لِلطِّفْلِ",
         "en": "Supplication for a child"
       },
       "arabic_text": "اللَّهُمَّ اجْعَلْهُ لَنَا فَرَطًا وَسَلَفًا وَأَجْرًا",
       "translation": {
         "so": "Alloow ka dhig mid noo hor maray (oo noo diyaariya khayr), mid na horreeyay, iyo ajar.",
-        "ar": "اللهم اجعله لنا فرطًا وسلفًا وأجرًا.",
+        "ar": "اللَّهُمَّ اجْعَلْهُ لَنَا فَرَطًا وَسَلَفًا وَأَجْرًا.",
         "en": "O Allah, make him for us one who goes ahead, a forerunner, and a reward."
       },
       "classification": "mustahabb",
@@ -251,7 +251,7 @@
       ],
       "note": {
         "so": "Tani waa qowlka al-Xasan al-Basri, ma aha xadiis Nebiga laga soo weriyay.",
-        "ar": "هذا من قول الحسن البصري، وليس حديثًا مرفوعًا.",
+        "ar": "هَذَا مِنْ قَوْلِ الْحَسَنِ الْبَصْرِيِّ، وَلَيْسَ حَدِيثًا مَرْفُوعًا.",
         "en": "This is a saying of al-Hasan al-Basri, not a hadith of the Prophet."
       },
       "verification": {
@@ -262,7 +262,7 @@
       "arabic_text_female": "اللَّهُمَّ اجْعَلْهَا لَنَا فَرَطًا وَسَلَفًا وَأَجْرًا",
       "translation_female": {
         "so": "Alloow ka dhig mid noo hor maray (oo noo diyaariya khayr), mid na horreeyay, iyo ajar.",
-        "ar": "اللهم اجعلها لنا فرطًا وسلفًا وأجرًا.",
+        "ar": "اللَّهُمَّ اجْعَلْهَا لَنَا فَرَطًا وَسَلَفًا وَأَجْرًا.",
         "en": "O Allah, make her for us one who goes ahead, a forerunner, and a reward."
       }
     },
@@ -274,13 +274,13 @@
       "context": "burial",
       "title": {
         "so": "Marka meydka qabriga la dhigayo",
-        "ar": "عند وضع الميت في القبر",
+        "ar": "عِنْدَ وَضْعِ الْمَيِّتِ فِي الْقَبْرِ",
         "en": "When placing the deceased in the grave"
       },
-      "arabic_text": "بِسْمِ اللَّهِ وَعَلَى سُنَّةِ رَسُولِ اللَّهِ صلى الله عليه وسلم",
+      "arabic_text": "بِسْمِ اللَّهِ وَعَلَى سُنَّةِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ",
       "translation": {
         "so": "Magaca Alle iyo sunnada Rasuulka Alle (scw) ayaan ku dhigaynaa.",
-        "ar": "بسم الله وعلى سنة رسول الله ﷺ.",
+        "ar": "بِسْمِ اللَّهِ وَعَلَى سُنَّةِ رَسُولِ اللَّهِ ﷺ.",
         "en": "In the name of Allah and according to the Sunnah of the Messenger of Allah ﷺ."
       },
       "classification": "sunnah",
@@ -294,7 +294,7 @@
           "checked_online": true,
           "book": {
             "so": "Kitaabka Janaa'izta",
-            "ar": "كتاب الجنائز",
+            "ar": "كِتَابُ الْجَنَائِزِ",
             "en": "Book of Funerals"
           }
         },
@@ -307,7 +307,7 @@
           "checked_online": true,
           "book": {
             "so": "Kitaabka Janaa'izta",
-            "ar": "كتاب الجنائز",
+            "ar": "كِتَابُ الْجَنَائِزِ",
             "en": "Book of Funerals"
           }
         },
@@ -320,7 +320,7 @@
           "checked_online": true,
           "book": {
             "so": "Kitaabka Janaa'izta",
-            "ar": "كتاب الجنائز",
+            "ar": "كِتَابُ الْجَنَائِزِ",
             "en": "Book of Funerals"
           }
         }
@@ -338,13 +338,13 @@
       "context": "visiting_graves",
       "title": {
         "so": "Salaanta qabuuraha",
-        "ar": "السلام على أهل القبور",
+        "ar": "السَّلَامُ عَلَى أَهْلِ الْقُبُورِ",
         "en": "Greeting the people of the graves"
       },
-      "arabic_text": "السَّلاَمُ عَلَيْكُمْ أَهْلَ الدِّيَارِ مِنَ الْمُؤْمِنِينَ وَالْمُسْلِمِينَ وَإِنَّا إِنْ شَاءَ اللَّهُ لَلَاحِقُونَ أَسْأَلُ اللَّهَ لَنَا وَلَكُمْ الْعَافِيَةَ",
+      "arabic_text": "السَّلاَمُ عَلَيْكُمْ أَهْلَ الدِّيَارِ مِنَ الْمُؤْمِنِينَ وَالْمُسْلِمِينَ وَإِنَّا إِنْ شَاءَ اللَّهُ لَلَاحِقُونَ أَسْأَلُ اللَّهَ لَنَا وَلَكُمُ الْعَافِيَةَ",
       "translation": {
         "so": "Nabadgelyo korkiinna ha ahaato, dadka guryahan deggan ee mu'miniinta iyo muslimiinta ah. Annaguna, haddii Alle idmo, waan idin soo raaci doonnaa. Alle ayaan u weydiinayaa annaga iyo idinkaba caafimaad.",
-        "ar": "السلام عليكم أهل الديار من المؤمنين والمسلمين، وإنا إن شاء الله للاحقون، أسأل الله لنا ولكم العافية.",
+        "ar": "السَّلَامُ عَلَيْكُمْ أَهْلَ الدِّيَارِ مِنَ الْمُؤْمِنِينَ وَالْمُسْلِمِينَ، وَإِنَّا إِنْ شَاءَ اللَّهُ لَلَاحِقُونَ، أَسْأَلُ اللَّهَ لَنَا وَلَكُمُ الْعَافِيَةَ.",
         "en": "Peace be upon you, O dwellers of these abodes among the believers and the Muslims. We will, if Allah wills, join you. I ask Allah for well-being for us and for you."
       },
       "classification": "sunnah",
@@ -357,14 +357,14 @@
           "checked_online": true,
           "book": {
             "so": "Kitaabka Janaa'izta",
-            "ar": "كتاب الجنائز",
+            "ar": "كِتَابُ الْجَنَائِزِ",
             "en": "Book of Funerals"
           }
         }
       ],
       "note": {
         "so": "Erayga \"bikum\" kuma jiro riwaayadda Muslim 975.",
-        "ar": "لفظ «بكم» ليس في رواية مسلم ٩٧٥.",
+        "ar": "لَفْظُ «بِكُمْ» لَيْسَ فِي رِوَايَةِ مُسْلِمٍ ٩٧٥.",
         "en": "The word \"bikum\" is not in the narration of Muslim 975."
       },
       "verification": {
@@ -380,13 +380,13 @@
       "context": "condolence",
       "title": {
         "so": "Tacsida",
-        "ar": "التعزية",
+        "ar": "التَّعْزِيَةُ",
         "en": "Condolence"
       },
       "arabic_text": "إِنَّ لِلَّهِ مَا أَخَذَ وَلَهُ مَا أَعْطَى وَكُلٌّ عِنْدَهُ بِأَجَلٍ مُسَمًّى، فَلْتَصْبِرْ وَلْتَحْتَسِبْ",
       "translation": {
         "so": "Alle ayaa leh wuxuu qaatay, isaga ayaana leh wuxuu bixiyay, wax walbana xaggiisa waqti cayiman ayay ku leeyihiin. Ha samirto oo ajar ha ka filato.",
-        "ar": "إن لله ما أخذ وله ما أعطى، وكلٌّ عنده بأجل مسمّى، فلتصبر ولتحتسب.",
+        "ar": "إِنَّ لِلَّهِ مَا أَخَذَ وَلَهُ مَا أَعْطَى، وَكُلٌّ عِنْدَهُ بِأَجَلٍ مُسَمًّى، فَلْتَصْبِرْ وَلْتَحْتَسِبْ.",
         "en": "To Allah belongs what He took and to Him belongs what He gave, and everything has an appointed term with Him; so let her be patient and seek reward."
       },
       "classification": "mustahabb",
@@ -399,7 +399,7 @@
           "checked_online": true,
           "book": {
             "so": "Kitaabka Janaa'izta",
-            "ar": "كتاب الجنائز",
+            "ar": "كِتَابُ الْجَنَائِزِ",
             "en": "Book of Funerals"
           }
         },
@@ -411,14 +411,14 @@
           "checked_online": true,
           "book": {
             "so": "Kitaabka Janaa'izta",
-            "ar": "كتاب الجنائز",
+            "ar": "كِتَابُ الْجَنَائِزِ",
             "en": "Book of Funerals"
           }
         }
       ],
       "note": {
         "so": "Nebigu (scw) wuxuu fariintan u diray gabadhiisa; \"ha samirto\" waxay ku socotaa iyada.",
-        "ar": "أرسل النبي ﷺ بهذا إلى ابنته، فقوله «فلتصبر» خطاب لها.",
+        "ar": "أَرْسَلَ النَّبِيُّ ﷺ بِهَذَا إِلَى ابْنَتِهِ، فَقَوْلُهُ «فَلْتَصْبِرْ» خِطَابٌ لَهَا.",
         "en": "The Prophet ﷺ sent this message to his daughter; \"let her be patient\" refers to her."
       },
       "verification": {

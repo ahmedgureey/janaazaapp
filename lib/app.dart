@@ -24,8 +24,8 @@ class HagiddaApp extends StatelessWidget {
         builder: (context, _) => MaterialApp(
           onGenerateTitle: (c) => c.l10n.appName,
           debugShowCheckedModeBanner: false,
-          theme: AppTheme.light(),
-          darkTheme: AppTheme.dark(),
+          theme: AppTheme.light(arabic: settings.language == AppLanguage.arabic),
+          darkTheme: AppTheme.dark(arabic: settings.language == AppLanguage.arabic),
           themeMode: settings.themeMode,
           locale: settings.language.locale,
           supportedLocales: AppLocalizations.supportedLocales,

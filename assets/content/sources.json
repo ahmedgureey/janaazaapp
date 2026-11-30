@@ -5,7 +5,7 @@
       "type": "quran",
       "title": {
         "so": "Qur'aanka Kariimka",
-        "ar": "القرآن الكريم",
+        "ar": "الْقُرْآنُ الْكَرِيمُ",
         "en": "The Holy Qur'an"
       },
       "url": "https://quran.com"
@@ -15,7 +15,7 @@
       "type": "hadith",
       "title": {
         "so": "Saxiix al-Bukhaari",
-        "ar": "صحيح البخاري",
+        "ar": "صَحِيحُ الْبُخَارِيِّ",
         "en": "Sahih al-Bukhari"
       },
       "author": "Muhammad ibn Isma'il al-Bukhari",
@@ -26,7 +26,7 @@
       "type": "hadith",
       "title": {
         "so": "Saxiix Muslim",
-        "ar": "صحيح مسلم",
+        "ar": "صَحِيحُ مُسْلِمٍ",
         "en": "Sahih Muslim"
       },
       "author": "Muslim ibn al-Hajjaj",
@@ -37,7 +37,7 @@
       "type": "hadith",
       "title": {
         "so": "Sunan Abii Daawuud",
-        "ar": "سنن أبي داود",
+        "ar": "سُنَنُ أَبِي دَاوُدَ",
         "en": "Sunan Abi Dawud"
       },
       "author": "Abu Dawud al-Sijistani",
@@ -48,7 +48,7 @@
       "type": "hadith",
       "title": {
         "so": "Jaamic at-Tirmidhi",
-        "ar": "جامع الترمذي",
+        "ar": "جَامِعُ التِّرْمِذِيِّ",
         "en": "Jami' al-Tirmidhi"
       },
       "author": "Abu 'Isa al-Tirmidhi",
@@ -59,7 +59,7 @@
       "type": "hadith",
       "title": {
         "so": "Sunan an-Nasaa'i",
-        "ar": "سنن النسائي",
+        "ar": "سُنَنُ النَّسَائِيِّ",
         "en": "Sunan al-Nasa'i"
       },
       "author": "Ahmad ibn Shu'ayb al-Nasa'i",
@@ -70,7 +70,7 @@
       "type": "hadith",
       "title": {
         "so": "Sunan Ibnu Maajah",
-        "ar": "سنن ابن ماجه",
+        "ar": "سُنَنُ ابْنِ مَاجَهْ",
         "en": "Sunan Ibn Majah"
       },
       "author": "Ibn Majah al-Qazwini",
@@ -81,7 +81,7 @@
       "type": "hadith",
       "title": {
         "so": "Buluugh al-Maraam",
-        "ar": "بلوغ المرام",
+        "ar": "بُلُوغُ الْمَرَامِ",
         "en": "Bulugh al-Maram"
       },
       "author": "Ibn Hajar al-'Asqalani",
@@ -92,7 +92,7 @@
       "type": "fiqh",
       "title": {
         "so": "Bidaayat al-Mujtahid",
-        "ar": "بداية المجتهد ونهاية المقتصد",
+        "ar": "بِدَايَةُ الْمُجْتَهِدِ وَنِهَايَةُ الْمُقْتَصِدِ",
         "en": "Bidayat al-Mujtahid"
       },
       "author": "Ibn Rushd",
@@ -103,7 +103,7 @@
       "type": "fiqh",
       "title": {
         "so": "Daarul-Iftaa' ee Masar (fataawo)",
-        "ar": "دار الإفتاء المصرية (فتاوى)",
+        "ar": "دَارُ الْإِفْتَاءِ الْمِصْرِيَّةُ (فَتَاوَى)",
         "en": "Dar al-Ifta al-Misriyyah (fatwas)"
       },
       "url": "https://www.dar-alifta.org"
@@ -113,7 +113,7 @@
       "type": "fiqh",
       "title": {
         "so": "IslamQA (jawaabo)",
-        "ar": "الإسلام سؤال وجواب",
+        "ar": "الْإِسْلَامُ سُؤَالٌ وَجَوَابٌ",
         "en": "IslamQA (answers)"
       },
       "url": "https://islamqa.info"
@@ -123,7 +123,7 @@
       "type": "fiqh",
       "title": {
         "so": "Al-Mawsuuca al-Fiqhiyya (ad-Durar as-Saniyya)",
-        "ar": "الموسوعة الفقهية (الدرر السنية)",
+        "ar": "الْمَوْسُوعَةُ الْفِقْهِيَّةُ (الدُّرَرُ السَّنِيَّةُ)",
         "en": "Fiqh Encyclopedia (al-Durar al-Saniyyah)"
       },
       "url": "https://dorar.net/feqhia"
@@ -133,7 +133,7 @@
       "type": "fiqh",
       "title": {
         "so": "Fataawaha Ibnu Baaz",
-        "ar": "فتاوى ابن باز",
+        "ar": "فَتَاوَى ابْنِ بَازٍ",
         "en": "Fatwas of Ibn Baz"
       },
       "author": "Abd al-Aziz ibn Baz",

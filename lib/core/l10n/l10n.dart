@@ -11,7 +11,7 @@ extension L10nContext on BuildContext {
 /// Languages offered by the app, with their own native names.
 enum AppLanguage {
   somali('so', 'Soomaali'),
-  arabic('ar', 'العربية'),
+  arabic('ar', 'الْعَرَبِيَّةُ'),
   english('en', 'English');
 
   const AppLanguage(this.code, this.nativeName);
