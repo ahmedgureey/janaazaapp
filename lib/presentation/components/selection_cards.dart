@@ -103,7 +103,8 @@ class CategoryTile extends StatelessWidget {
                               children: [
                                 if (trailingLabel != null)
                                   TextSpan(
-                                    text: ' · ${trailingLabel!}',
+                                    // Non-breaking: "7 tallaabo" never splits across lines.
+                                    text: ' · ${trailingLabel!.replaceAll(' ', ' ')}',
                                     style: t.labelSmall?.copyWith(color: scheme.primary),
                                   ),
                               ],

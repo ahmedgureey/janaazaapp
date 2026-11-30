@@ -44,7 +44,7 @@ class HomeScreen extends StatelessWidget {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(l.appName, style: t.labelMedium?.copyWith(color: Theme.of(context).colorScheme.onSurfaceVariant)),
-                    Text(l.homeGreeting, style: t.titleLarge),
+                    Text(l.homeGreeting, style: t.titleMedium?.copyWith(fontWeight: FontWeight.w600)),
                   ],
                 ),
               ),
@@ -96,6 +96,56 @@ class HomeScreen extends StatelessWidget {
   }
 }
 
+/// Centered text whose lines are kept even in length: when it wraps, it is laid
+/// out at the narrowest width that still needs the same number of lines, so no
+/// single word is left alone on the last line.
+class _BalancedText extends StatelessWidget {
+  const _BalancedText(this.text, {this.style});
+
+  final String text;
+  final TextStyle? style;
+
+  @override
+  Widget build(BuildContext context) {
+    final scaler = MediaQuery.textScalerOf(context);
+    final dir = Directionality.of(context);
+    return LayoutBuilder(builder: (context, c) {
+      final painter = TextPainter(
+        text: TextSpan(text: text, style: style),
+        textDirection: dir,
+        textScaler: scaler,
+        textAlign: TextAlign.center,
+      );
+      int lines(double w) {
+        painter.layout(maxWidth: w);
+        return painter.computeLineMetrics().length;
+      }
+
+      var width = c.maxWidth;
+      final n = lines(width);
+      if (n > 1) {
+        var lo = width / n, hi = width;
+        while (hi - lo > 1) {
+          final mid = (lo + hi) / 2;
+          if (lines(mid) > n) {
+            lo = mid;
+          } else {
+            hi = mid;
+          }
+        }
+        width = hi.ceilToDouble();
+      }
+      painter.dispose();
+      return Center(
+        child: SizedBox(
+          width: width,
+          child: Text(text, textAlign: TextAlign.center, style: style),
+        ),
+      );
+    });
+  }
+}
+
 /// Qur'an 3:185 — "Every soul will taste death." Arabic, meaning, reference.
 class _AyahBanner extends StatelessWidget {
   const _AyahBanner();
@@ -136,7 +186,10 @@ class _AyahBanner extends StatelessWidget {
           ),
           if (showMeaning) ...[
             const SizedBox(height: 2),
-            Text(l.homeAyahMeaning, textAlign: TextAlign.center, style: t.bodySmall?.copyWith(color: scheme.onPrimaryContainer)),
+            _BalancedText(
+              l.homeAyahMeaning,
+              style: t.labelSmall?.copyWith(fontWeight: FontWeight.w400, height: 1.4, color: scheme.onPrimaryContainer),
+            ),
           ],
           const SizedBox(height: 2),
           Text(l.homeAyahRef, textAlign: TextAlign.center, style: t.labelSmall?.copyWith(color: scheme.onPrimaryContainer)),
