@@ -5,15 +5,28 @@ import 'app_colors.dart';
 import 'app_spacing.dart';
 import 'app_typography.dart';
 
-/// Builds the light and dark [ThemeData] from the design tokens.
+/// The three looks the user can pick in Settings.
+enum AppThemeChoice { light, dark, sepia }
+
+/// Builds the light, dark and sepia [ThemeData] from the design tokens.
 /// All component styling lives here so screens stay free of hardcoded styles.
 abstract final class AppTheme {
   /// [arabic]: taller lines and the Arabic font fallback for vocalized text.
   static ThemeData light({bool arabic = false}) => _build(AppColors.lightScheme, arabic);
   static ThemeData dark({bool arabic = false}) => _build(AppColors.darkScheme, arabic);
 
-  static ThemeData _build(ColorScheme scheme, bool arabic) {
-    final background = AppColors.backgroundFor(scheme.brightness);
+  /// Warm paper tones for comfortable reading; a light-brightness theme.
+  static ThemeData sepia({bool arabic = false}) =>
+      _build(AppColors.sepiaScheme, arabic, background: AppColors.backgroundSepia);
+
+  static ThemeData forChoice(AppThemeChoice c, {bool arabic = false}) => switch (c) {
+        AppThemeChoice.light => light(arabic: arabic),
+        AppThemeChoice.dark => dark(arabic: arabic),
+        AppThemeChoice.sepia => sepia(arabic: arabic),
+      };
+
+  static ThemeData _build(ColorScheme scheme, bool arabic, {Color? background}) {
+    background ??= AppColors.backgroundFor(scheme.brightness);
     final text = AppTypography.textTheme(scheme.onSurface, scheme.onSurfaceVariant, arabic: arabic);
 
     return ThemeData(

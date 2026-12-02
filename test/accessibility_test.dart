@@ -4,6 +4,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:hagahajanazada/app.dart';
 import 'package:hagahajanazada/application/app_settings.dart';
 import 'package:hagahajanazada/core/theme/app_colors.dart';
+import 'package:hagahajanazada/core/theme/app_theme.dart';
 import 'package:hagahajanazada/presentation/components/content_widgets.dart';
 import 'package:hagahajanazada/presentation/components/step_progress_indicator.dart';
 import 'package:hagahajanazada/presentation/screens/root_shell.dart';
@@ -248,9 +249,9 @@ void main() {
     await tester.tap(find.text('Dejinta').last);
     await tester.pumpAndSettle();
     await _tapInList(tester, 'Mugdi');
-    expect(find.byType(SegmentedButton<ThemeMode>), findsNothing);
-    expect(find.byType(Radio<ThemeMode>), findsNWidgets(3));
-    expect(s.themeMode, ThemeMode.dark);
+    expect(find.byType(SegmentedButton<AppThemeChoice>), findsNothing);
+    expect(find.byType(Radio<AppThemeChoice>), findsNWidgets(3));
+    expect(s.themeChoice, AppThemeChoice.dark);
   });
 
   group('Screen reader', () {
@@ -258,7 +259,7 @@ void main() {
       final handle = tester.ensureSemantics();
       final s = await _settings('so');
       await _pump(tester, s, const Size(390, 844));
-      expect(tester.getSemantics(find.text('Dooro qaybta aad u baahan tahay')), isSemantics(isHeader: true));
+      expect(tester.getSemantics(find.text('Dooro sida ay u kala horeeyaan')), isSemantics(isHeader: true));
       await tester.tap(find.text('Ducooyin'));
       await tester.pumpAndSettle();
       expect(tester.getSemantics(find.text('Ducooyinka').first), isSemantics(isHeader: true));

@@ -139,7 +139,7 @@ abstract class AppLocalizations {
   /// No description provided for @homeSections.
   ///
   /// In so, this message translates to:
-  /// **'Dooro qaybta aad u baahan tahay'**
+  /// **'Dooro sida ay u kala horeeyaan'**
   String get homeSections;
 
   /// No description provided for @categoryGhuslTitle.
@@ -370,12 +370,6 @@ abstract class AppLocalizations {
   /// **'Midabka shaashadda'**
   String get settingsTheme;
 
-  /// No description provided for @themeSystem.
-  ///
-  /// In so, this message translates to:
-  /// **'Taleefanka'**
-  String get themeSystem;
-
   /// No description provided for @themeLight.
   ///
   /// In so, this message translates to:
@@ -387,6 +381,12 @@ abstract class AppLocalizations {
   /// In so, this message translates to:
   /// **'Mugdi'**
   String get themeDark;
+
+  /// No description provided for @themeSepia.
+  ///
+  /// In so, this message translates to:
+  /// **'Bunni'**
+  String get themeSepia;
 
   /// No description provided for @settingsTextSize.
   ///

@@ -28,7 +28,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get homeGreeting => 'Assalaamu calaykum';
 
   @override
-  String get homeSections => 'Dooro qaybta aad u baahan tahay';
+  String get homeSections => 'Dooro sida ay u kala horeeyaan';
 
   @override
   String get categoryGhuslTitle => 'Dhaqida meydka';
@@ -153,13 +153,13 @@ class AppLocalizationsSo extends AppLocalizations {
   String get settingsTheme => 'Midabka shaashadda';
 
   @override
-  String get themeSystem => 'Taleefanka';
-
-  @override
   String get themeLight => 'Iftiin';
 
   @override
   String get themeDark => 'Mugdi';
+
+  @override
+  String get themeSepia => 'Bunni';
 
   @override
   String get settingsTextSize => 'Cabbirka qoraalka';

@@ -7,6 +7,7 @@ import 'package:hagahajanazada/app.dart';
 import 'package:hagahajanazada/application/app_settings.dart';
 import 'package:hagahajanazada/core/constants.dart';
 import 'package:hagahajanazada/core/l10n/l10n.dart';
+import 'package:hagahajanazada/core/theme/app_theme.dart';
 import 'package:hagahajanazada/data/preferences_repository.dart';
 import 'package:hagahajanazada/domain/models.dart';
 import 'package:hagahajanazada/presentation/components/selection_cards.dart';
@@ -129,7 +130,7 @@ void main() {
       });
       final s = AppSettings(await PreferencesRepository.create(), loadPack(showUnapproved: true));
       expect(s.gender, isNull);
-      expect(s.themeMode, ThemeMode.system);
+      expect(s.themeChoice, AppThemeChoice.light);
       expect(s.language, AppLanguage.somali);
     });
   });

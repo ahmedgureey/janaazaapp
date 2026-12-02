@@ -159,13 +159,13 @@ class AppLocalizationsEn extends AppLocalizations {
   String get settingsTheme => 'Theme';
 
   @override
-  String get themeSystem => 'System';
-
-  @override
   String get themeLight => 'Light';
 
   @override
   String get themeDark => 'Dark';
+
+  @override
+  String get themeSepia => 'Sepia';
 
   @override
   String get settingsTextSize => 'Text size';

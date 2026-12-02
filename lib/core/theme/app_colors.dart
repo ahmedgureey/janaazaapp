@@ -33,6 +33,13 @@ abstract final class AppColors {
   static const Color inkMutedDark = Color(0xFFA3B0AB);
   static const Color outlineDark = Color(0xFF2C3833);
 
+  // Neutrals (sepia): warm paper.
+  static const Color backgroundSepia = Color(0xFFF3EAD6);
+  static const Color surfaceSepia = Color(0xFFFBF5E8);
+  static const Color inkSepia = Color(0xFF3B2F22);
+  static const Color inkMutedSepia = Color(0xFF6B5A45);
+  static const Color outlineSepia = Color(0xFFE3D6BC);
+
   // Status
   static const Color warning = Color(0xFF7F5810); // 5.66:1 on warningContainer (WCAG AA)
   static const Color warningContainer = Color(0xFFFBF1DC);
@@ -99,6 +106,36 @@ abstract final class AppColors {
     inverseSurface: inkDark,
     onInverseSurface: backgroundDark,
     inversePrimary: green700,
+  );
+
+  static const ColorScheme sepiaScheme = ColorScheme(
+    brightness: Brightness.light,
+    primary: green700,
+    onPrimary: Colors.white,
+    primaryContainer: Color(0xFFE4E3C9),
+    onPrimaryContainer: green900,
+    secondary: sand500,
+    onSecondary: Colors.white,
+    secondaryContainer: Color(0xFFEFE2C6),
+    onSecondaryContainer: Color(0xFF4A3818),
+    tertiary: green500,
+    onTertiary: Colors.white,
+    error: error,
+    onError: Colors.white,
+    surface: surfaceSepia,
+    onSurface: inkSepia,
+    onSurfaceVariant: inkMutedSepia,
+    surfaceContainerLowest: surfaceSepia,
+    surfaceContainerLow: Color(0xFFF6EEDC),
+    surfaceContainer: Color(0xFFF0E6D0),
+    surfaceContainerHigh: Color(0xFFEBE0C8),
+    surfaceContainerHighest: Color(0xFFE5D9BF),
+    outline: Color(0xFF8C7A5E),
+    outlineVariant: outlineSepia,
+    shadow: Colors.black,
+    inverseSurface: inkSepia,
+    onInverseSurface: backgroundSepia,
+    inversePrimary: green300,
   );
 
   static Color backgroundFor(Brightness b) =>

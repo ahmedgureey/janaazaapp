@@ -287,7 +287,7 @@ void main() {
     await _pump(tester, s);
     expect(find.text('كُلُّ نَفْسٍ ذَائِقَةُ الْمَوْتِ'), findsOneWidget);
     expect(find.text('Aal-Cimraan: 185'), findsOneWidget);
-    expect(find.text('Dooro qaybta aad u baahan tahay'), findsOneWidget);
+    expect(find.text('Dooro sida ay u kala horeeyaan'), findsOneWidget);
     expect(find.text('Qaybaha'), findsNothing);
   });
 

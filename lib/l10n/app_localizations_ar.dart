@@ -164,13 +164,13 @@ class AppLocalizationsAr extends AppLocalizations {
   String get settingsTheme => 'السِّمَةُ';
 
   @override
-  String get themeSystem => 'النِّظَامُ';
-
-  @override
   String get themeLight => 'فَاتِحٌ';
 
   @override
   String get themeDark => 'دَاكِنٌ';
+
+  @override
+  String get themeSepia => 'بُنِّيٌّ';
 
   @override
   String get settingsTextSize => 'حَجْمُ الْخَطِّ';

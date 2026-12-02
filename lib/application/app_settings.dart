@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../core/constants.dart';
+import '../core/theme/app_theme.dart';
 import '../core/l10n/l10n.dart';
 import '../data/content_loader.dart';
 import '../data/content_repository.dart';
@@ -13,7 +14,7 @@ import '../domain/models.dart';
 class AppSettings extends ChangeNotifier {
   AppSettings(this._prefs, this._content, {this.contentOrigin = ContentOrigin.bundled})
       : _language = AppLanguage.fromCode(_prefs.localeCode),
-        _themeMode = _prefs.themeMode,
+        _themeChoice = _prefs.themeChoice,
         _textScale = _prefs.textScale.clamp(
           AppConstants.minTextScale,
           AppConstants.maxTextScale,
@@ -38,13 +39,13 @@ class AppSettings extends ChangeNotifier {
   ContentUpdateController? updates;
 
   AppLanguage _language;
-  ThemeMode _themeMode;
+  AppThemeChoice _themeChoice;
   double _textScale;
   Gender? _gender;
 
   /// Default language is Somali (owner requirement).
   AppLanguage get language => _language;
-  ThemeMode get themeMode => _themeMode;
+  AppThemeChoice get themeChoice => _themeChoice;
   double get textScale => _textScale;
   Gender? get gender => _gender;
 
@@ -55,10 +56,10 @@ class AppSettings extends ChangeNotifier {
     notifyListeners();
   }
 
-  void setThemeMode(ThemeMode m) {
-    if (m == _themeMode) return;
-    _themeMode = m;
-    _prefs.setThemeMode(m);
+  void setThemeChoice(AppThemeChoice m) {
+    if (m == _themeChoice) return;
+    _themeChoice = m;
+    _prefs.setThemeChoice(m);
     notifyListeners();
   }
 

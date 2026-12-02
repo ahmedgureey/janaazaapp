@@ -1,5 +1,5 @@
-import 'package:flutter/material.dart';
 import '../core/constants.dart';
+import '../core/theme/app_theme.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../domain/models.dart';
@@ -33,12 +33,14 @@ class PreferencesRepository {
   String? get localeCode => _read(() => _prefs.getString(_kLocale));
   Future<void> setLocaleCode(String code) => _prefs.setString(_kLocale, code);
 
-  ThemeMode get themeMode {
+  /// Stored as the [AppThemeChoice] name. Older installs stored 'system';
+  /// that and any unknown value fall back to light.
+  AppThemeChoice get themeChoice {
     final v = _read(() => _prefs.getString(_kTheme));
-    return ThemeMode.values.firstWhere((m) => m.name == v, orElse: () => ThemeMode.system);
+    return AppThemeChoice.values.firstWhere((m) => m.name == v, orElse: () => AppThemeChoice.light);
   }
 
-  Future<void> setThemeMode(ThemeMode m) => _prefs.setString(_kTheme, m.name);
+  Future<void> setThemeChoice(AppThemeChoice m) => _prefs.setString(_kTheme, m.name);
 
   double get textScale => _read(() => _prefs.getDouble(_kTextScale)) ?? AppConstants.defaultTextScale;
   Future<void> setTextScale(double v) => _prefs.setDouble(_kTextScale, v);
