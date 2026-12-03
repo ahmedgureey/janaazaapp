@@ -418,4 +418,18 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get contactEmail => 'Email';
+
+  @override
+  String get updateRequiredTitle => 'Update needed';
+
+  @override
+  String get updateRequiredBody =>
+      'A new version of Hage Janaazo is available. Please update to keep using the app.';
+
+  @override
+  String get updateNow => 'Update';
+
+  @override
+  String get updateOpenFailed =>
+      'Could not open the store. Search for Hage Janaazo in the Play Store or App Store.';
 }

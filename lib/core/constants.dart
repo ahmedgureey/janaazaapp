@@ -3,6 +3,10 @@ abstract final class AppConstants {
   /// Keep in sync with `version:` in pubspec.yaml.
   static const String appVersion = '1.0.0';
 
+  /// Keep in sync with the `+N` build number in pubspec.yaml. The update
+  /// check compares it with `min_build` (backend/supabase/app_versions.sql).
+  static const int appBuild = 1;
+
   static const double minTextScale = 0.9;
   static const double maxTextScale = 1.4;
 

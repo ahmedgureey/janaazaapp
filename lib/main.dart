@@ -6,6 +6,7 @@ import 'app.dart';
 import 'application/app_settings.dart';
 import 'application/content_update_controller.dart';
 import 'core/constants.dart';
+import 'data/app_update_check.dart';
 import 'data/content_loader.dart';
 import 'data/content_store.dart';
 import 'data/content_sync_service.dart';
@@ -35,8 +36,26 @@ Future<void> main() async {
 
   runApp(HagiddaApp(settings: settings));
 
-  // Optional background check, after the first frame, never blocking the UI.
-  WidgetsBinding.instance.addPostFrameCallback((_) => settings.updates?.autoCheckIfDue());
+  // Optional background checks, after the first frame, never blocking the UI.
+  WidgetsBinding.instance.addPostFrameCallback((_) async {
+    settings.updates?.autoCheckIfDue();
+    settings.requiredUpdateUrl = await AppUpdateCheck(
+      baseUrl: AppUpdateCheck.configuredUrl,
+      apiKey: AppUpdateCheck.configuredKey,
+      platform: _storePlatform(),
+      build: AppConstants.appBuild,
+    ).requiredUpdateUrl();
+  });
+}
+
+/// The store this build comes from; null where there is no store (web, desktop).
+String? _storePlatform() {
+  if (kIsWeb) return null;
+  return switch (defaultTargetPlatform) {
+    TargetPlatform.android => 'android',
+    TargetPlatform.iOS => 'ios',
+    _ => null,
+  };
 }
 
 /// Downloaded packs live in the app-support folder. Unavailable on web

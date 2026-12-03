@@ -843,6 +843,30 @@ abstract class AppLocalizations {
   /// In so, this message translates to:
   /// **'Email'**
   String get contactEmail;
+
+  /// Title of the screen shown when this app version is too old
+  ///
+  /// In so, this message translates to:
+  /// **'Cusboonaysii app-ka'**
+  String get updateRequiredTitle;
+
+  /// Explains that the user must update the app
+  ///
+  /// In so, this message translates to:
+  /// **'Nooc cusub oo Hage Janaazo ah ayaa diyaar ah. Fadlan cusboonaysii si aad u sii isticmaasho.'**
+  String get updateRequiredBody;
+
+  /// Button that opens the app store
+  ///
+  /// In so, this message translates to:
+  /// **'Cusboonaysii'**
+  String get updateNow;
+
+  /// Shown when the store link could not be opened
+  ///
+  /// In so, this message translates to:
+  /// **'Dukaanka lama furi karo. Ka raadi Hage Janaazo Play Store ama App Store.'**
+  String get updateOpenFailed;
 }
 
 class _AppLocalizationsDelegate

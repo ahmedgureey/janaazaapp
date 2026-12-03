@@ -6,6 +6,7 @@ import 'core/l10n/fallback_localizations.dart';
 import 'core/l10n/l10n.dart';
 import 'core/theme/app_theme.dart';
 import 'presentation/screens/splash_screen.dart';
+import 'presentation/screens/update_required_screen.dart';
 
 class HagiddaApp extends StatelessWidget {
   const HagiddaApp({super.key, required this.settings, this.showSplash = true});
@@ -41,9 +42,10 @@ class HagiddaApp extends StatelessWidget {
             // layouts stay usable.
             final mq = MediaQuery.of(context);
             final scale = (mq.textScaler.scale(1) * settings.textScale).clamp(0.8, 2.0);
+            final storeUrl = settings.requiredUpdateUrl;
             return MediaQuery(
               data: mq.copyWith(textScaler: TextScaler.linear(scale)),
-              child: child!,
+              child: storeUrl == null ? child! : UpdateRequiredScreen(storeUrl: storeUrl),
             );
           },
           home: SplashScreen(skip: !showSplash),
