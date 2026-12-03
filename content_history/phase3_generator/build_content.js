@@ -59,7 +59,7 @@ step({
   id: 'preparation.close_eyes', category: 'preparation', step_number: 2, gender: 'both',
   title: T('Indhaha u dabool meydka, una ducee', 'إغماض عينيه والدعاء له', 'Close the eyes and pray for the deceased'),
   description: T(
-    'Marka uu dhinto, indhaha isku qabo. Joogayaashu waxay ku hadlaan oo kaliya wax khayr ah, waayo malaa\'igtu "aamiin" ayay ku dhahaan waxa la yiraahdo. Ugu duceey denbi dhaaf iyo naxariis.',
+    'Marka uu dhinto, indhaha u dabool meydka. Joogayaashu waxay ku hadlaan oo kaliya wax khayr ah, waayo malaa\'igtu "aamiin" ayay ku dhahaan waxa la yiraahdo. Ugu duceey denbi dhaaf iyo naxariis.',
     'إذا مات أُغمضت عيناه، ولا يقول الحاضرون إلا خيرًا فإن الملائكة يؤمّنون على ما يقولون، ويُدعى له بالمغفرة والرحمة.',
     'When death occurs, close the eyes. Those present should say only good words, since the angels say "amin" to what is said, and pray for the deceased\'s forgiveness and mercy.'),
   original_text: 'إِنَّ الرُّوحَ إِذَا قُبِضَ تَبِعَهُ الْبَصَرُ',
