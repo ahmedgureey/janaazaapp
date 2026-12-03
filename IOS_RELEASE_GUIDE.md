@@ -7,7 +7,7 @@
 
 | Item | Value | Action |
 |---|---|---|
-| Bundle identifier | `com.example.hagahajanazada` | ❌ **Blocker.** Change it to the final ID in Xcode (Runner → Signing & Capabilities) |
+| Bundle identifier | `com.hage.janaazo`, team `P3PV2M2F6C`, automatic signing | ✅ Set 2026-12-03. Export with `flutter build ipa --release --export-options-plist=ios/ExportOptions.plist` (Xcode must be signed in to the Apple account) |
 | Display name | `Hagidda Janaasada` (`CFBundleDisplayName`) | ✅ |
 | Bundle name | `Hagidda` (`CFBundleName`, ≤ 15 characters) | ✅ |
 | Version / build | From `pubspec.yaml`: `1.0.0+1` | ✅ Increase the `+N` build number for every upload |
