@@ -185,13 +185,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get about => 'حَوْلَ التَّطْبِيقِ';
 
   @override
-  String get privacyPolicy => 'سِيَاسَةُ الْخُصُوصِيَّةِ';
-
-  @override
-  String get linkOpenFailed =>
-      'تَعَذَّرَ فَتْحُ الرَّابِطِ. يُرْجَى الْمُحَاوَلَةُ مَرَّةً أُخْرَى.';
-
-  @override
   String get aboutBody =>
       'تَطْبِيقُ Hage Janaazo دَلِيلٌ مَجَّانِيٌّ يُسَاعِدُ الْأُسَرَ وَالْمُتَطَوِّعِينَ عَلَى تَجْهِيزِ الْجَنَازَةِ خُطْوَةً بِخُطْوَةٍ.';
 

@@ -132,21 +132,6 @@ class SettingsScreen extends StatelessWidget {
                   trailing: const Icon(Icons.chevron_right_rounded),
                   onTap: () => _showAbout(context),
                 ),
-                const Divider(indent: AppSpacing.lg, endIndent: AppSpacing.lg),
-                // Google Play requires the privacy policy to be linked inside
-                // the app as well as on the store listing.
-                ListTile(
-                  leading: const Icon(Icons.privacy_tip_outlined),
-                  title: Text(l.privacyPolicy),
-                  trailing: const Icon(Icons.open_in_new_rounded),
-                  onTap: () async {
-                    final messenger = ScaffoldMessenger.maybeOf(context);
-                    final failed = l.linkOpenFailed;
-                    if (!await openExternal(AppConstants.privacyPolicyUrl)) {
-                      messenger?.showSnackBar(SnackBar(content: Text(failed)));
-                    }
-                  },
-                ),
               ],
             ),
           ),
