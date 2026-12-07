@@ -57,3 +57,6 @@ app.*.map.json
 
 # Gradle build output
 /android/build/
+
+# Node dependencies (admin app, backend tests)
+node_modules/

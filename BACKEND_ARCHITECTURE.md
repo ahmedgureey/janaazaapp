@@ -2,6 +2,8 @@
 
 > Phase 5 · 2026-11-27 · **Status: designed, NOT deployed.** No remote infrastructure was created.
 
+> **Update 2026-12-07:** the schema moved to `backend/supabase/migrations/` and now backs the admin panel (`admin/`, see `ADMIN_PANEL_PLAN.md`). `content_admins` was replaced by `admin_profiles` + `admin_roles`; approval/publishing is enforced by a trigger (approver must be a scholar, publisher must be a different person), MFA is required for every admin, and an append-only `audit_log` records all changes. Setup steps: `admin/README.md`. Still not deployed.
+
 ## 1. Is a backend necessary?
 
 **Not for the app to work.** All guidance is bundled. A remote location is needed **only** to deliver content corrections without releasing a new app version.

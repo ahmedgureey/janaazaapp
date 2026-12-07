@@ -1,0 +1,11 @@
+{
+  "name": "hage-janaazo-backend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/admin_foundation.test.mjs supabase/migrations/20261207000000_admin_foundation.sql"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.3.0"
+  }
+}
