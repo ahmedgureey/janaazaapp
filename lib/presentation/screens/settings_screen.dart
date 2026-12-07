@@ -132,13 +132,6 @@ class SettingsScreen extends StatelessWidget {
                   trailing: const Icon(Icons.chevron_right_rounded),
                   onTap: () => _showAbout(context),
                 ),
-                const Divider(height: 1),
-                ListTile(
-                  leading: const Icon(Icons.privacy_tip_outlined),
-                  title: Text(l.privacyPolicy),
-                  trailing: const Icon(Icons.open_in_new_rounded),
-                  onTap: () => _openPrivacyPolicy(context),
-                ),
               ],
             ),
           ),
@@ -147,15 +140,6 @@ class SettingsScreen extends StatelessWidget {
         ],
       ),
     );
-  }
-
-  /// Opens the public privacy policy in the browser (required by Google Play).
-  Future<void> _openPrivacyPolicy(BuildContext context) async {
-    final messenger = ScaffoldMessenger.maybeOf(context);
-    final failed = context.l10n.linkOpenFailed;
-    if (!await openExternal(AppConstants.privacyPolicyUrl)) {
-      messenger?.showSnackBar(SnackBar(content: Text(failed)));
-    }
   }
 
   /// Scaled down to fit rather than cut ("Taleef…") at large text sizes.

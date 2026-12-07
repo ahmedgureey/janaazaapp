@@ -414,11 +414,4 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get contactEmail => 'Email';
-
-  @override
-  String get privacyPolicy => 'Siyaasadda arrimaha gaarka ah';
-
-  @override
-  String get linkOpenFailed =>
-      'Bogga lama furi karo. Fadlan isku day mar kale.';
 }

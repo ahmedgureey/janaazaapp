@@ -418,10 +418,4 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get contactEmail => 'Email';
-
-  @override
-  String get privacyPolicy => 'Privacy policy';
-
-  @override
-  String get linkOpenFailed => 'Could not open the page. Please try again.';
 }

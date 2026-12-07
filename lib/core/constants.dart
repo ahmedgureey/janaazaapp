@@ -1,7 +1,7 @@
 /// App-wide constants.
 abstract final class AppConstants {
   /// Keep in sync with `version:` in pubspec.yaml.
-  static const String appVersion = '1.0.0';
+  static const String appVersion = '1.0.1';
 
   static const double minTextScale = 0.9;
   static const double maxTextScale = 1.4;
@@ -14,8 +14,4 @@ abstract final class AppConstants {
   static const String contactWhatsAppUrl = 'https://wa.me/252612341376';
   static const String contactEmail = 'ahmedgureey2018@gmail.com';
   static const String contactMailUrl = 'mailto:ahmedgureey2018@gmail.com';
-
-  /// Public privacy policy (docs/privacy-policy.html on GitHub Pages). Also
-  /// entered in Play Console → App content → Privacy policy.
-  static const String privacyPolicyUrl = 'https://ahmedgureey.github.io/janaazaapp/privacy-policy.html';
 }

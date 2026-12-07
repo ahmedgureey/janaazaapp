@@ -840,18 +840,6 @@ abstract class AppLocalizations {
   /// In so, this message translates to:
   /// **'Email'**
   String get contactEmail;
-
-  /// Settings row that opens the public privacy policy web page
-  ///
-  /// In so, this message translates to:
-  /// **'Siyaasadda arrimaha gaarka ah'**
-  String get privacyPolicy;
-
-  /// No description provided for @linkOpenFailed.
-  ///
-  /// In so, this message translates to:
-  /// **'Bogga lama furi karo. Fadlan isku day mar kale.'**
-  String get linkOpenFailed;
 }
 
 class _AppLocalizationsDelegate

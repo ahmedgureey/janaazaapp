@@ -233,10 +233,5 @@
   "@contactTitle": {
     "description": "Settings section with the contact card"
   },
-  "contactEmail": "Email",
-  "privacyPolicy": "Siyaasadda arrimaha gaarka ah",
-  "@privacyPolicy": {
-    "description": "Settings row that opens the public privacy policy web page"
-  },
-  "linkOpenFailed": "Bogga lama furi karo. Fadlan isku day mar kale."
+  "contactEmail": "Email"
 }
