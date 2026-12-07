@@ -28,7 +28,7 @@ if (!hasReleaseKey && gradle.startParameter.taskNames.any { it.contains("bundleR
 
 android {
     // Final Google Play ID. Never change it after the first upload.
-    namespace = "com.hagejanaazo.app"
+    namespace = "com.hage.janaazo"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 
@@ -39,7 +39,7 @@ android {
 
     defaultConfig {
         // Permanent store ID (Google Play package name).
-        applicationId = "com.hagejanaazo.app"
+        applicationId = "com.hage.janaazo"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = flutter.minSdkVersion

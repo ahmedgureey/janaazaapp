@@ -1,4 +1,4 @@
-package com.hagejanaazo.app
+package com.hage.janaazo
 
 import android.content.ActivityNotFoundException
 import android.content.Intent
