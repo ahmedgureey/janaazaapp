@@ -174,6 +174,13 @@ class AppLocalizationsSo extends AppLocalizations {
   String get about => 'Ku saabsan';
 
   @override
+  String get privacyPolicy => 'Siyaasadda asturnaanta';
+
+  @override
+  String get linkOpenFailed =>
+      'Link-ga lama furi karo. Fadlan mar kale isku day.';
+
+  @override
   String get aboutBody =>
       'Hage Janaazo waa hage bilaash ah oo qoysaska iyo mutadawiciinta ku caawiya diyaarinta janaasada, tallaabo-tallaabo.';
 

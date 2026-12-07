@@ -225,7 +225,8 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.textContaining('weli lama diyaarin'), findsNothing);
     expect(find.text('Cusboonaysiinta nuxurka'), findsNothing); // section removed
-    expect(find.text('Siyaasadda asturnaanta'), findsNothing);
+    // Re-added 2026-12-03: Google Play requires an in-app privacy policy link.
+    expect(find.text('Siyaasadda asturnaanta'), findsOneWidget);
     expect(find.text('Ku saabsan'), findsOneWidget);
   });
 

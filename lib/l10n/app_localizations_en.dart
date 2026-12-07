@@ -180,6 +180,12 @@ class AppLocalizationsEn extends AppLocalizations {
   String get about => 'About';
 
   @override
+  String get privacyPolicy => 'Privacy policy';
+
+  @override
+  String get linkOpenFailed => 'Could not open the link. Please try again.';
+
+  @override
   String get aboutBody =>
       'Hage Janaazo is a free guide that helps families and volunteers prepare a funeral, step by step.';
 

@@ -412,6 +412,18 @@ abstract class AppLocalizations {
   /// **'Ku saabsan'**
   String get about;
 
+  /// No description provided for @privacyPolicy.
+  ///
+  /// In so, this message translates to:
+  /// **'Siyaasadda asturnaanta'**
+  String get privacyPolicy;
+
+  /// No description provided for @linkOpenFailed.
+  ///
+  /// In so, this message translates to:
+  /// **'Link-ga lama furi karo. Fadlan mar kale isku day.'**
+  String get linkOpenFailed;
+
   /// No description provided for @aboutBody.
   ///
   /// In so, this message translates to:
