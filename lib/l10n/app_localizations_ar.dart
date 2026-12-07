@@ -428,4 +428,11 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get contactEmail => 'الْبَرِيدُ الْإِلِكْتُرُونِيُّ';
+
+  @override
+  String get privacyPolicy => 'سِيَاسَةُ الْخُصُوصِيَّةِ';
+
+  @override
+  String get linkOpenFailed =>
+      'تَعَذَّرَ فَتْحُ الصَّفْحَةِ. يُرْجَى الْمُحَاوَلَةُ مَرَّةً أُخْرَى.';
 }

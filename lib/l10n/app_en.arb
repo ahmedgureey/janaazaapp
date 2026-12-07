@@ -123,5 +123,7 @@
   "contactTitle": "Contact",
   "contactWhatsApp": "WhatsApp",
   "contactOpenFailed": "Could not open it. Please dial the number yourself.",
-  "contactEmail": "Email"
+  "contactEmail": "Email",
+  "privacyPolicy": "Privacy policy",
+  "linkOpenFailed": "Could not open the page. Please try again."
 }

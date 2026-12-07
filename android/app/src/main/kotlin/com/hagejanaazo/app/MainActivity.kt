@@ -1,4 +1,4 @@
-package com.example.hagahajanazada
+package com.hagejanaazo.app
 
 import android.content.ActivityNotFoundException
 import android.content.Intent

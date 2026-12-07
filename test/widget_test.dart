@@ -1,8 +1,10 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hagahajanazada/app.dart';
 import 'package:hagahajanazada/application/app_settings.dart';
+import 'package:hagahajanazada/core/constants.dart';
 import 'package:hagahajanazada/core/l10n/l10n.dart';
 import 'package:hagahajanazada/data/preferences_repository.dart';
 import 'package:hagahajanazada/domain/models.dart';
@@ -210,6 +212,33 @@ void main() {
         await tester.pumpAndSettle();
         await _tapScrolledFind(tester, find.text(l.about));
         expect(find.text(l.updatesTitle), findsNothing);
+        expect(tester.takeException(), isNull);
+      });
+    }
+
+    for (final lang in AppLanguage.values) {
+      testWidgets('settings links to the privacy policy (${lang.code})', (tester) async {
+        final s = await _settings(locale: lang.code);
+        await _pump(tester, s, _sizes[1]);
+        final l = AppLocalizations.of(tester.element(find.byType(Scaffold).first));
+        await tester.tap(find.text(l.navSettings));
+        await tester.pumpAndSettle();
+        // Fake the platform link opener: record the URL, report failure.
+        final opened = <Object?>[];
+        tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(
+          const MethodChannel('hagaha/external'),
+          (call) async {
+            opened.add(call.arguments);
+            return false;
+          },
+        );
+        addTearDown(() => tester.binding.defaultBinaryMessenger
+            .setMockMethodCallHandler(const MethodChannel('hagaha/external'), null));
+        await _tapScrolledFind(tester, find.text(l.privacyPolicy));
+        await tester.tap(find.text(l.privacyPolicy));
+        await tester.pumpAndSettle();
+        expect(opened, [AppConstants.privacyPolicyUrl]);
+        expect(find.text(l.linkOpenFailed), findsOneWidget);
         expect(tester.takeException(), isNull);
       });
     }

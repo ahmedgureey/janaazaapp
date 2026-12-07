@@ -27,8 +27,8 @@ if (!hasReleaseKey && gradle.startParameter.taskNames.any { it.contains("bundleR
 }
 
 android {
-    // RELEASE BLOCKER: replace com.example with the final ID (ANDROID_RELEASE_GUIDE.md).
-    namespace = "com.example.hagahajanazada"
+    // Final Google Play ID. Never change it after the first upload.
+    namespace = "com.hagejanaazo.app"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 
@@ -38,8 +38,8 @@ android {
     }
 
     defaultConfig {
-        // RELEASE BLOCKER: final application ID still to be chosen.
-        applicationId = "com.example.hagahajanazada"
+        // Permanent store ID (Google Play package name).
+        applicationId = "com.hagejanaazo.app"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = flutter.minSdkVersion
