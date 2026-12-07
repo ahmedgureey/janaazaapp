@@ -60,3 +60,6 @@ app.*.map.json
 
 # Node dependencies (admin app, backend tests)
 node_modules/
+
+# Numbered release bundles (android/app/build.gradle.kts copies them here)
+/releases/

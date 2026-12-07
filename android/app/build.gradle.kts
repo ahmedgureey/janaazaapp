@@ -84,3 +84,17 @@ kotlin {
 flutter {
     source = "../.."
 }
+
+// Every release bundle also gets a numbered copy in <project>/releases/, e.g.
+// hage-janaazo-1.0.1-2.aab (version name - version code), so a new build never
+// replaces an earlier one. build/.../app-release.aab is still written as usual.
+val copyNumberedReleaseBundle by tasks.registering(Copy::class) {
+    val versionName = flutter.versionName
+    val versionCode = flutter.versionCode
+    from(layout.buildDirectory.file("outputs/bundle/release/app-release.aab"))
+    into(rootProject.file("../releases"))
+    rename { "hage-janaazo-$versionName-$versionCode.aab" }
+}
+tasks.matching { it.name == "bundleRelease" }.configureEach {
+    finalizedBy(copyNumberedReleaseBundle)
+}
