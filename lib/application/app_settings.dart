@@ -38,6 +38,16 @@ class AppSettings extends ChangeNotifier {
   /// Online update controls; null when updates are unavailable (e.g. web).
   ContentUpdateController? updates;
 
+  /// Store link when this build is too old (see AppUpdateCheck); while set,
+  /// the app shows only the update screen.
+  String? get requiredUpdateUrl => _requiredUpdateUrl;
+  String? _requiredUpdateUrl;
+  set requiredUpdateUrl(String? url) {
+    if (url == _requiredUpdateUrl) return;
+    _requiredUpdateUrl = url;
+    notifyListeners();
+  }
+
   AppLanguage _language;
   AppThemeChoice _themeChoice;
   double _textScale;

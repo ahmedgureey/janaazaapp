@@ -414,4 +414,18 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get contactEmail => 'Email';
+
+  @override
+  String get updateRequiredTitle => 'Cusboonaysii app-ka';
+
+  @override
+  String get updateRequiredBody =>
+      'Nooc cusub oo Hage Janaazo ah ayaa diyaar ah. Fadlan cusboonaysii si aad u sii isticmaasho.';
+
+  @override
+  String get updateNow => 'Cusboonaysii';
+
+  @override
+  String get updateOpenFailed =>
+      'Dukaanka lama furi karo. Ka raadi Hage Janaazo Play Store ama App Store.';
 }

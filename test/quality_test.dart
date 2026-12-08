@@ -140,6 +140,7 @@ void main() {
       final pub = File('pubspec.yaml').readAsStringSync();
       final m = RegExp(r'^version:\s*([0-9.]+)\+(\d+)', multiLine: true).firstMatch(pub)!;
       expect(AppConstants.appVersion, m.group(1));
+      expect(AppConstants.appBuild, int.parse(m.group(2)!));
     });
 
     test('no debug banner and no hard-coded update URL', () {

@@ -233,5 +233,21 @@
   "@contactTitle": {
     "description": "Settings section with the contact card"
   },
-  "contactEmail": "Email"
+  "contactEmail": "Email",
+  "updateRequiredTitle": "Cusboonaysii app-ka",
+  "@updateRequiredTitle": {
+    "description": "Title of the screen shown when this app version is too old"
+  },
+  "updateRequiredBody": "Nooc cusub oo Hage Janaazo ah ayaa diyaar ah. Fadlan cusboonaysii si aad u sii isticmaasho.",
+  "@updateRequiredBody": {
+    "description": "Explains that the user must update the app"
+  },
+  "updateNow": "Cusboonaysii",
+  "@updateNow": {
+    "description": "Button that opens the app store"
+  },
+  "updateOpenFailed": "Dukaanka lama furi karo. Ka raadi Hage Janaazo Play Store ama App Store.",
+  "@updateOpenFailed": {
+    "description": "Shown when the store link could not be opened"
+  }
 }

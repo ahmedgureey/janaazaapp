@@ -123,5 +123,9 @@
   "contactTitle": "التَّوَاصُلُ",
   "contactWhatsApp": "واتساب",
   "contactOpenFailed": "تَعَذَّرَ الْفَتْحُ. يُرْجَى الِاتِّصَالُ بِالرَّقْمِ يَدَوِيًّا.",
-  "contactEmail": "الْبَرِيدُ الْإِلِكْتُرُونِيُّ"
+  "contactEmail": "الْبَرِيدُ الْإِلِكْتُرُونِيُّ",
+  "updateRequiredTitle": "يلزم التحديث",
+  "updateRequiredBody": "يتوفر إصدار جديد من Hage Janaazo. يرجى التحديث لمتابعة استخدام التطبيق.",
+  "updateNow": "تحديث",
+  "updateOpenFailed": "تعذّر فتح المتجر. ابحث عن Hage Janaazo في Play Store أو App Store."
 }

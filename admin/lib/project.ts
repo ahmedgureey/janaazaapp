@@ -12,12 +12,14 @@ const GRADLE = path.join(REPO_ROOT, 'android', 'app', 'build.gradle.kts')
 // No end anchor: keeps the line's own ending (CRLF or LF) untouched on replace.
 const PUBSPEC_RE = /^version:[ \t]*(\d+\.\d+\.\d+)\+(\d+)(?=[ \t]*\r?$)/m
 const CONSTANTS_RE = /(static const String appVersion = ')([^']*)(';)/
+const BUILD_RE = /(static const int appBuild = )(\d+)(;)/
 
 export type ProjectInfo = {
   applicationId: string | null
   pubspecVersion: string | null // 1.0.1
   pubspecBuild: number | null // 3
   constantsVersion: string | null
+  constantsBuild: number | null
   contentVersion: string | null
   errors: string[]
 }
@@ -44,6 +46,7 @@ export async function readProject(): Promise<ProjectInfo> {
   } catch {
     errors.push('assets/content/manifest.json is not valid JSON.')
   }
+  const consBuild = constants?.match(BUILD_RE)
   const appId = gradle?.match(/applicationId\s*=\s*"([^"]+)"/)
 
   return {
@@ -51,6 +54,7 @@ export async function readProject(): Promise<ProjectInfo> {
     pubspecVersion: pub?.[1] ?? null,
     pubspecBuild: pub ? Number(pub[2]) : null,
     constantsVersion: cons?.[2] ?? null,
+    constantsBuild: consBuild ? Number(consBuild[2]) : null,
     contentVersion,
     errors,
   }
@@ -68,7 +72,7 @@ export function nextVersion(version: string, kind: BumpKind) {
 
 /**
  * Writes the new version to pubspec.yaml (`version: X.Y.Z+N`) and
- * lib/core/constants.dart (`appVersion`), keeping both in step.
+ * lib/core/constants.dart (`appVersion`, and `appBuild` when present), keeping them in step.
  */
 export async function writeAppVersion(versionName: string, build: number) {
   if (!/^\d{1,4}\.\d{1,4}\.\d{1,4}$/.test(versionName) || !Number.isInteger(build) || build < 1) {
@@ -78,5 +82,5 @@ export async function writeAppVersion(versionName: string, build: number) {
   if (!pubspec || !PUBSPEC_RE.test(pubspec)) throw new Error('pubspec.yaml version line not found')
   if (!constants || !CONSTANTS_RE.test(constants)) throw new Error('constants.dart appVersion not found')
   await fs.writeFile(PUBSPEC, pubspec.replace(PUBSPEC_RE, `version: ${versionName}+${build}`), 'utf8')
-  await fs.writeFile(CONSTANTS, constants.replace(CONSTANTS_RE, `$1${versionName}$3`), 'utf8')
+  await fs.writeFile(CONSTANTS, constants.replace(CONSTANTS_RE, `$1${versionName}$3`).replace(BUILD_RE, `$1${build}$3`), 'utf8')
 }
