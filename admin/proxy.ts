@@ -4,9 +4,14 @@ import { SESSION_COOKIE, authEnabled, verifySessionToken } from '@/lib/session'
 // Online (Coolify) the admin requires a password; locally without
 // ADMIN_PASSWORD it stays open because it only listens on 127.0.0.1.
 export async function proxy(request: NextRequest) {
+  if (request.nextUrl.pathname === '/api/health') return NextResponse.next()
   if (!authEnabled()) {
     if (process.env.NODE_ENV === 'production' && process.env.ALLOW_NO_PASSWORD !== 'true') {
-      return new NextResponse('ADMIN_PASSWORD is not set. Refusing to serve the admin without sign-in.', { status: 503 })
+      return new NextResponse(
+        'Hage Janaazo admin: ADMIN_PASSWORD is not set, so the admin stays closed.\n' +
+          'In Coolify, add ADMIN_PASSWORD and ADMIN_SESSION_SECRET as runtime environment variables and redeploy.',
+        { status: 503, headers: { 'content-type': 'text/plain; charset=utf-8' } },
+      )
     }
     return NextResponse.next()
   }

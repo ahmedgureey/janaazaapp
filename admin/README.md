@@ -34,7 +34,7 @@ Online the admin needs a password, keeps its records on a persistent volume, and
    - `ADMIN_PASSWORD` = a long password (16+ characters)
    - `ADMIN_SESSION_SECRET` = 32+ random characters (e.g. `openssl rand -hex 32`)
 6. **Persistent storage → + Add → Volume mount:** destination path `/data`. Without it, release records are lost on every redeploy.
-7. **Deploy.** Health check uses `/login`. Without `ADMIN_PASSWORD` the app answers 503 on purpose.
+7. **Deploy.** Health check uses `/api/health`. Without `ADMIN_PASSWORD` every page answers 503 on purpose and the container log says which setting is missing.
 
 ### 2. Cloudflare DNS (taagerso.com)
 - `hagejanaazo` → already points to the Coolify server. Keep **SSL/TLS mode = Full (strict)**.
