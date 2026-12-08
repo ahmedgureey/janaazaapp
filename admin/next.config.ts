@@ -10,6 +10,8 @@ const securityHeaders = [
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
+  // Self-contained server for the Docker image (Coolify).
+  output: "standalone",
   async headers() {
     return [{ source: '/:path*', headers: securityHeaders }]
   },

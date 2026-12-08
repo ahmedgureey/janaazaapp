@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import { readData, sortReleases, maxBuild, TRACK_LABELS, PLATFORM_LABELS, type Release } from '@/lib/releases'
-import { readProject, nextVersion } from '@/lib/project'
+import { readProject, nextVersion, versionBumpAllowed } from '@/lib/project'
 import { StatusBadge } from '@/components/StatusBadge'
 import { BumpVersionForm } from '@/components/BumpVersionForm'
 import { formatDate, formatDateTime } from '@/lib/format'
@@ -39,7 +39,7 @@ export default async function HomePage() {
     <div className="space-y-8">
       <section className="grid gap-4 lg:grid-cols-3">
         <div className="card lg:col-span-1">
-          <h2 className="text-xs font-semibold uppercase tracking-wide text-ink-muted">Current code</h2>
+          <h2 className="text-xs font-semibold uppercase tracking-wide text-ink-muted">{versionBumpAllowed() ? 'Current code' : 'Code in this deployment'}</h2>
           <div className="mt-1 font-mono text-3xl font-semibold text-brand-900">{current ?? '—'}</div>
           <dl className="mt-3 space-y-1 text-sm">
             <Row label="App ID" value={project.applicationId ?? '—'} mono />
@@ -105,13 +105,13 @@ export default async function HomePage() {
         )}
       </section>
 
-      <section className="card">
+      {versionBumpAllowed() && <section className="card">
         <h2 className="font-semibold">Prepare the next version</h2>
         <p className="mt-1 text-sm text-ink-muted">
           Updates <code>pubspec.yaml</code> and <code>lib/core/constants.dart</code> (<code>appVersion</code> and <code>appBuild</code>) together. The build number is always one higher than any build so far.
         </p>
         <div className="mt-4"><BumpVersionForm current={current ?? '—'} previews={previews} /></div>
-      </section>
+      </section>}
 
       <section className="card">
         <h2 className="font-semibold">Change history</h2>

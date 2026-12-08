@@ -1,0 +1,15 @@
+# Docker build context is the repo root (admin/Dockerfile); keep it small.
+**/node_modules
+**/.next
+build/
+.dart_tool/
+releases/
+android/app/release/
+android/build/
+ios/Pods/
+**/*.jks
+**/*.keystore
+android/key.properties
+**/.env
+**/.env*.local
+.git

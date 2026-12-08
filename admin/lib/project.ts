@@ -2,8 +2,14 @@ import 'server-only'
 import { promises as fs } from 'node:fs'
 import path from 'node:path'
 
-// The Flutter app lives one folder up from admin/.
-export const REPO_ROOT = path.resolve(process.cwd(), '..')
+// The Flutter app lives one folder up from admin/. In the Docker image the
+// few files read here are copied to PROJECT_ROOT at build time.
+export const REPO_ROOT = process.env.PROJECT_ROOT || path.resolve(/* turbopackIgnore: true */ process.cwd(), '..')
+
+/** Editing pubspec.yaml only makes sense in a local checkout, not on the server. */
+export function versionBumpAllowed() {
+  return process.env.ALLOW_VERSION_BUMP !== 'false'
+}
 const PUBSPEC = path.join(REPO_ROOT, 'pubspec.yaml')
 const CONSTANTS = path.join(REPO_ROOT, 'lib', 'core', 'constants.dart')
 const MANIFEST = path.join(REPO_ROOT, 'assets', 'content', 'manifest.json')

@@ -5,7 +5,7 @@ import {
   createRelease, deleteRelease, logHistory, maxBuild, readData, updateRelease,
   type Platform, type ReleaseInput, type Status, type Track,
 } from '@/lib/releases'
-import { nextVersion, readProject, writeAppVersion, type BumpKind } from '@/lib/project'
+import { nextVersion, readProject, versionBumpAllowed, writeAppVersion, type BumpKind } from '@/lib/project'
 
 // `values` and `attempt` let the form show what was typed after an error
 // (React resets forms after an action).
@@ -49,6 +49,7 @@ export async function removeRelease(form: FormData) {
 
 /** Raises the app version in pubspec.yaml and constants.dart for the next build. */
 export async function bumpVersion(_prev: FormState, form: FormData): Promise<FormState> {
+  if (!versionBumpAllowed()) return { errors: ['Changing the version is only possible in the local admin (your computer).'] }
   const kind = str(form, 'kind') as BumpKind
   if (!['major', 'minor', 'patch', 'build'].includes(kind)) return { errors: ['Choose what to increase.'] }
   const project = await readProject()

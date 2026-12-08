@@ -5,7 +5,11 @@ import path from 'node:path'
 
 // App-version records live in a JSON file in the repo, so git history is the
 // long-term backup and every change is also listed in `history`.
-export const DATA_FILE = path.join(process.cwd(), 'data', 'app-releases.json')
+// Bundled copy (committed in admin/data/). Online, RELEASES_DATA_FILE points at
+// a persistent volume (e.g. /data/app-releases.json); it is seeded from the
+// bundled copy the first time.
+const BUNDLED_FILE = path.join(/* turbopackIgnore: true */ process.cwd(), 'data', 'app-releases.json')
+export const DATA_FILE = process.env.RELEASES_DATA_FILE || BUNDLED_FILE
 
 export const PLATFORMS = ['android', 'ios'] as const
 export const TRACKS = ['internal', 'closed', 'open', 'production'] as const
@@ -68,8 +72,17 @@ export async function readData(): Promise<ReleaseData> {
     const raw = JSON.parse(await fs.readFile(DATA_FILE, 'utf8')) as Partial<ReleaseData>
     return { releases: raw.releases ?? [], history: raw.history ?? [] }
   } catch (e) {
-    if ((e as NodeJS.ErrnoException).code === 'ENOENT') return { releases: [], history: [] }
-    throw e
+    if ((e as NodeJS.ErrnoException).code !== 'ENOENT') throw e
+    if (DATA_FILE !== BUNDLED_FILE) {
+      try {
+        const seed = JSON.parse(await fs.readFile(BUNDLED_FILE, 'utf8')) as ReleaseData
+        await writeData(seed)
+        return { releases: seed.releases ?? [], history: seed.history ?? [] }
+      } catch {
+        // no bundled copy: start empty
+      }
+    }
+    return { releases: [], history: [] }
   }
 }
 
