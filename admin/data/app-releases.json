@@ -1,0 +1,84 @@
+{
+  "releases": [
+    {
+      "id": "ce21a34e-0ef8-47ca-9f48-25261288af15",
+      "platform": "android",
+      "versionName": "1.0.0",
+      "buildNumber": 1,
+      "track": "internal",
+      "status": "replaced",
+      "rolloutPercent": null,
+      "releaseDate": "2026-12-07",
+      "contentVersion": "2026.11.28-4",
+      "bundleFile": "",
+      "notes": {
+        "so": "",
+        "ar": "",
+        "en": ""
+      },
+      "internalNotes": "First release build (commit 6c4fee4), built with app ID com.hagejanaazo.app before the switch to com.hage.janaazo. Track and store status were not recorded; update if needed.",
+      "createdAt": "2026-12-08T00:00:00.000Z",
+      "updatedAt": "2026-12-08T00:00:00.000Z"
+    },
+    {
+      "id": "e2b647db-1b2d-423d-be92-d31a3921ab75",
+      "platform": "android",
+      "versionName": "1.0.1",
+      "buildNumber": 2,
+      "track": "closed",
+      "status": "uploaded",
+      "rolloutPercent": null,
+      "releaseDate": "2026-12-07",
+      "contentVersion": "2026.11.28-4",
+      "bundleFile": "releases/hage-janaazo-1.0.1-2.aab",
+      "notes": {
+        "so": "",
+        "ar": "",
+        "en": ""
+      },
+      "internalNotes": "Closed testing build (commit 93d006f): merged main, removed the in-app privacy policy link.",
+      "createdAt": "2026-12-08T00:00:00.000Z",
+      "updatedAt": "2026-12-08T00:00:00.000Z"
+    },
+    {
+      "id": "4bde3225-dc18-48cd-b493-ccc27381e1e3",
+      "platform": "android",
+      "versionName": "1.0.1",
+      "buildNumber": 3,
+      "track": "internal",
+      "status": "uploaded",
+      "rolloutPercent": null,
+      "releaseDate": "2026-12-07",
+      "contentVersion": "2026.11.28-4",
+      "bundleFile": "releases/hage-janaazo-1.0.1-3.aab",
+      "notes": {
+        "so": "",
+        "ar": "",
+        "en": ""
+      },
+      "internalNotes": "Internal testing build (commit 0e09f8c). Build 2 is used by closed testing.",
+      "createdAt": "2026-12-08T00:00:00.000Z",
+      "updatedAt": "2026-12-08T00:00:00.000Z"
+    }
+  ],
+  "history": [
+    {
+      "at": "2026-12-08T00:00:00.000Z",
+      "action": "created",
+      "releaseId": "4bde3225-dc18-48cd-b493-ccc27381e1e3",
+      "summary": "Added Android 1.0.1 (3) from git history"
+    },
+    {
+      "at": "2026-12-08T00:00:00.000Z",
+      "action": "created",
+      "releaseId": "e2b647db-1b2d-423d-be92-d31a3921ab75",
+      "summary": "Added Android 1.0.1 (2) from git history"
+    },
+    {
+      "at": "2026-12-08T00:00:00.000Z",
+      "action": "created",
+      "releaseId": "ce21a34e-0ef8-47ca-9f48-25261288af15",
+      "summary": "Added Android 1.0.0 (1) from git history"
+    }
+  ]
+}

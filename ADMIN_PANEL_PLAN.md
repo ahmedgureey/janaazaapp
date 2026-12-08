@@ -2,6 +2,8 @@
 
 > 2026-12-07 · Based on release 1.0.0 (build 1), app ID `com.hage.janaazo` · **Status: plan only, nothing built or deployed.**
 
+> **Scope change 2026-12-08:** the owner chose to keep the admin to **app versions only** (§3.6), as a local tool with no Supabase and no sign-in. It is built in `admin/` (see `admin/README.md`). The rest of this plan (content, review, admins, teams, audit log, app users) is on hold; the phase 1 Supabase schema stays in `backend/` unused.
+
 ## 0. What the app is today (and why it shapes this plan)
 
 | Fact (from the code) | What it means for the admin panel |
