@@ -1,4 +1,4 @@
-# Docker build context is the repo root (admin/Dockerfile); keep it small.
+# Docker build context is the repo root (Dockerfile = admin image); keep it small.
 **/node_modules
 **/.next
 build/

@@ -27,7 +27,7 @@ Online the admin needs a password, keeps its records on a persistent volume, and
 
 ### 1. Coolify: create the app
 1. **+ New → Application → Public repository** (or your GitHub App): `https://github.com/ahmedgureey/janaazaapp`, branch `main`.
-2. **Build pack:** Dockerfile. **Base directory:** `/`. **Dockerfile location:** `/admin/Dockerfile`.
+2. **Build pack:** Dockerfile. **Base directory:** `/`. **Dockerfile location:** `/Dockerfile` (the defaults; the file is at the repo root).
 3. **Ports exposes:** `3000`.
 4. **Domains:** `https://hagejanaazo.taagerso.com,https://www.hagejanaazo.taagerso.com` (Coolify gets the certificates). Under *Advanced*, set **Redirect** to non-www.
 5. **Environment variables** (mark both as secret, *not* build variables):

@@ -1,6 +1,7 @@
 # Hage Janaazo app-versions admin — image for Coolify.
-# Build context: the REPOSITORY ROOT (so the app's version files can be read).
-#   Coolify: Base Directory "/", Dockerfile Location "/admin/Dockerfile".
+# Build context: the repository root (so the app's version files can be read).
+#   Coolify: Build Pack "Dockerfile", Base Directory "/", Dockerfile Location "/Dockerfile" (defaults).
+#   The Flutter app itself is not built here; this image is only the admin.
 
 FROM node:22-alpine AS deps
 WORKDIR /app
