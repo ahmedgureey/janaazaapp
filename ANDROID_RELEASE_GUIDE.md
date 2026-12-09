@@ -8,7 +8,7 @@
 |---|---|---|
 | Application ID | `com.hage.janaazo` | ✅ Final (set 2026-12-03). Permanent once uploaded |
 | Upload key | `~/.android-keys/janaazo-upload.jks` (alias `upload`), passwords in `~/.android-keys/janaazo-upload.key.properties`, copied to `android/key.properties` (git-ignored). SHA-256 `96:33:57:7F:…:83:13` | ✅ Back up both files. Losing them blocks future updates |
-| Forced updates | `backend/supabase/app_versions.sql` + `--dart-define=UPDATE_API_URL=…` and `UPDATE_API_KEY=…` | 📝 Off until a backend exists; builds without the defines never check |
+| Forced updates | Admin → *Update rules* (served at `https://hagejanaazo.taagerso.com/api/app-versions`). Build with `--dart-define=UPDATE_API_URL=https://hagejanaazo.taagerso.com` | ✅ From 1.0.1+4; builds without the define never check |
 | App label | `Hagidda Janaasada` | ✅ |
 | Version | versionName `1.0.0`, versionCode `1` (from `pubspec.yaml` `1.0.0+1`) | ✅ Increase `+N` for every upload |
 | SDK levels | compileSdk 36, **targetSdk 36**, minSdk 24 | ✅ Google Play requires target API 36 for new apps and updates (since 2026-08-31) |

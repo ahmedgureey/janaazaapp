@@ -3,7 +3,9 @@ import { readData, sortReleases, maxBuild, TRACK_LABELS, PLATFORM_LABELS, type R
 import { readProject, nextVersion, versionBumpAllowed } from '@/lib/project'
 import { StatusBadge } from '@/components/StatusBadge'
 import { BumpVersionForm } from '@/components/BumpVersionForm'
-import { formatDate, formatDateTime } from '@/lib/format'
+import { formatDate, formatDateTime, timeAgo } from '@/lib/format'
+import { UpdateRuleCard } from '@/components/UpdateRuleCard'
+import { highestAvailableBuild, ruleFor } from '@/lib/updateRules'
 
 export const dynamic = 'force-dynamic'
 
@@ -76,6 +78,33 @@ export default async function HomePage() {
         </section>
       )}
 
+      <section aria-labelledby="update-rules" className="space-y-3">
+        <div>
+          <h2 id="update-rules" className="font-semibold">Update rules</h2>
+          <p className="text-sm text-ink-muted">
+            Minimum and latest builds the server tells the app about. Builds below the minimum show only the “Update needed” screen.
+            Read by the app at <code>/api/app-versions</code> (builds 1.0.1+4 and later).
+          </p>
+        </div>
+        <div className="grid gap-4 lg:grid-cols-2">
+          {(['android', 'ios'] as const).map((platform) => {
+            const rule = ruleFor(data.updateRules, data.releases, platform)
+            return (
+              <UpdateRuleCard
+                key={platform}
+                platform={platform}
+                label={PLATFORM_LABELS[platform]}
+                minBuild={rule.minBuild}
+                latestBuild={rule.latestBuild}
+                storeUrl={rule.storeUrl}
+                updatedText={timeAgo(rule.updatedAt)}
+                liveBuild={highestAvailableBuild(data.releases, platform)}
+              />
+            )
+          })}
+        </div>
+      </section>
+
       <section className="card">
         <div className="flex items-baseline justify-between">
           <h2 className="font-semibold">All releases</h2>
@@ -123,7 +152,7 @@ export default async function HomePage() {
               <li key={i} className="flex items-baseline justify-between gap-4 py-2">
                 <span>
                   {h.summary}
-                  {h.changes && h.action === 'updated' && (
+                  {h.changes && (h.action === 'updated' || h.action === 'update_rule_changed') && (
                     <span className="text-ink-muted"> — {Object.entries(h.changes).map(([k, [a, b]]) => `${k}: ${show(a)} → ${show(b)}`).join('; ')}</span>
                   )}
                 </span>

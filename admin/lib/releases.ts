@@ -57,36 +57,44 @@ export type Release = {
 
 export type HistoryEntry = {
   at: string
-  action: 'created' | 'updated' | 'deleted' | 'version_bumped'
+  action: 'created' | 'updated' | 'deleted' | 'version_bumped' | 'update_rule_changed'
   releaseId: string | null
   summary: string
   changes?: Record<string, [unknown, unknown]>
 }
 
-export type ReleaseData = { releases: Release[]; history: HistoryEntry[] }
+/** What the app is told at launch (public endpoint /api/app-versions). */
+export type UpdateRule = {
+  minBuild: number // builds below this must update (forced)
+  latestBuild: number // newest build in the store
+  storeUrl: string // where the update screen sends people (https only)
+  updatedAt: string | null
+}
+
+export type ReleaseData = { releases: Release[]; history: HistoryEntry[]; updateRules: Partial<Record<Platform, UpdateRule>> }
 
 export type ReleaseInput = Omit<Release, 'id' | 'createdAt' | 'updatedAt'>
 
 export async function readData(): Promise<ReleaseData> {
   try {
     const raw = JSON.parse(await fs.readFile(DATA_FILE, 'utf8')) as Partial<ReleaseData>
-    return { releases: raw.releases ?? [], history: raw.history ?? [] }
+    return { releases: raw.releases ?? [], history: raw.history ?? [], updateRules: raw.updateRules ?? {} }
   } catch (e) {
     if ((e as NodeJS.ErrnoException).code !== 'ENOENT') throw e
     if (DATA_FILE !== BUNDLED_FILE) {
       try {
         const seed = JSON.parse(await fs.readFile(BUNDLED_FILE, 'utf8')) as ReleaseData
         await writeData(seed)
-        return { releases: seed.releases ?? [], history: seed.history ?? [] }
+        return { releases: seed.releases ?? [], history: seed.history ?? [], updateRules: seed.updateRules ?? {} }
       } catch {
         // no bundled copy: start empty
       }
     }
-    return { releases: [], history: [] }
+    return { releases: [], history: [], updateRules: {} }
   }
 }
 
-async function writeData(data: ReleaseData) {
+export async function writeData(data: ReleaseData) {
   await fs.mkdir(path.dirname(DATA_FILE), { recursive: true })
   const tmp = `${DATA_FILE}.${process.pid}.tmp`
   await fs.writeFile(tmp, JSON.stringify(data, null, 2) + '\n', 'utf8')

@@ -41,7 +41,6 @@ Future<void> main() async {
     settings.updates?.autoCheckIfDue();
     settings.requiredUpdateUrl = await AppUpdateCheck(
       baseUrl: AppUpdateCheck.configuredUrl,
-      apiKey: AppUpdateCheck.configuredKey,
       platform: _storePlatform(),
       build: AppConstants.appBuild,
     ).requiredUpdateUrl();

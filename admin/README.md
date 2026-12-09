@@ -16,7 +16,15 @@ Open http://127.0.0.1:3100
 - **All releases:** every build with platform, track, status, staged rollout %, release date, bundled content version, `.aab` file, store release notes (Somali, Arabic, English) and internal notes. Add, edit and delete records.
 - **Checks:** warns when `pubspec.yaml` and `constants.dart` disagree, when the build number is lower than one already recorded, or when the current build has no record. Refuses a build number that was already used (stores never accept it twice).
 - **Prepare the next version:** one click sets the next version in `pubspec.yaml` **and** `constants.dart` (new build only, patch, minor or major). The build number is always one higher than any build so far.
-- **Change history:** every add, edit, delete and version change, with old → new values.
+- **Update rules (Android / iOS):** minimum build, latest build and store link that the app reads at launch from the public address `/api/app-versions?platform=android|ios`. Builds below the minimum show only the "Update needed" screen. Safety check: the minimum build can never be higher than the newest build marked **Available to users**, so nobody gets stuck on an update they cannot download. The answer is cached for 5 minutes.
+- **Change history:** every add, edit, delete, version change and update-rule change, with old → new values.
+
+## Building the app so it checks for updates
+Add the admin address when building (from 1.0.1+4):
+```powershell
+flutter build appbundle --release --dart-define=UPDATE_API_URL=https://hagejanaazo.taagerso.com
+```
+Builds made without it never check.
 
 ## Where the data lives
 `admin/data/app-releases.json`. Commit it with your release commits, so git keeps a full backup and history.

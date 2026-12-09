@@ -4,7 +4,10 @@ import { SESSION_COOKIE, authEnabled, verifySessionToken } from '@/lib/session'
 // Online (Coolify) the admin requires a password; locally without
 // ADMIN_PASSWORD it stays open because it only listens on 127.0.0.1.
 export async function proxy(request: NextRequest) {
-  if (request.nextUrl.pathname === '/api/health') return NextResponse.next()
+  // Public endpoints: container health check, and the rules the mobile app reads.
+  if (request.nextUrl.pathname === '/api/health' || request.nextUrl.pathname === '/api/app-versions') {
+    return NextResponse.next()
+  }
   if (!authEnabled()) {
     if (process.env.NODE_ENV === 'production' && process.env.ALLOW_NO_PASSWORD !== 'true') {
       return new NextResponse(

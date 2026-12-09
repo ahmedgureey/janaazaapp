@@ -6,6 +6,7 @@ import {
   type Platform, type ReleaseInput, type Status, type Track,
 } from '@/lib/releases'
 import { nextVersion, readProject, versionBumpAllowed, writeAppVersion, type BumpKind } from '@/lib/project'
+import { saveRule } from '@/lib/updateRules'
 
 // `values` and `attempt` let the form show what was typed after an error
 // (React resets forms after an action).
@@ -70,4 +71,21 @@ export async function bumpVersion(_prev: FormState, form: FormData): Promise<For
   })
   revalidatePath('/', 'layout')
   return { errors: [] }
+}
+
+export type RuleFormState = { errors: string[]; saved?: number; values?: { minBuild: string; latestBuild: string; storeUrl: string } }
+
+/** Saves the forced-update rule for one platform (what /api/app-versions returns). */
+export async function saveUpdateRule(prev: RuleFormState, form: FormData): Promise<RuleFormState> {
+  const platform = str(form, 'platform') as Platform
+  if (platform !== 'android' && platform !== 'ios') return { errors: ['Unknown platform.'] }
+  const values = { minBuild: str(form, 'minBuild'), latestBuild: str(form, 'latestBuild'), storeUrl: str(form, 'storeUrl') }
+  const errors = await saveRule(platform, {
+    minBuild: Number(values.minBuild),
+    latestBuild: Number(values.latestBuild),
+    storeUrl: values.storeUrl,
+  })
+  if (errors.length) return { errors, values, saved: prev.saved }
+  revalidatePath('/', 'layout')
+  return { errors: [], saved: (prev.saved ?? 0) + 1 }
 }

@@ -1,3 +1,7 @@
+-- SUPERSEDED 2026-12-09: the app now reads update rules from the admin at
+-- https://hagejanaazo.taagerso.com/api/app-versions (admin → Update rules).
+-- Kept for reference only; do not deploy.
+--
 -- Hage Janaazo: forced app updates (NOT deployed yet).
 --
 -- The app reads one row per platform at launch (lib/data/app_update_check.dart).
