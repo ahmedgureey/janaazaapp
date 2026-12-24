@@ -12,15 +12,14 @@ Open http://127.0.0.1:3100
 
 ## What it does
 For **Android** and **iOS**, one card each:
-- **Latest build:** the newest build that is live in the store.
-- **Force update (switch, on by default):** on = everyone below the latest build sees a full-screen update page and cannot go back or use the app until they update. Off = they get a card they can close.
-- **Advanced: minimum build:** a floor that is forced even with the switch off (1 = nobody).
+- **Minimum build:** anyone on an older build sees a full-screen update page and can't continue.
+- **Latest build:** older builds (but not below the minimum) get a card they can close.
 - **Store link:** where the Update button sends people (https only).
 - **Update title / Update message:** your own words. Leave empty for the app's default text (Somali, Arabic or English).
 
-The app reads this at launch from the public address `/api/app-versions?platform=android|ios`; the answer is cached for 5 minutes. Builds 1–3 have no update check and can never be forced. Build 4 understands only the forced update (no title/message, no card). From build 5 the app also remembers a forced update when offline and checks again whenever it comes back to the front.
+The app reads this at launch from the public address `/api/app-versions?platform=android|ios`; the answer is cached for 5 minutes. Builds 1–3 have no update check and can never be forced. Build 4 knows only the minimum build. From build 5 the app also shows title, message and the closable card, remembers a forced update when offline, and checks again whenever it comes back to the front.
 
-Turn Force update on only after the new build is live in the store, or people are stuck on an update they cannot download.
+Raise the minimum build only after the new build is live in the store, or people are stuck on an update they cannot download.
 
 ## Building the app so it checks for updates
 Add the admin address when building:

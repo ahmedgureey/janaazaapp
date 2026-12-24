@@ -1,11 +1,10 @@
 import { type NextRequest } from 'next/server'
-import { PLATFORMS, effectiveMinBuild, getRule, type Platform } from '@/lib/updateRules'
+import { PLATFORMS, getRule, type Platform } from '@/lib/updateRules'
 
 // Public, read-only: the mobile app asks at launch whether its build is too old.
 //   GET /api/app-versions?platform=android
 //   → { "platform": "android", "min_build": 4, "latest_build": 5, "store_url": "https://…",
 //       "title": "", "message": "" }
-// With "Force update" on, min_build equals latest_build.
 // title/message are empty when the app should use its own text.
 // No sign-in, no personal data; the request carries only the platform name.
 export const dynamic = 'force-dynamic'
@@ -27,7 +26,7 @@ export async function GET(request: NextRequest) {
   return Response.json(
     {
       platform,
-      min_build: effectiveMinBuild(rule),
+      min_build: rule.minBuild,
       latest_build: rule.latestBuild,
       store_url: rule.storeUrl,
       title: rule.title,
