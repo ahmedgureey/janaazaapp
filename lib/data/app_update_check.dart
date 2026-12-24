@@ -2,11 +2,26 @@ import 'dart:convert';
 
 import 'package:http/http.dart' as http;
 
-/// Asks the admin server whether this build is too old and must be updated.
+/// What the admin server says about this build.
+class AppUpdate {
+  const AppUpdate({required this.storeUrl, required this.forced, this.title = '', this.message = ''});
+
+  final String storeUrl;
+
+  /// true: below `min_build`, the app shows only the update screen.
+  /// false: below `latest_build`, the app shows a card the user can close.
+  final bool forced;
+
+  /// Admin's own words; empty means "use the app's translated text".
+  final String title;
+  final String message;
+}
+
+/// Asks the admin server whether this build is too old.
 ///
 /// Calls `GET <base>/api/app-versions?platform=android|ios` on the Hage
 /// Janaazo admin (admin/app/api/app-versions/route.ts), which answers
-/// `{"min_build": 4, "latest_build": 5, "store_url": "https://…"}`.
+/// `{"min_build": 4, "latest_build": 5, "store_url": "https://…", "title": "", "message": ""}`.
 /// The request carries only the platform name: no build number, no IDs.
 ///
 /// It fails open: when the check is not configured, the phone is offline or
@@ -36,8 +51,8 @@ class AppUpdateCheck {
   final Duration timeout;
   final http.Client _client;
 
-  /// The store link to open when an update is required, otherwise null.
-  Future<String?> requiredUpdateUrl() async {
+  /// The update to show, or null when this build is current (or on any problem).
+  Future<AppUpdate?> check() async {
     var base = baseUrl.trim();
     if (base.isEmpty || platform == null) return null;
     if (!base.startsWith('https://')) return null;
@@ -49,11 +64,26 @@ class AppUpdateCheck {
       final body = jsonDecode(res.body);
       if (body is! Map) return null;
       final minBuild = body['min_build'];
+      final latestBuild = body['latest_build'];
       final storeUrl = body['store_url'];
       if (minBuild is! int || storeUrl is! String || !storeUrl.startsWith('https://')) return null;
-      return build < minBuild ? storeUrl : null;
+      final forced = build < minBuild;
+      final optional = latestBuild is int && build < latestBuild;
+      if (!forced && !optional) return null;
+      return AppUpdate(
+        storeUrl: storeUrl,
+        forced: forced,
+        title: _text(body['title'], 80),
+        message: _text(body['message'], 400),
+      );
     } catch (_) {
       return null;
     }
+  }
+
+  static String _text(Object? v, int max) {
+    if (v is! String) return '';
+    final t = v.trim();
+    return t.length > max ? t.substring(0, max) : t;
   }
 }

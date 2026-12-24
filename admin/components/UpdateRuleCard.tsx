@@ -2,20 +2,22 @@
 import { useActionState, useState } from 'react'
 import { saveUpdateRule, type RuleFormState } from '@/app/actions'
 
-type Props = {
-  platform: 'android' | 'ios'
-  label: string
-  minBuild: number
-  latestBuild: number
-  storeUrl: string
-  updatedText: string
-  liveBuild: number
-}
+type Rule = { minBuild: number; latestBuild: number; storeUrl: string; title: string; message: string }
+type Props = { platform: 'android' | 'ios'; label: string; rule: Rule; updatedText: string }
 
-export function UpdateRuleCard(p: Props) {
+const DEFAULT_TITLE = 'Update Hage Janaazo'
+const DEFAULT_MESSAGE = 'A new version of Hage Janaazo is ready. Update now to keep using the app.'
+
+export function UpdateRuleCard({ platform, label, rule, updatedText }: Props) {
   const [state, action, pending] = useActionState<RuleFormState, FormData>(saveUpdateRule, { errors: [] })
   const [dirty, setDirty] = useState(false)
-  const v = state.values ?? { minBuild: String(p.minBuild), latestBuild: String(p.latestBuild), storeUrl: p.storeUrl }
+  const v = state.values ?? {
+    minBuild: String(rule.minBuild),
+    latestBuild: String(rule.latestBuild),
+    storeUrl: rule.storeUrl,
+    title: rule.title,
+    message: rule.message,
+  }
 
   return (
     <form
@@ -24,56 +26,63 @@ export function UpdateRuleCard(p: Props) {
       onInput={() => setDirty(true)}
       onReset={() => setDirty(false)}
       onSubmit={() => setDirty(false)}
-      className="card space-y-4"
+      className="card space-y-5 rounded-2xl p-6"
     >
-      <input type="hidden" name="platform" value={p.platform} />
+      <input type="hidden" name="platform" value={platform} />
       <div className="flex items-center gap-3">
-        <span aria-hidden className="flex h-9 w-9 items-center justify-center rounded-lg bg-brand-50 text-brand-700">
-          {p.platform === 'android' ? (
+        <span aria-hidden className="flex h-11 w-11 items-center justify-center rounded-xl bg-brand-100 text-brand-700">
+          {platform === 'android' ? (
             <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="1.8"><rect x="6" y="2.5" width="12" height="19" rx="2.5" /><path d="M11 18.5h2" /></svg>
           ) : (
             <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="1.8"><path d="M15.5 4.5c-.8 1-2 1.6-3 1.5-.1-1 .4-2.1 1.1-2.8.8-.8 2-1.3 2.9-1.3.1 1-.3 2-1 2.6Z" /><path d="M17.8 12.6c0-2 1.6-3 1.7-3-1-1.4-2.4-1.6-2.9-1.6-1.2-.1-2.4.7-3 .7s-1.6-.7-2.6-.7C9.6 8 8.2 8.8 7.5 10.1c-1.6 2.7-.4 6.8 1.1 9 .8 1.1 1.6 2.3 2.7 2.2 1.1 0 1.5-.7 2.8-.7s1.7.7 2.8.7c1.2 0 1.9-1.1 2.6-2.2.8-1.2 1.2-2.4 1.2-2.5 0 0-2.9-1.1-2.9-4Z" /></svg>
           )}
         </span>
         <div>
-          <h3 className="font-semibold">{p.label}</h3>
-          <p className="text-xs text-ink-muted">{p.updatedText}</p>
+          <h2 className="text-lg font-semibold">{label}</h2>
+          <p className="text-sm text-ink-muted">{updatedText}</p>
         </div>
       </div>
 
-      <div className="grid grid-cols-2 gap-3">
-        <Tile label="Minimum build" value={p.minBuild} hint={p.minBuild > 1 ? 'Older builds must update' : 'Nobody is forced'} />
-        <Tile label="Latest build" value={p.latestBuild} hint={p.liveBuild ? `Live in store: ${p.liveBuild}` : 'No live build recorded'} />
+      <div className="grid gap-3 sm:grid-cols-2">
+        <Tile label="Minimum build" value={rule.minBuild} hint="Below this must update" />
+        <Tile label="Latest build" value={rule.latestBuild} hint="Below this is asked to update" />
       </div>
 
-      {p.storeUrl ? (
-        <a href={p.storeUrl} target="_blank" rel="noreferrer noopener" className="block truncate text-sm text-brand-700 underline">{p.storeUrl} ↗</a>
+      {rule.storeUrl ? (
+        <a href={rule.storeUrl} target="_blank" rel="noreferrer noopener" className="inline-flex max-w-full items-center gap-1.5 truncate text-sm font-medium text-brand-700 hover:underline">
+          <span className="truncate">{rule.storeUrl}</span>
+          <svg aria-hidden viewBox="0 0 24 24" className="h-4 w-4 shrink-0" fill="none" stroke="currentColor" strokeWidth="2"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" /></svg>
+        </a>
       ) : (
-        <p className="text-sm text-ink-muted">No store link yet: the app will not check for {p.label} updates.</p>
+        <p className="text-sm text-ink-muted">No store link yet: the app does not check for {label} updates.</p>
       )}
 
-      <div className="grid grid-cols-2 gap-3">
-        <label className="block text-sm">
-          <span className="mb-1 block font-medium">Minimum build</span>
+      <div className="grid gap-4 sm:grid-cols-2">
+        <Field label="Minimum build" help="Anyone on an older build sees a full-screen update page and can't continue.">
           <input name="minBuild" type="number" min={1} required defaultValue={v.minBuild} className="input" />
-        </label>
-        <label className="block text-sm">
-          <span className="mb-1 block font-medium">Latest build</span>
+        </Field>
+        <Field label="Latest build" help="Older builds (but not below the minimum) get a card they can close.">
           <input name="latestBuild" type="number" min={1} required defaultValue={v.latestBuild} className="input" />
-        </label>
+        </Field>
       </div>
-      <label className="block text-sm">
-        <span className="mb-1 block font-medium">Store link</span>
+      <Field label="Store link" help="Where the Update button sends people. https only.">
         <input name="storeUrl" type="url" placeholder="https://…" defaultValue={v.storeUrl} className="input" />
-        <span className="mt-1 block text-xs text-ink-muted">Where the update screen sends people. https only.</span>
-      </label>
+      </Field>
+      <Field label="Update title" help={`Leave empty for “${DEFAULT_TITLE}”.`}>
+        <input name="title" maxLength={80} placeholder={DEFAULT_TITLE} defaultValue={v.title} className="input" />
+      </Field>
+      <Field label="Update message" help="Your own words for users. Leave empty for the app's default text (shown in Somali, Arabic or English).">
+        <textarea name="message" rows={3} maxLength={400} placeholder={DEFAULT_MESSAGE} defaultValue={v.message} className="input" />
+      </Field>
 
       {state.errors.length > 0 && (
         <ul role="alert" className="space-y-1 rounded-lg bg-red-50 px-3 py-2 text-sm text-red-700">
           {state.errors.map((e) => <li key={e}>{e}</li>)}
         </ul>
       )}
-      {state.saved && !dirty && state.errors.length === 0 ? <p role="status" className="text-sm text-brand-700">Saved. The app sees it within 5 minutes.</p> : null}
+      {state.saved && !dirty && state.errors.length === 0 ? (
+        <p role="status" className="text-sm text-brand-700">Saved. The app sees it within 5 minutes.</p>
+      ) : null}
 
       <div className="flex justify-end gap-2">
         <button type="reset" disabled={!dirty || pending} className="rounded-lg px-4 py-2 text-sm text-ink-muted hover:bg-brand-50 disabled:opacity-40">Reset</button>
@@ -85,10 +94,20 @@ export function UpdateRuleCard(p: Props) {
 
 function Tile({ label, value, hint }: { label: string; value: number; hint: string }) {
   return (
-    <div className="rounded-lg bg-brand-50 p-3">
-      <div className="text-xs font-medium text-ink-muted">{label}</div>
-      <div className="text-2xl font-semibold text-brand-900">{value}</div>
-      <div className="text-[11px] text-ink-muted">{hint}</div>
+    <div className="rounded-xl bg-black/[0.04] p-4">
+      <div className="text-sm text-ink-muted">{label}</div>
+      <div className="mt-1 text-3xl font-bold text-ink">{value}</div>
+      <div className="mt-1 text-xs text-ink-muted">{hint}</div>
     </div>
+  )
+}
+
+function Field({ label, help, children }: { label: string; help: string; children: React.ReactNode }) {
+  return (
+    <label className="block text-sm">
+      <span className="mb-1.5 block font-semibold">{label}</span>
+      {children}
+      <span className="mt-1.5 block text-xs text-ink-muted">{help}</span>
+    </label>
   )
 }

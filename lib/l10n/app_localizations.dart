@@ -864,6 +864,24 @@ abstract class AppLocalizations {
   /// In so, this message translates to:
   /// **'Dukaanka lama furi karo. Ka raadi Hage Janaazo Play Store ama App Store.'**
   String get updateOpenFailed;
+
+  /// Title of the closable card when a newer app version exists
+  ///
+  /// In so, this message translates to:
+  /// **'Nooc cusub ayaa diyaar ah'**
+  String get updateAvailableTitle;
+
+  /// Body of the closable update card
+  ///
+  /// In so, this message translates to:
+  /// **'Cusboonaysii Hage Janaazo si aad u hesho nooca ugu dambeeyay.'**
+  String get updateAvailableBody;
+
+  /// Closes the optional update card
+  ///
+  /// In so, this message translates to:
+  /// **'Hadda maya'**
+  String get updateLater;
 }
 
 class _AppLocalizationsDelegate

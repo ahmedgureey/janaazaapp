@@ -39,11 +39,11 @@ Future<void> main() async {
   // Optional background checks, after the first frame, never blocking the UI.
   WidgetsBinding.instance.addPostFrameCallback((_) async {
     settings.updates?.autoCheckIfDue();
-    settings.requiredUpdateUrl = await AppUpdateCheck(
+    settings.appUpdate = await AppUpdateCheck(
       baseUrl: AppUpdateCheck.configuredUrl,
       platform: _storePlatform(),
       build: AppConstants.appBuild,
-    ).requiredUpdateUrl();
+    ).check();
   });
 }
 

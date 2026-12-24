@@ -1,6 +1,6 @@
 # Hage Janaazo — App versions admin
 
-A small tool for managing the app's store releases. Locally it runs on `127.0.0.1` with no sign-in. Online (Coolify) it requires a password.
+One page that says which builds of the app may still be used. Locally it runs on `127.0.0.1` with no sign-in. Online (Coolify) it requires a password.
 
 ## Start it
 ```powershell
@@ -11,27 +11,29 @@ npm run dev
 Open http://127.0.0.1:3100
 
 ## What it does
-- **Current code:** shows the version in `pubspec.yaml`, `appVersion` in `lib/core/constants.dart`, the app ID and the bundled content version.
-- **Google Play tracks:** which build is on internal, closed, open testing and production.
-- **All releases:** every build with platform, track, status, staged rollout %, release date, bundled content version, `.aab` file, store release notes (Somali, Arabic, English) and internal notes. Add, edit and delete records.
-- **Checks:** warns when `pubspec.yaml` and `constants.dart` disagree, when the build number is lower than one already recorded, or when the current build has no record. Refuses a build number that was already used (stores never accept it twice).
-- **Prepare the next version:** one click sets the next version in `pubspec.yaml` **and** `constants.dart` (new build only, patch, minor or major). The build number is always one higher than any build so far.
-- **Update rules (Android / iOS):** minimum build, latest build and store link that the app reads at launch from the public address `/api/app-versions?platform=android|ios`. Builds below the minimum show only the "Update needed" screen. Safety check: the minimum build can never be higher than the newest build marked **Available to users**, so nobody gets stuck on an update they cannot download. The answer is cached for 5 minutes.
-- **Change history:** every add, edit, delete, version change and update-rule change, with old → new values.
+For **Android** and **iOS**, one card each:
+- **Minimum build:** anyone on an older build sees a full-screen update page and can't continue.
+- **Latest build:** older builds (but not below the minimum) get a card they can close.
+- **Store link:** where the Update button sends people (https only).
+- **Update title / Update message:** your own words. Leave empty for the app's default text (Somali, Arabic or English).
+
+The app reads this at launch from the public address `/api/app-versions?platform=android|ios`; the answer is cached for 5 minutes. Title, message and the closable card need app build 5 or later; build 4 only knows the minimum build.
+
+Raise the minimum build only after the new build is live in the store, or people are stuck on an update they cannot download.
 
 ## Building the app so it checks for updates
-Add the admin address when building (from 1.0.1+4):
+Add the admin address when building:
 ```powershell
 flutter build appbundle --release --dart-define=UPDATE_API_URL=https://hagejanaazo.taagerso.com
 ```
 Builds made without it never check.
 
 ## Where the data lives
-`admin/data/app-releases.json`. Commit it with your release commits, so git keeps a full backup and history.
+`admin/data/app-releases.json` (locally, and as the default for a new server).
 
 ## Online: hagejanaazo.taagerso.com (Coolify)
 
-Online the admin needs a password, keeps its records on a persistent volume, and **cannot** change `pubspec.yaml` (that button only appears in the local admin). "Code in this deployment" shows the version of the commit Coolify built.
+Online the admin needs a password and keeps its rules on a persistent volume.
 
 ### 1. Coolify: create the app
 1. **+ New → Application → Public repository** (or your GitHub App): `https://github.com/ahmedgureey/janaazaapp`, branch `main`.
@@ -41,7 +43,7 @@ Online the admin needs a password, keeps its records on a persistent volume, and
 5. **Environment variables** (mark both as secret, *not* build variables):
    - `ADMIN_PASSWORD` = a long password (16+ characters)
    - `ADMIN_SESSION_SECRET` = 32+ random characters (e.g. `openssl rand -hex 32`)
-6. **Persistent storage → + Add → Volume mount:** destination path `/data`. Without it, release records are lost on every redeploy.
+6. **Persistent storage → + Add → Volume mount:** destination path `/data`. Without it, saved rules are lost on every redeploy.
 7. **Deploy.** Health check uses `/api/health`. Without `ADMIN_PASSWORD` every page answers 503 on purpose and the container log says which setting is missing.
 
 ### 2. Cloudflare DNS (taagerso.com)

@@ -442,4 +442,13 @@ class AppLocalizationsAr extends AppLocalizations {
   @override
   String get updateOpenFailed =>
       'تعذّر فتح المتجر. ابحث عن Hage Janaazo في Play Store أو App Store.';
+
+  @override
+  String get updateAvailableTitle => 'يتوفر إصدار جديد';
+
+  @override
+  String get updateAvailableBody => 'حدّث Hage Janaazo للحصول على أحدث إصدار.';
+
+  @override
+  String get updateLater => 'ليس الآن';
 }

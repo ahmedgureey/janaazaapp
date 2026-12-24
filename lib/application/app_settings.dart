@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../core/constants.dart';
 import '../core/theme/app_theme.dart';
 import '../core/l10n/l10n.dart';
+import '../data/app_update_check.dart';
 import '../data/content_loader.dart';
 import '../data/content_repository.dart';
 import 'content_update_controller.dart';
@@ -38,13 +39,20 @@ class AppSettings extends ChangeNotifier {
   /// Online update controls; null when updates are unavailable (e.g. web).
   ContentUpdateController? updates;
 
-  /// Store link when this build is too old (see AppUpdateCheck); while set,
-  /// the app shows only the update screen.
-  String? get requiredUpdateUrl => _requiredUpdateUrl;
-  String? _requiredUpdateUrl;
-  set requiredUpdateUrl(String? url) {
-    if (url == _requiredUpdateUrl) return;
-    _requiredUpdateUrl = url;
+  /// Result of the update check (see AppUpdateCheck). Forced: the app shows
+  /// only the update screen. Optional: a card the user can close.
+  AppUpdate? get appUpdate => _appUpdate;
+  AppUpdate? _appUpdate;
+  set appUpdate(AppUpdate? update) {
+    if (update == _appUpdate) return;
+    _appUpdate = update;
+    notifyListeners();
+  }
+
+  /// Closes the optional update card (until the next launch). A forced update stays.
+  void dismissOptionalUpdate() {
+    if (_appUpdate == null || _appUpdate!.forced) return;
+    _appUpdate = null;
     notifyListeners();
   }
 

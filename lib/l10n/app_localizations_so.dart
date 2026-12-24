@@ -428,4 +428,14 @@ class AppLocalizationsSo extends AppLocalizations {
   @override
   String get updateOpenFailed =>
       'Dukaanka lama furi karo. Ka raadi Hage Janaazo Play Store ama App Store.';
+
+  @override
+  String get updateAvailableTitle => 'Nooc cusub ayaa diyaar ah';
+
+  @override
+  String get updateAvailableBody =>
+      'Cusboonaysii Hage Janaazo si aad u hesho nooca ugu dambeeyay.';
+
+  @override
+  String get updateLater => 'Hadda maya';
 }

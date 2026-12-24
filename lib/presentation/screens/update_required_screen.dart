@@ -8,10 +8,13 @@ import '../components/app_logo.dart';
 
 /// Shown instead of the whole app when this build is older than the
 /// backend's `min_build`. The only action is opening the store.
+/// [title] and [message] are the admin's own words; empty uses the app's text.
 class UpdateRequiredScreen extends StatefulWidget {
-  const UpdateRequiredScreen({super.key, required this.storeUrl});
+  const UpdateRequiredScreen({super.key, required this.storeUrl, this.title = '', this.message = ''});
 
   final String storeUrl;
+  final String title;
+  final String message;
 
   @override
   State<UpdateRequiredScreen> createState() => _UpdateRequiredScreenState();
@@ -43,9 +46,9 @@ class _UpdateRequiredScreenState extends State<UpdateRequiredScreen> {
                   children: [
                     const AppLogo(size: 72),
                     const SizedBox(height: AppSpacing.xl),
-                    Text(l10n.updateRequiredTitle, style: t.titleLarge, textAlign: TextAlign.center),
+                    Text(widget.title.isNotEmpty ? widget.title : l10n.updateRequiredTitle, style: t.titleLarge, textAlign: TextAlign.center),
                     const SizedBox(height: AppSpacing.sm),
-                    Text(l10n.updateRequiredBody, style: t.bodyMedium, textAlign: TextAlign.center),
+                    Text(widget.message.isNotEmpty ? widget.message : l10n.updateRequiredBody, style: t.bodyMedium, textAlign: TextAlign.center),
                     const SizedBox(height: AppSpacing.xl),
                     AppButton(label: l10n.updateNow, icon: Icons.system_update_outlined, expand: true, onPressed: _open),
                     if (_openFailed) ...[
