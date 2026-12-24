@@ -148,7 +148,7 @@ void main() {
       expect(tester.getSize(find.byType(FilledButton)).height, lessThan(80));
     });
 
-    testWidgets('step shows graded references and expandable differences', (tester) async {
+    testWidgets('step shows references, without the scholarly-differences panel', (tester) async {
       final s = await _settings(extra: {'lastGender': 'male'});
       await _pump(tester, s, _sizes[2]);
       await _tapScrolled(tester, 'Dhaqida meydka');
@@ -158,16 +158,13 @@ void main() {
       final vertical = find.byWidgetPredicate(
         (w) => w is Scrollable && w.axisDirection == AxisDirection.down,
       );
-      await tester.scrollUntilVisible(find.text('Kala duwanaanshaha culimada'), 120,
-          scrollable: vertical.last);
-      await tester.tap(find.text('Kala duwanaanshaha culimada'));
-      await tester.pumpAndSettle();
-      expect(find.text('Inta badan culimada'), findsOneWidget);
       await tester.scrollUntilVisible(find.text("Saxiix al-Bukhaari · Kitaabka Janaa'izta · Xadiis 1253"), 120,
           scrollable: vertical.last);
       // Book and number only (no grade).
       expect(find.text("Saxiix al-Bukhaari · Kitaabka Janaa'izta · Xadiis 1253"), findsWidgets);
       expect(find.textContaining('· Saxiix'), findsNothing);
+      expect(s.content.allSteps.any((x) => x.differences != null), isTrue); // data kept
+      expect(find.text('Kala duwanaanshaha culimada'), findsNothing); // panel removed
       expect(tester.takeException(), isNull);
     });
 

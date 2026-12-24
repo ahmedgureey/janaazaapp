@@ -4,6 +4,9 @@ All notable changes. Versions follow `pubspec.yaml` (app) and `assets/content/ma
 
 ## [1.0.0+1] — unreleased (release candidate, NOT approved for publishing)
 
+### Scholarly-differences panel removed (2026-12-24)
+- The "Kala duwanaanshaha culimada" panel no longer appears on any step (owner request). The data stays in `assets/content/steps.json`; references are unchanged.
+
 ### Wording and default text size (2026-11-28)
 - **Text size** starts at 120% on first launch (Settings slider still adjustable; existing users keep their choice).
 - **Tab:** "Ducooyin" (was "Ducooyinka").

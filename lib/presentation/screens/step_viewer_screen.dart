@@ -191,10 +191,6 @@ class _StepPage extends StatelessWidget {
             const SizedBox(height: AppSpacing.xl),
             OtherGenderBlock(step: other),
           ],
-          if (step.differences != null) ...[
-            const SizedBox(height: AppSpacing.xl),
-            DifferencesPanel(differences: step.differences!),
-          ],
           if (step.sourceRefs.isNotEmpty) ...[
             const SizedBox(height: AppSpacing.xl),
             SourceList(refs: step.sourceRefs),

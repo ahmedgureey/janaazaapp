@@ -118,48 +118,6 @@ class _ReferenceRow extends StatelessWidget {
   }
 }
 
-/// Collapsible panel listing differences between the schools of fiqh.
-/// Collapsed by default so the main instruction stays uncluttered.
-class DifferencesPanel extends StatelessWidget {
-  const DifferencesPanel({super.key, required this.differences});
-
-  final Differences differences;
-
-  @override
-  Widget build(BuildContext context) {
-    final l = context.l10n;
-    final lang = AppScope.of(context).language.code;
-    final t = Theme.of(context).textTheme;
-    return AppCard(
-      padding: EdgeInsets.zero,
-      child: Theme(
-        data: Theme.of(context).copyWith(dividerColor: Colors.transparent),
-        child: ExpansionTile(
-          leading: const Icon(Icons.account_balance_outlined),
-          title: Text(l.differencesTitle, style: t.titleSmall),
-          childrenPadding: const EdgeInsets.fromLTRB(
-            AppSpacing.lg, 0, AppSpacing.lg, AppSpacing.lg,
-          ),
-          expandedCrossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Text(differences.summary.resolve(lang), style: t.bodyMedium),
-            for (final o in differences.opinions) ...[
-              const SizedBox(height: AppSpacing.md),
-              Text(o.school.label(l), style: t.labelMedium),
-              const SizedBox(height: AppSpacing.xxs),
-              Text(o.opinion.resolve(lang), style: t.bodyMedium),
-            ],
-            if (differences.sourceRefs.isNotEmpty) ...[
-              const SizedBox(height: AppSpacing.lg),
-              SourceList(refs: differences.sourceRefs),
-            ],
-          ],
-        ),
-      ),
-    );
-  }
-}
-
 /// The other gender's version of a step, shown under the instruction so the
 /// difference is clear without switching (e.g. on "Who washes a man?" it shows
 /// who washes a woman).
