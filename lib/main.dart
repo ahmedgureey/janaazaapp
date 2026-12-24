@@ -4,6 +4,7 @@ import 'package:path_provider/path_provider.dart';
 
 import 'app.dart';
 import 'application/app_settings.dart';
+import 'application/app_update_controller.dart';
 import 'application/content_update_controller.dart';
 import 'core/constants.dart';
 import 'data/app_update_check.dart';
@@ -34,16 +35,27 @@ Future<void> main() async {
     );
   }
 
+  // Forced app update: shown at once if remembered from an earlier check
+  // (so going offline cannot skip it), then refreshed from the admin server
+  // at launch and each time the app comes back to the front.
+  final appUpdates = AppUpdateController(
+    prefs: prefs.raw,
+    settings: settings,
+    build: AppConstants.appBuild,
+    check: AppUpdateCheck(
+      baseUrl: AppUpdateCheck.configuredUrl,
+      platform: _storePlatform(),
+      build: AppConstants.appBuild,
+    ),
+  )..restore();
+  AppLifecycleListener(onResume: () => appUpdates.refresh());
+
   runApp(HagiddaApp(settings: settings));
 
   // Optional background checks, after the first frame, never blocking the UI.
   WidgetsBinding.instance.addPostFrameCallback((_) async {
     settings.updates?.autoCheckIfDue();
-    settings.appUpdate = await AppUpdateCheck(
-      baseUrl: AppUpdateCheck.configuredUrl,
-      platform: _storePlatform(),
-      build: AppConstants.appBuild,
-    ).check();
+    await appUpdates.refresh(force: true);
   });
 }
 

@@ -51,8 +51,15 @@ class AppUpdateCheck {
   final Duration timeout;
   final http.Client _client;
 
+  /// True when the last [check] got a real answer from the server (a valid
+  /// rule, or "no rule" 404). False when offline or on any error, so callers
+  /// can keep a remembered forced update instead of dropping it.
+  bool get answered => _answered;
+  bool _answered = false;
+
   /// The update to show, or null when this build is current (or on any problem).
   Future<AppUpdate?> check() async {
+    _answered = false;
     var base = baseUrl.trim();
     if (base.isEmpty || platform == null) return null;
     if (!base.startsWith('https://')) return null;
@@ -60,6 +67,10 @@ class AppUpdateCheck {
     try {
       final uri = Uri.parse('$base/api/app-versions').replace(queryParameters: {'platform': platform});
       final res = await _client.get(uri).timeout(timeout);
+      if (res.statusCode == 404) {
+        _answered = true; // no rule for this platform: nothing to show
+        return null;
+      }
       if (res.statusCode != 200) return null;
       final body = jsonDecode(res.body);
       if (body is! Map) return null;
@@ -67,6 +78,7 @@ class AppUpdateCheck {
       final latestBuild = body['latest_build'];
       final storeUrl = body['store_url'];
       if (minBuild is! int || storeUrl is! String || !storeUrl.startsWith('https://')) return null;
+      _answered = true;
       final forced = build < minBuild;
       final optional = latestBuild is int && build < latestBuild;
       if (!forced && !optional) return null;

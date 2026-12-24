@@ -20,7 +20,8 @@ export const MESSAGE_MAX = 400
 /** What the app is told at launch (public endpoint /api/app-versions). */
 export type UpdateRule = {
   minBuild: number // builds below this must update (full-screen, cannot continue)
-  latestBuild: number // builds below this (but not below the minimum) get a card they can close
+  latestBuild: number // newest build in the store
+  force: boolean // true: everyone below latestBuild must update (full-screen, no way back)
   storeUrl: string // where the Update button sends people (https only)
   title: string // optional; empty = the app's own text
   message: string // optional; empty = the app's own text (Somali, Arabic or English)
@@ -55,12 +56,18 @@ async function writeFile(data: DataFile) {
   await fs.rename(tmp, DATA_FILE)
 }
 
+/** The build below which the app must update: everyone below latest when forced. */
+export function effectiveMinBuild(rule: Pick<UpdateRule, 'minBuild' | 'latestBuild' | 'force'>) {
+  return rule.force ? rule.latestBuild : rule.minBuild
+}
+
 /** Stored rule, or a safe default (minimum build 1 never forces anyone). */
 export async function getRule(platform: Platform): Promise<UpdateRule> {
   const stored = (await readFile()).updateRules?.[platform] ?? {}
   return {
     minBuild: stored.minBuild ?? 1,
     latestBuild: stored.latestBuild ?? stored.minBuild ?? 1,
+    force: stored.force ?? false,
     storeUrl: stored.storeUrl ?? (platform === 'android' ? PLAY_URL : ''),
     title: stored.title ?? '',
     message: stored.message ?? '',
@@ -73,7 +80,7 @@ export function validateRule(rule: RuleInput): string[] {
   const isInt = (n: number) => Number.isInteger(n) && n >= 1 && n <= 2_100_000_000
   if (!isInt(rule.minBuild)) errors.push('Minimum build must be a whole number of 1 or more.')
   if (!isInt(rule.latestBuild)) errors.push('Latest build must be a whole number of 1 or more.')
-  if (isInt(rule.minBuild) && isInt(rule.latestBuild) && rule.minBuild > rule.latestBuild)
+  if (!rule.force && isInt(rule.minBuild) && isInt(rule.latestBuild) && rule.minBuild > rule.latestBuild)
     errors.push('Minimum build cannot be higher than the latest build.')
   if (rule.storeUrl) {
     let ok = false

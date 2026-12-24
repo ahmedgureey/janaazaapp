@@ -11,7 +11,7 @@ export default async function HomePage() {
       <div>
         <h1 className="text-3xl font-semibold text-ink">App versions</h1>
         <p className="mt-1 text-sm text-ink-muted">
-          Which builds of the Hage Janaazo app may still be used. Raise the minimum build to make everyone on an older build update.
+          Which builds of the Hage Janaazo app may still be used. Turn on Force update to make everyone on an older build update.
         </p>
       </div>
       {rules.map(({ platform, rule }) => (
@@ -19,7 +19,7 @@ export default async function HomePage() {
           key={platform}
           platform={platform}
           label={PLATFORM_LABELS[platform]}
-          rule={{ minBuild: rule.minBuild, latestBuild: rule.latestBuild, storeUrl: rule.storeUrl, title: rule.title, message: rule.message }}
+          rule={{ minBuild: rule.minBuild, latestBuild: rule.latestBuild, force: rule.force, storeUrl: rule.storeUrl, title: rule.title, message: rule.message }}
           updatedText={timeAgo(rule.updatedAt)}
         />
       ))}

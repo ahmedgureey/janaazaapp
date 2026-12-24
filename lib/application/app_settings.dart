@@ -53,8 +53,13 @@ class AppSettings extends ChangeNotifier {
   void dismissOptionalUpdate() {
     if (_appUpdate == null || _appUpdate!.forced) return;
     _appUpdate = null;
+    _optionalUpdateDismissed = true;
     notifyListeners();
   }
+
+  /// The user closed the optional card in this session.
+  bool get optionalUpdateDismissed => _optionalUpdateDismissed;
+  bool _optionalUpdateDismissed = false;
 
   AppLanguage _language;
   AppThemeChoice _themeChoice;

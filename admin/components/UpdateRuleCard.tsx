@@ -2,7 +2,7 @@
 import { useActionState, useState } from 'react'
 import { saveUpdateRule, type RuleFormState } from '@/app/actions'
 
-type Rule = { minBuild: number; latestBuild: number; storeUrl: string; title: string; message: string }
+type Rule = { minBuild: number; latestBuild: number; force: boolean; storeUrl: string; title: string; message: string }
 type Props = { platform: 'android' | 'ios'; label: string; rule: Rule; updatedText: string }
 
 const DEFAULT_TITLE = 'Update Hage Janaazo'
@@ -11,9 +11,11 @@ const DEFAULT_MESSAGE = 'A new version of Hage Janaazo is ready. Update now to k
 export function UpdateRuleCard({ platform, label, rule, updatedText }: Props) {
   const [state, action, pending] = useActionState<RuleFormState, FormData>(saveUpdateRule, { errors: [] })
   const [dirty, setDirty] = useState(false)
+  const [force, setForce] = useState(rule.force)
   const v = state.values ?? {
     minBuild: String(rule.minBuild),
     latestBuild: String(rule.latestBuild),
+    force: rule.force,
     storeUrl: rule.storeUrl,
     title: rule.title,
     message: rule.message,
@@ -24,7 +26,7 @@ export function UpdateRuleCard({ platform, label, rule, updatedText }: Props) {
       key={`${state.saved ?? 0}-${state.errors.length}`}
       action={action}
       onInput={() => setDirty(true)}
-      onReset={() => setDirty(false)}
+      onReset={() => { setDirty(false); setForce(v.force) }}
       onSubmit={() => setDirty(false)}
       className="card space-y-5 rounded-2xl p-6"
     >
@@ -44,8 +46,12 @@ export function UpdateRuleCard({ platform, label, rule, updatedText }: Props) {
       </div>
 
       <div className="grid gap-3 sm:grid-cols-2">
-        <Tile label="Minimum build" value={rule.minBuild} hint="Below this must update" />
-        <Tile label="Latest build" value={rule.latestBuild} hint="Below this is asked to update" />
+        <Tile label="Latest build" value={String(rule.latestBuild)} hint="Newest build in the store" />
+        {rule.force ? (
+          <Tile label="Force update" value="On" hint={`Builds below ${rule.latestBuild} must update`} strong />
+        ) : (
+          <Tile label="Force update" value="Off" hint={rule.minBuild > 1 ? `Builds below ${rule.minBuild} must update; ${rule.minBuild}–${rule.latestBuild - 1} get a card` : `Builds below ${rule.latestBuild} get a card they can close`} />
+        )}
       </div>
 
       {rule.storeUrl ? (
@@ -57,14 +63,43 @@ export function UpdateRuleCard({ platform, label, rule, updatedText }: Props) {
         <p className="text-sm text-ink-muted">No store link yet: the app does not check for {label} updates.</p>
       )}
 
-      <div className="grid gap-4 sm:grid-cols-2">
-        <Field label="Minimum build" help="Anyone on an older build sees a full-screen update page and can't continue.">
-          <input name="minBuild" type="number" min={1} required defaultValue={v.minBuild} className="input" />
-        </Field>
-        <Field label="Latest build" help="Older builds (but not below the minimum) get a card they can close.">
-          <input name="latestBuild" type="number" min={1} required defaultValue={v.latestBuild} className="input" />
-        </Field>
-      </div>
+      <Field label="Latest build" help="The newest build that is live in the store (the +N of the version, e.g. 1.0.2+4 → 4).">
+        <input name="latestBuild" type="number" min={1} required defaultValue={v.latestBuild} className="input sm:max-w-xs" />
+      </Field>
+
+      <label className={`flex cursor-pointer items-start gap-3 rounded-xl border p-4 ${force ? 'border-red-300 bg-red-50' : 'border-black/10'}`}>
+        <input
+          type="checkbox"
+          name="force"
+          role="switch"
+          checked={force}
+          onChange={(e) => setForce(e.target.checked)}
+          className="peer sr-only"
+        />
+        <span aria-hidden className={`mt-0.5 flex h-6 w-11 shrink-0 items-center rounded-full p-0.5 transition peer-focus-visible:ring-2 peer-focus-visible:ring-brand-300 ${force ? 'bg-red-600' : 'bg-black/20'}`}>
+          <span className={`h-5 w-5 rounded-full bg-white shadow transition ${force ? 'translate-x-5' : ''}`} />
+        </span>
+        <span className="text-sm">
+          <span className="block font-semibold">Force update</span>
+          <span className="mt-0.5 block text-ink-muted">
+            {force
+              ? 'On: everyone on an older build sees a full-screen update page and cannot go back or use the app until they update.'
+              : 'Off: older builds get a card they can close.'}
+          </span>
+          <span className="mt-1 block text-xs text-ink-muted">Turn it on only after the latest build is live in the store, or people are stuck.</span>
+        </span>
+      </label>
+
+      <details className="rounded-xl border border-black/10 p-4 text-sm" open={!force && Number(v.minBuild) > 1}>
+        <summary className="cursor-pointer font-semibold">Advanced: minimum build</summary>
+        <div className="mt-3">
+          <Field label="Minimum build" help={force ? 'Not used while Force update is on.' : 'Builds below this must update even with Force update off. 1 = nobody.'}>
+            <input name="minBuild" type="number" min={1} required defaultValue={v.minBuild} disabled={force} className="input sm:max-w-xs disabled:opacity-50" />
+          </Field>
+          {force && <input type="hidden" name="minBuild" value={v.minBuild} />}
+        </div>
+      </details>
+
       <Field label="Store link" help="Where the Update button sends people. https only.">
         <input name="storeUrl" type="url" placeholder="https://…" defaultValue={v.storeUrl} className="input" />
       </Field>
@@ -92,11 +127,11 @@ export function UpdateRuleCard({ platform, label, rule, updatedText }: Props) {
   )
 }
 
-function Tile({ label, value, hint }: { label: string; value: number; hint: string }) {
+function Tile({ label, value, hint, strong }: { label: string; value: string; hint: string; strong?: boolean }) {
   return (
-    <div className="rounded-xl bg-black/[0.04] p-4">
+    <div className={`rounded-xl p-4 ${strong ? 'bg-red-50' : 'bg-black/[0.04]'}`}>
       <div className="text-sm text-ink-muted">{label}</div>
-      <div className="mt-1 text-3xl font-bold text-ink">{value}</div>
+      <div className={`mt-1 text-3xl font-bold ${strong ? 'text-red-700' : 'text-ink'}`}>{value}</div>
       <div className="mt-1 text-xs text-ink-muted">{hint}</div>
     </div>
   )
