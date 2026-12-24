@@ -67,7 +67,7 @@ export async function getRule(platform: Platform): Promise<UpdateRule> {
   return {
     minBuild: stored.minBuild ?? 1,
     latestBuild: stored.latestBuild ?? stored.minBuild ?? 1,
-    force: stored.force ?? false,
+    force: stored.force ?? true, // on unless the admin turned it off
     storeUrl: stored.storeUrl ?? (platform === 'android' ? PLAY_URL : ''),
     title: stored.title ?? '',
     message: stored.message ?? '',

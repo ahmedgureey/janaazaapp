@@ -13,7 +13,7 @@ Open http://127.0.0.1:3100
 ## What it does
 For **Android** and **iOS**, one card each:
 - **Latest build:** the newest build that is live in the store.
-- **Force update (switch):** on = everyone below the latest build sees a full-screen update page and cannot go back or use the app until they update. Off = they get a card they can close.
+- **Force update (switch, on by default):** on = everyone below the latest build sees a full-screen update page and cannot go back or use the app until they update. Off = they get a card they can close.
 - **Advanced: minimum build:** a floor that is forced even with the switch off (1 = nobody).
 - **Store link:** where the Update button sends people (https only).
 - **Update title / Update message:** your own words. Leave empty for the app's default text (Somali, Arabic or English).

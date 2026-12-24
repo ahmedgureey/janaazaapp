@@ -6,7 +6,8 @@
       "storeUrl": "https://play.google.com/store/apps/details?id=com.hage.janaazo",
       "title": "",
       "message": "",
-      "updatedAt": null
+      "updatedAt": null,
+      "force": true
     }
   }
 }
