@@ -89,6 +89,17 @@ void main() {
     expect(calls, 2);
   });
 
+  test('while locked, coming back checks at once and lifts the lock', () async {
+    var min = 6;
+    server = MockClient((_) async => http.Response(jsonEncode({'min_build': min, 'latest_build': min, 'store_url': store}), 200));
+    final c = controller(build: 5);
+    await c.refresh(force: true);
+    expect(settings.appUpdate?.forced, isTrue);
+    min = 5; // the admin corrects the rule; no 10-minute wait
+    await c.refresh();
+    expect(settings.appUpdate, isNull);
+  });
+
   test('a closed optional card stays closed for this session', () async {
     server = answer({'min_build': 1, 'latest_build': 5, 'store_url': store});
     final c = controller();

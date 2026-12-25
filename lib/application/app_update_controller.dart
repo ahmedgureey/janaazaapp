@@ -48,10 +48,13 @@ class AppUpdateController {
   }
 
   /// Asks the server. [force] skips the "checked recently" limit (launch).
+  /// So does a forced update on screen: whoever is locked out must get back in
+  /// as soon as the admin lifts it.
   Future<void> refresh({bool force = false}) async {
     if (_running) return;
     final now = _now();
-    if (!force && _lastCheck != null && now.difference(_lastCheck!) < minInterval) return;
+    final locked = settings.appUpdate?.forced ?? false;
+    if (!force && !locked && _lastCheck != null && now.difference(_lastCheck!) < minInterval) return;
     _running = true;
     try {
       final update = await check.check();
